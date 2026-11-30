@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T07:38:39Z",
+ "generated_at": "2026-11-30T07:48:53Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -22,8 +22,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9044,
-    "low": 0.8044,
+    "p": 0.9053,
+    "low": 0.8054,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -43,7 +43,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 15,
+   "gap_pts": 16,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -195,6 +195,65 @@
    }
   },
   {
+   "slug": "will-manchester-united-win-the-202627-premier-leag-1779",
+   "title": "Will Manchester United win the 2026/27 Premier League?",
+   "url": "https://beta.xo.market/event/will-manchester-united-win-the-202627-premier-leag-1779?r=cryptotan01",
+   "creator": "Sergo7070s",
+   "is_ours": false,
+   "xo_price": 0.009,
+   "best_bid": 0.008,
+   "best_ask": 0.01,
+   "liquidity_usd": 35.4,
+   "volume_usd": 43907.24,
+   "expires_at": "2027-05-30T23:59:59.000Z",
+   "group": "season",
+   "fixture": null,
+   "fair": null,
+   "fair_reason": "Fair price coming: not modelled yet.",
+   "lock_at": "2027-05-30T15:00:00Z",
+   "gap_pts": null,
+   "status": "ACTIVE",
+   "horizon": "long",
+   "taker_fee_bps": 400,
+   "pitch": "Will Manchester United win the 2026/27 Premier League?",
+   "description": "This market resolves based on whether Manchester United finishes the 2026/27 Premier League season in 1st place and is officially declared the Premier League champion by the Premier League, as reflected in the official final standings. The scheduled final matchday is May 30, 2027, but the market may resolve earlier if Manchester United is mathematically guaranteed either to finish in 1st place or to be unable to finish in 1st place, with the Premier League officially confirming the relevant outcome. Other domestic cup competitions and European tournaments do not count toward this market. The primary source is the official Premier League website: https://www. premierleague. com. The primary source governs. If the Premier League season is cancelled or permanently abandoned without official final standings or an officially confirmed outcome, or if the Premier League retracts the official result, the market will be voided and all positions will resolve equally.",
+   "resolution_sources": [
+    "https://www.premierleague.com"
+   ],
+   "books": {
+    "yes": {
+     "bids": [
+      {
+       "price": 0.008,
+       "size": 2797.503778
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.01,
+       "size": 1302.496219
+      }
+     ],
+     "last": 0.009
+    },
+    "no": {
+     "bids": [
+      {
+       "price": 0.99,
+       "size": 1302.496219
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.992,
+       "size": 2797.503778
+      }
+     ],
+     "last": 0.991
+    }
+   }
+  },
+  {
    "slug": "will-manchester-city-be-relegated-or-expelled-from-2667",
    "title": "Will Manchester City be relegated or expelled from the Premier League for 2027/28?",
    "url": "https://beta.xo.market/event/will-manchester-city-be-relegated-or-expelled-from-2667?r=cryptotan01",
@@ -324,55 +383,6 @@
       }
      ],
      "last": 0.5
-    }
-   }
-  },
-  {
-   "slug": "will-manchester-united-win-the-202627-premier-leag-1779",
-   "title": "Will Manchester United win the 2026/27 Premier League?",
-   "url": "https://beta.xo.market/event/will-manchester-united-win-the-202627-premier-leag-1779?r=cryptotan01",
-   "creator": "Sergo7070s",
-   "is_ours": false,
-   "xo_price": 0.008,
-   "best_bid": null,
-   "best_ask": 0.01,
-   "liquidity_usd": 1.02,
-   "volume_usd": 43907.24,
-   "expires_at": "2027-05-30T23:59:59.000Z",
-   "group": "season",
-   "fixture": null,
-   "fair": null,
-   "fair_reason": "Fair price coming: not modelled yet.",
-   "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": null,
-   "status": "ACTIVE",
-   "horizon": "long",
-   "taker_fee_bps": 400,
-   "pitch": "Will Manchester United win the 2026/27 Premier League?",
-   "description": "This market resolves based on whether Manchester United finishes the 2026/27 Premier League season in 1st place and is officially declared the Premier League champion by the Premier League, as reflected in the official final standings. The scheduled final matchday is May 30, 2027, but the market may resolve earlier if Manchester United is mathematically guaranteed either to finish in 1st place or to be unable to finish in 1st place, with the Premier League officially confirming the relevant outcome. Other domestic cup competitions and European tournaments do not count toward this market. The primary source is the official Premier League website: https://www. premierleague. com. The primary source governs. If the Premier League season is cancelled or permanently abandoned without official final standings or an officially confirmed outcome, or if the Premier League retracts the official result, the market will be voided and all positions will resolve equally.",
-   "resolution_sources": [
-    "https://www.premierleague.com"
-   ],
-   "books": {
-    "yes": {
-     "bids": [],
-     "asks": [
-      {
-       "price": 0.01,
-       "size": 102.496219
-      }
-     ],
-     "last": 0.01
-    },
-    "no": {
-     "bids": [
-      {
-       "price": 0.99,
-       "size": 102.496219
-      }
-     ],
-     "asks": [],
-     "last": 0.99
     }
    }
   },
@@ -725,9 +735,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5126,
-    "low": 0.4126,
-    "high": 0.6126,
+    "p": 0.516,
+    "low": 0.416,
+    "high": 0.616,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -764,14 +774,14 @@
      },
      {
       "label": "Will Manchester City be expelled from the Premier League as a sanction?",
-      "value": "29.9%",
+      "value": "29.1%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 18,
+   "gap_pts": 19,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -863,9 +873,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5428,
-    "low": 0.4428,
-    "high": 0.6428,
+    "p": 0.5465,
+    "low": 0.4465,
+    "high": 0.6465,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -902,14 +912,14 @@
      },
      {
       "label": "Will Manchester City be expelled from the Premier League as a sanction?",
-      "value": "29.9%",
+      "value": "29.1%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 9,
+   "gap_pts": 10,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -947,9 +957,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0193,
+    "p": 0.0202,
     "low": 0,
-    "high": 0.1193,
+    "high": 0.1202,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 10) vs Spurs (now 14). Strictly more counts as YES.",
