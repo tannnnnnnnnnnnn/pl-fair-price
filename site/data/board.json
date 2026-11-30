@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T09:46:23Z",
+ "generated_at": "2026-11-30T09:56:17Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -22,8 +22,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.901,
-    "low": 0.801,
+    "p": 0.9029,
+    "low": 0.8029,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -336,8 +336,8 @@
    "xo_price": 0.008,
    "best_bid": 0.006,
    "best_ask": 0.01,
-   "liquidity_usd": 5.42,
-   "volume_usd": 45125.23,
+   "liquidity_usd": 4.66,
+   "volume_usd": 45201.42,
    "expires_at": "2027-05-30T23:59:59.000Z",
    "group": "season",
    "fixture": null,
@@ -364,7 +364,7 @@
      "asks": [
       {
        "price": 0.01,
-       "size": 368.099874
+       "size": 291.910231
       }
      ],
      "last": 0.008
@@ -373,7 +373,7 @@
      "bids": [
       {
        "price": 0.99,
-       "size": 368.099874
+       "size": 291.910231
       }
      ],
      "asks": [
@@ -735,16 +735,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5185,
-    "low": 0.4185,
-    "high": 0.6185,
+    "p": 0.522,
+    "low": 0.422,
+    "high": 0.622,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
     "inputs": [
      {
       "label": "Will Manchester City be deducted 0 Premier League points?",
-      "value": "24.0%",
+      "value": "23.0%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -754,7 +754,7 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "3.0%",
+      "value": "3.1%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -764,7 +764,7 @@
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "6.0%",
+      "value": "6.1%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -774,7 +774,7 @@
      },
      {
       "label": "Will Manchester City be expelled from the Premier League as a sanction?",
-      "value": "28.7%",
+      "value": "28.9%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      }
     ]
@@ -873,16 +873,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.549,
-    "low": 0.449,
-    "high": 0.649,
+    "p": 0.5531,
+    "low": 0.4531,
+    "high": 0.6531,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
     "inputs": [
      {
       "label": "Will Manchester City be deducted 0 Premier League points?",
-      "value": "24.0%",
+      "value": "23.0%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -892,7 +892,7 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "3.0%",
+      "value": "3.1%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -902,7 +902,7 @@
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "6.0%",
+      "value": "6.1%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -912,7 +912,7 @@
      },
      {
       "label": "Will Manchester City be expelled from the Premier League as a sanction?",
-      "value": "28.7%",
+      "value": "28.9%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      }
     ]
@@ -957,9 +957,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0222,
+    "p": 0.0243,
     "low": 0,
-    "high": 0.1222,
+    "high": 0.1242,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 10) vs Spurs (now 14). Strictly more counts as YES.",
