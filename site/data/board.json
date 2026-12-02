@@ -1,12 +1,139 @@
 {
- "generated_at": "2026-12-01T05:23:31Z",
+ "generated_at": "2026-12-02T00:17:13Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
-  "id": 13,
-  "deadline_utc": "2026-12-01T18:30:00Z"
+  "id": 14,
+  "deadline_utc": "2026-12-05T11:00:00Z"
  },
  "markets": [
+  {
+   "slug": "alexander-isak-vs-joo-pedro-most-premier-league-go-4016",
+   "title": "Alexander Isak vs Jo\u00e3o Pedro: Most Premier League Goals (2026/27)",
+   "url": "https://beta.xo.market/event/alexander-isak-vs-joo-pedro-most-premier-league-go-4016?r=cryptotan01",
+   "creator": "GuigsLuke",
+   "is_ours": false,
+   "xo_price": 0.694,
+   "best_bid": 0.654,
+   "best_ask": 0.734,
+   "liquidity_usd": 140.1,
+   "volume_usd": 66.0,
+   "expires_at": "2027-05-30T23:59:59.000Z",
+   "group": "season",
+   "fixture": null,
+   "fair": {
+    "p": 0.9059,
+    "low": 0.8059,
+    "high": 1,
+    "confidence": "low",
+    "method": "player_model",
+    "method_text": "Chance Isak has strictly more goals than Jo\u00e3o Pedro by 31 May (season totals). A tie counts as NO.",
+    "inputs": [
+     {
+      "label": "Isak: xG 6.88, xA 0.54 in 921 min, 11/12 starts",
+      "value": "28% of team goals, plays 95% next match",
+      "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "label": "Jo\u00e3o Pedro: xG 3.05, xA 0.31 in 521 min, 6/12 starts (FPL: 0% chance of playing)",
+      "value": "19% of team goals, plays 0% next match",
+      "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   },
+   "fair_reason": null,
+   "lock_at": "2027-05-30T15:00:00Z",
+   "gap_pts": 21,
+   "status": "ACTIVE",
+   "horizon": "long",
+   "taker_fee_bps": 400,
+   "pitch": "Haaland will likely win the Golden boot, so this is more of a race for 2nd. Both have started the season well",
+   "description": "This market resolves based on whether Alexander Isak or Jo\u00e3o Pedro scores more official Premier League goals during the 2026/27 season (running from August 21, 2026, to May 30, 2027). Goals scored in domestic cup competitions, European competitions, and international fixtures are excluded. Friendly matches are excluded. If both players finish the season with the same number of official Premier League goals, the market voids and all positions resolve equally. Primary source: Premier League Official Website (https://www. premierleague. com). If the primary source is unavailable, incomplete, or inconsistent, resolution falls back to BBC Sport (https://www. bbc. com/sport/football). The primary source governs in all cases. Secondary sources are used only if the primary source is unavailable. If the Premier League season is permanently abandoned before any matches are played or official statistics are permanently unavailable from all designated sources, the market voids and all positions resolve equally.",
+   "resolution_sources": [
+    "https://www.premierleague.com",
+    "https://www.bbc.com/sport/football"
+   ],
+   "books": {
+    "yes": {
+     "bids": [
+      {
+       "price": 0.654,
+       "size": 20.0
+      },
+      {
+       "price": 0.622,
+       "size": 20.0
+      },
+      {
+       "price": 0.59,
+       "size": 20.0
+      },
+      {
+       "price": 0.556,
+       "size": 20.0
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.734,
+       "size": 40.0
+      },
+      {
+       "price": 0.76,
+       "size": 40.0
+      },
+      {
+       "price": 0.786,
+       "size": 20.0
+      },
+      {
+       "price": 0.809,
+       "size": 20.0
+      }
+     ],
+     "last": 0.694
+    },
+    "no": {
+     "bids": [
+      {
+       "price": 0.266,
+       "size": 40.0
+      },
+      {
+       "price": 0.24,
+       "size": 40.0
+      },
+      {
+       "price": 0.214,
+       "size": 20.0
+      },
+      {
+       "price": 0.191,
+       "size": 20.0
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.346,
+       "size": 20.0
+      },
+      {
+       "price": 0.378,
+       "size": 20.0
+      },
+      {
+       "price": 0.41,
+       "size": 20.0
+      },
+      {
+       "price": 0.444,
+       "size": 20.0
+      }
+     ],
+     "last": 0.306
+    }
+   }
+  },
   {
    "slug": "will-manchester-united-win-3-consecutive-epl-match-9674",
    "title": "Will Manchester United win 3 consecutive EPL matches under Pochettino in 2026/27?",
@@ -16,7 +143,7 @@
    "xo_price": 0.505,
    "best_bid": 0.5,
    "best_ask": 0.51,
-   "liquidity_usd": 46.5,
+   "liquidity_usd": 61.5,
    "volume_usd": 5.94,
    "expires_at": "2027-05-31T23:59:59.000Z",
    "group": "season",
@@ -40,6 +167,10 @@
       {
        "price": 0.5,
        "size": 46.039219
+      },
+      {
+       "price": 0.3,
+       "size": 50.0
       }
      ],
      "asks": [
@@ -61,136 +192,13 @@
       {
        "price": 0.5,
        "size": 46.039219
+      },
+      {
+       "price": 0.7,
+       "size": 50.0
       }
      ],
      "last": 0.495
-    }
-   }
-  },
-  {
-   "slug": "alexander-isak-vs-joo-pedro-most-premier-league-go-4016",
-   "title": "Alexander Isak vs Jo\u00e3o Pedro: Most Premier League Goals (2026/27)",
-   "url": "https://beta.xo.market/event/alexander-isak-vs-joo-pedro-most-premier-league-go-4016?r=cryptotan01",
-   "creator": "GuigsLuke",
-   "is_ours": false,
-   "xo_price": 0.7495,
-   "best_bid": 0.713,
-   "best_ask": 0.786,
-   "liquidity_usd": 118.96,
-   "volume_usd": 26.0,
-   "expires_at": "2027-05-30T23:59:59.000Z",
-   "group": "season",
-   "fixture": null,
-   "fair": {
-    "p": 0.9057,
-    "low": 0.8057,
-    "high": 1,
-    "confidence": "low",
-    "method": "player_model",
-    "method_text": "Chance Isak has strictly more goals than Jo\u00e3o Pedro by 31 May (season totals). A tie counts as NO.",
-    "inputs": [
-     {
-      "label": "Isak: xG 6.88, xA 0.54 in 921 min, 11/12 starts",
-      "value": "28% of team goals, plays 95% next match",
-      "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
-     },
-     {
-      "label": "Jo\u00e3o Pedro: xG 3.05, xA 0.31 in 521 min, 6/12 starts (FPL: 0% chance of playing)",
-      "value": "18% of team goals, plays 0% next match",
-      "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
-     }
-    ]
-   },
-   "fair_reason": null,
-   "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 16,
-   "status": "ACTIVE",
-   "horizon": "long",
-   "taker_fee_bps": 400,
-   "pitch": "Haaland will likely win the Golden boot, so this is more of a race for 2nd. Both have started the season well",
-   "description": "This market resolves based on whether Alexander Isak or Jo\u00e3o Pedro scores more official Premier League goals during the 2026/27 season (running from August 21, 2026, to May 30, 2027). Goals scored in domestic cup competitions, European competitions, and international fixtures are excluded. Friendly matches are excluded. If both players finish the season with the same number of official Premier League goals, the market voids and all positions resolve equally. Primary source: Premier League Official Website (https://www. premierleague. com). If the primary source is unavailable, incomplete, or inconsistent, resolution falls back to BBC Sport (https://www. bbc. com/sport/football). The primary source governs in all cases. Secondary sources are used only if the primary source is unavailable. If the Premier League season is permanently abandoned before any matches are played or official statistics are permanently unavailable from all designated sources, the market voids and all positions resolve equally.",
-   "resolution_sources": [
-    "https://www.premierleague.com",
-    "https://www.bbc.com/sport/football"
-   ],
-   "books": {
-    "yes": {
-     "bids": [
-      {
-       "price": 0.713,
-       "size": 20.0
-      },
-      {
-       "price": 0.684,
-       "size": 20.0
-      },
-      {
-       "price": 0.654,
-       "size": 20.0
-      },
-      {
-       "price": 0.622,
-       "size": 20.0
-      }
-     ],
-     "asks": [
-      {
-       "price": 0.786,
-       "size": 20.0
-      },
-      {
-       "price": 0.809,
-       "size": 20.0
-      },
-      {
-       "price": 0.83,
-       "size": 20.0
-      },
-      {
-       "price": 0.85,
-       "size": 20.0
-      }
-     ],
-     "last": 0.75
-    },
-    "no": {
-     "bids": [
-      {
-       "price": 0.214,
-       "size": 20.0
-      },
-      {
-       "price": 0.191,
-       "size": 20.0
-      },
-      {
-       "price": 0.17,
-       "size": 20.0
-      },
-      {
-       "price": 0.15,
-       "size": 20.0
-      }
-     ],
-     "asks": [
-      {
-       "price": 0.287,
-       "size": 20.0
-      },
-      {
-       "price": 0.316,
-       "size": 20.0
-      },
-      {
-       "price": 0.346,
-       "size": 20.0
-      },
-      {
-       "price": 0.378,
-       "size": 20.0
-      }
-     ],
-     "last": 0.251
     }
    }
   },
@@ -209,23 +217,23 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.735,
-    "low": 0.705,
-    "high": 0.765,
+    "p": 0.745,
+    "low": 0.715,
+    "high": 0.775,
     "confidence": "high",
     "method": "polymarket",
     "method_text": "Taken straight from Polymarket's matching market: \"Will Arsenal win the 2026-27 English Premier League (EPL) Championship?\"",
     "inputs": [
      {
       "label": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
-      "value": "73.5% (spread 1c, $1,483,380 traded on this market)",
+      "value": "74.5% (spread 1c, $1,487,414 traded on this market)",
       "source_url": "https://polymarket.com/event/epl-2027-champion-20260701200428749"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 27,
+   "gap_pts": 28,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -277,7 +285,7 @@
    "xo_price": 0.4,
    "best_bid": 0.001,
    "best_ask": 0.999,
-   "liquidity_usd": 2393.76,
+   "liquidity_usd": 1908.64,
    "volume_usd": 0,
    "expires_at": "2027-06-30T22:59:00.000Z",
    "group": "season",
@@ -299,13 +307,13 @@
      "bids": [
       {
        "price": 0.001,
-       "size": 2854.1
+       "size": 3145.9
       }
      ],
      "asks": [
       {
        "price": 0.999,
-       "size": 2393.3
+       "size": 1907.4
       }
      ],
      "last": 0.5
@@ -314,65 +322,16 @@
      "bids": [
       {
        "price": 0.001,
-       "size": 2393.3
+       "size": 1907.4
       }
      ],
      "asks": [
       {
        "price": 0.999,
-       "size": 2854.1
+       "size": 3145.9
       }
      ],
      "last": 0.5
-    }
-   }
-  },
-  {
-   "slug": "will-manchester-united-win-the-202627-premier-leag-1779",
-   "title": "Will Manchester United win the 2026/27 Premier League?",
-   "url": "https://beta.xo.market/event/will-manchester-united-win-the-202627-premier-leag-1779?r=cryptotan01",
-   "creator": "Sergo7070s",
-   "is_ours": false,
-   "xo_price": 0.011,
-   "best_bid": null,
-   "best_ask": 0.01,
-   "liquidity_usd": 0.02,
-   "volume_usd": 45778.35,
-   "expires_at": "2027-05-30T23:59:59.000Z",
-   "group": "season",
-   "fixture": null,
-   "fair": null,
-   "fair_reason": "Fair price coming: not modelled yet.",
-   "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": null,
-   "status": "ACTIVE",
-   "horizon": "long",
-   "taker_fee_bps": 400,
-   "pitch": "Will Manchester United win the 2026/27 Premier League?",
-   "description": "This market resolves based on whether Manchester United finishes the 2026/27 Premier League season in 1st place and is officially declared the Premier League champion by the Premier League, as reflected in the official final standings. The scheduled final matchday is May 30, 2027, but the market may resolve earlier if Manchester United is mathematically guaranteed either to finish in 1st place or to be unable to finish in 1st place, with the Premier League officially confirming the relevant outcome. Other domestic cup competitions and European tournaments do not count toward this market. The primary source is the official Premier League website: https://www. premierleague. com. The primary source governs. If the Premier League season is cancelled or permanently abandoned without official final standings or an officially confirmed outcome, or if the Premier League retracts the official result, the market will be voided and all positions will resolve equally.",
-   "resolution_sources": [
-    "https://www.premierleague.com"
-   ],
-   "books": {
-    "yes": {
-     "bids": [],
-     "asks": [
-      {
-       "price": 0.01,
-       "size": 2.093619
-      }
-     ],
-     "last": 0.01
-    },
-    "no": {
-     "bids": [
-      {
-       "price": 0.99,
-       "size": 2.093619
-      }
-     ],
-     "asks": [],
-     "last": 0.99
     }
    }
   },
@@ -483,6 +442,55 @@
       }
      ],
      "last": 0.799
+    }
+   }
+  },
+  {
+   "slug": "will-manchester-united-win-the-202627-premier-leag-1779",
+   "title": "Will Manchester United win the 2026/27 Premier League?",
+   "url": "https://beta.xo.market/event/will-manchester-united-win-the-202627-premier-leag-1779?r=cryptotan01",
+   "creator": "Sergo7070s",
+   "is_ours": false,
+   "xo_price": 0.011,
+   "best_bid": null,
+   "best_ask": 0.01,
+   "liquidity_usd": 0.02,
+   "volume_usd": 45778.35,
+   "expires_at": "2027-05-30T23:59:59.000Z",
+   "group": "season",
+   "fixture": null,
+   "fair": null,
+   "fair_reason": "Fair price coming: not modelled yet.",
+   "lock_at": "2027-05-30T15:00:00Z",
+   "gap_pts": null,
+   "status": "ACTIVE",
+   "horizon": "long",
+   "taker_fee_bps": 400,
+   "pitch": "Will Manchester United win the 2026/27 Premier League?",
+   "description": "This market resolves based on whether Manchester United finishes the 2026/27 Premier League season in 1st place and is officially declared the Premier League champion by the Premier League, as reflected in the official final standings. The scheduled final matchday is May 30, 2027, but the market may resolve earlier if Manchester United is mathematically guaranteed either to finish in 1st place or to be unable to finish in 1st place, with the Premier League officially confirming the relevant outcome. Other domestic cup competitions and European tournaments do not count toward this market. The primary source is the official Premier League website: https://www. premierleague. com. The primary source governs. If the Premier League season is cancelled or permanently abandoned without official final standings or an officially confirmed outcome, or if the Premier League retracts the official result, the market will be voided and all positions will resolve equally.",
+   "resolution_sources": [
+    "https://www.premierleague.com"
+   ],
+   "books": {
+    "yes": {
+     "bids": [],
+     "asks": [
+      {
+       "price": 0.01,
+       "size": 2.093619
+      }
+     ],
+     "last": 0.01
+    },
+    "no": {
+     "bids": [
+      {
+       "price": 0.99,
+       "size": 2.093619
+      }
+     ],
+     "asks": [],
+     "last": 0.99
     }
    }
   },
@@ -686,7 +694,7 @@
    "group": "season",
    "fixture": null,
    "fair": null,
-   "fair_reason": "Two readings: season total (he has 3 already): 100%. only goals from now: 4%. They differ too much to show one number.",
+   "fair_reason": "Two readings: season total (he has 3 already): 100%. only goals from now: 3%. They differ too much to show one number.",
    "lock_at": "2026-12-19T12:30:00Z",
    "gap_pts": null,
    "status": "ACTIVE",
@@ -725,16 +733,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5123,
-    "low": 0.4123,
-    "high": 0.6123,
+    "p": 0.5425,
+    "low": 0.4425,
+    "high": 0.6425,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
     "inputs": [
      {
       "label": "Will Manchester City be deducted 0 Premier League points?",
-      "value": "25.5%",
+      "value": "23.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -749,12 +757,12 @@
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "5.9%",
+      "value": "13.6%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "5.9%",
+      "value": "5.7%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -764,14 +772,14 @@
      },
      {
       "label": "Will Manchester City be expelled from the Premier League as a sanction?",
-      "value": "28.5%",
+      "value": "28.6%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 18,
+   "gap_pts": 21,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -809,23 +817,23 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.34,
-    "low": 0.24,
-    "high": 0.44,
+    "p": 0.355,
+    "low": 0.255,
+    "high": 0.455,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Taken straight from Polymarket's matching market: \"Will Manchester City be stripped of a Premier League title by June 30, 2027?\" Polymarket only covers up to 30 Jun 2027 while this XO market runs longer, so treat it as a floor.",
     "inputs": [
      {
       "label": "Will Manchester City be stripped of a Premier League title by June 30, 2027?",
-      "value": "34.0% (spread 22c, $5,083 traded on this market)",
+      "value": "35.5% (spread 19c, $5,083 traded on this market)",
       "source_url": "https://polymarket.com/event/will-manchester-city-be-stripped-of-a-premier-league-title-by-june-30-2027"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": -32,
+   "gap_pts": -31,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -863,16 +871,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5433,
-    "low": 0.4433,
-    "high": 0.6433,
+    "p": 0.5783,
+    "low": 0.4783,
+    "high": 0.6783,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
     "inputs": [
      {
       "label": "Will Manchester City be deducted 0 Premier League points?",
-      "value": "25.5%",
+      "value": "23.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -887,12 +895,12 @@
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "5.9%",
+      "value": "13.6%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "5.9%",
+      "value": "5.7%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -902,14 +910,14 @@
      },
      {
       "label": "Will Manchester City be expelled from the Premier League as a sanction?",
-      "value": "28.5%",
+      "value": "28.6%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 9,
+   "gap_pts": 13,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -947,9 +955,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0174,
+    "p": 0.0179,
     "low": 0,
-    "high": 0.1174,
+    "high": 0.1179,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 10) vs Spurs (now 14). Strictly more counts as YES.",
@@ -1002,25 +1010,19 @@
    "liquidity_usd": 0,
    "volume_usd": 36.36,
    "expires_at": "2027-05-30T23:59:59.000Z",
-   "group": "fixture",
-   "fixture": {
-    "home": "COV",
-    "away": "IPS",
-    "home_name": "Coventry City",
-    "away_name": "Ipswich Town",
-    "kickoff_utc": "2026-12-01T20:00:00Z"
-   },
+   "group": "season",
+   "fixture": null,
    "fair": {
-    "p": 0.2292,
-    "low": 0.1292,
-    "high": 0.3292,
+    "p": 0.2047,
+    "low": 0.1047,
+    "high": 0.3047,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a few points lower (about 21% under a correlated model).",
     "inputs": [
      {
       "label": "Will Coventry City be relegated from the 2026-27 Premier League?",
-      "value": "51.5%",
+      "value": "46.0%",
       "source_url": "https://polymarket.com/event/premier-league-teams-relegated-2026-27"
      },
      {
@@ -1032,7 +1034,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": -32,
+   "gap_pts": -35,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
