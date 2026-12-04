@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-04T19:04:58Z)
+# VERIFY — PL Fair Price (2026-12-04T19:14:57Z)
 
 GW14 deadline 2026-12-05T11:00:00Z. 16 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -6,20 +6,20 @@ GW14 deadline 2026-12-05T11:00:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 
 | Fixture | GW | Poly raw H/D/A | Poly H/D/A | Kalshi H/D/A | Blend H/D/A | Model H/D/A | λ | Volume |
 |---|---|---|---|---|---|---|---|---|
-| CHE-LIV | 14 | 27.5/24.5/47.5 | 27.6/24.6/47.7 | 28.4/24.4/47.3 | 28.0/24.5/47.5 | 28.0/24.5/47.5 | 1.24-1.68 | $45,544 |
-| AVL-CRY | 14 | 58.5/22.5/18.5 | 58.8/22.6/18.6 | 58.8/22.6/18.6 | 58.8/22.6/18.6 | 58.8/22.6/18.6 | 1.88-0.96 | $15,238 |
-| BOU-HUL | 14 | 71.5/18.5/11.5 | 70.4/18.2/11.3 | 70.5/18.0/11.5 | 70.5/18.1/11.4 | 70.5/18.1/11.4 | 2.27-0.80 | $15,672 |
+| CHE-LIV | 14 | 27.5/24.5/47.5 | 27.6/24.6/47.7 | 28.4/24.4/47.3 | 28.0/24.5/47.5 | 28.0/24.5/47.5 | 1.24-1.68 | $46,302 |
+| AVL-CRY | 14 | 58.5/22.5/18.5 | 58.8/22.6/18.6 | 58.8/22.6/18.6 | 58.8/22.6/18.6 | 58.8/22.6/18.6 | 1.88-0.96 | $15,351 |
+| BOU-HUL | 14 | 71.5/18.5/11.5 | 70.4/18.2/11.3 | 70.5/18.0/11.5 | 70.5/18.1/11.4 | 70.5/18.1/11.4 | 2.27-0.80 | $19,038 |
 | LEE-IPS | 14 | 66.5/20.5/12.5 | 66.8/20.6/12.6 | 67.8/19.6/12.6 | 67.3/20.1/12.6 | 67.3/20.1/12.6 | 2.05-0.76 | $18,232 |
-| MUN-COV | 14 | 62.5/20.5/17.5 | 62.2/20.4/17.4 | 62.2/20.4/17.4 | 62.2/20.4/17.4 | 62.2/20.4/17.4 | 2.14-1.05 | $66,008 |
+| MUN-COV | 14 | 62.5/20.5/17.5 | 62.2/20.4/17.4 | 62.2/20.4/17.4 | 62.2/20.4/17.4 | 62.2/20.4/17.4 | 2.14-1.05 | $65,909 |
 | NFO-BHA | 14 | 31.5/28.5/40.5 | 31.3/28.4/40.3 | 31.3/28.4/40.3 | 31.3/28.4/40.3 | 31.3/28.4/40.3 | 1.09-1.27 | $5,787 |
-| BRE-MCI | 14 | 28.5/24.5/47.5 | 28.4/24.4/47.3 | 28.6/24.6/46.7 | 28.5/24.5/47.0 | 28.5/24.5/47.0 | 1.25-1.67 | $19,990 |
+| BRE-MCI | 14 | 28.5/24.5/47.5 | 28.4/24.4/47.3 | 28.6/24.6/46.7 | 28.5/24.5/47.0 | 28.5/24.5/47.0 | 1.25-1.67 | $20,166 |
 | NEW-SUN | 14 | 54.5/25.5/20.5 | 54.2/25.4/20.4 | 53.8/25.6/20.6 | 54.0/25.5/20.5 | 54.0/25.5/20.5 | 1.60-0.88 | $4,369 |
-| EVE-FUL | 14 | 40.5/28.5/31.5 | 40.3/28.4/31.3 | 40.7/28.6/30.7 | 40.5/28.5/31.0 | 40.5/28.5/31.0 | 1.26-1.07 | $1,760 |
-| TOT-ARS | 14 | 22.5/27.5/49.5 | 22.6/27.6/49.7 | 23.4/27.4/49.3 | 23.0/27.5/49.5 | 23.0/27.5/49.5 | 0.88-1.42 | $63,526 |
+| EVE-FUL | 14 | 40.5/28.5/31.5 | 40.3/28.4/31.3 | 40.7/28.6/30.7 | 40.5/28.5/31.0 | 40.5/28.5/31.0 | 1.26-1.07 | $1,782 |
+| TOT-ARS | 14 | 22.5/27.5/49.5 | 22.6/27.6/49.7 | 23.4/27.4/49.3 | 23.0/27.5/49.5 | 23.0/27.5/49.5 | 0.88-1.42 | $63,594 |
 | IPS-NEW | 15 | 32.0/26.0/43.0 | 31.7/25.7/42.6 | 31.0/26.0/43.0 | 31.3/25.9/42.8 | 31.3/25.9/42.8 | 1.24-1.49 | $19 |
-| FUL-BRE | 15 | 36.5/27.5/36.5 | 36.3/27.4/36.3 | 37.2/26.6/36.2 | 36.8/27.0/36.2 | 36.8/27.0/36.2 | 1.30-1.29 | $139 |
+| FUL-BRE | 15 | 36.0/27.0/36.0 | 36.4/27.3/36.4 | 37.2/26.6/36.2 | 36.8/27.0/36.3 | 36.8/27.0/36.3 | 1.30-1.29 | $139 |
 | LIV-LEE | 15 | 59.0/23.0/19.0 | 58.4/22.8/18.8 | 57.8/23.1/19.1 | 58.1/22.9/19.0 | 58.1/22.9/19.0 | 1.85-0.96 | $305 |
-| MCI-CHE | 15 | 64.0/19.0/17.0 | 64.0/19.0/17.0 | 64.5/19.0/16.5 | 64.2/19.0/16.8 | 64.2/19.0/16.7 | 2.34-1.12 | $661 |
+| MCI-CHE | 15 | 64.0/20.0/17.0 | 63.4/19.8/16.8 | 64.5/19.0/16.5 | 63.9/19.4/16.7 | 63.9/19.4/16.7 | 2.27-1.08 | $661 |
 | ARS-BOU | 15 | - | - | 61.1/22.2/16.7 | 61.1/22.2/16.7 | 61.1/22.2/16.7 | 1.90-0.88 | $674 |
 | BHA-EVE | 15 | - | - | 59.3/22.6/18.1 | 59.3/22.6/18.1 | 59.3/22.6/18.1 | 1.88-0.93 | $48 |
 | SUN-NFO | 15 | - | - | 30.2/29.6/40.2 | 30.2/29.6/40.2 | 30.2/29.6/40.2 | 0.99-1.19 | $40 |
@@ -27,7 +27,7 @@ GW14 deadline 2026-12-05T11:00:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 | CRY-MUN | 15 | - | - | 28.9/24.9/46.3 | 28.9/24.9/46.3 | 28.9/24.9/46.3 | 1.24-1.63 | $653 |
 | HUL-TOT | 15 | - | - | 19.2/23.7/57.1 | 19.2/23.7/57.1 | 19.2/23.7/57.1 | 0.92-1.77 | $40 |
 
-League average 2.75 goals per game from 130 finished matches; Dixon-Coles rho -0.02; mean fitted total 2.75.
+League average 2.75 goals per game from 130 finished matches; Dixon-Coles rho -0.02; mean fitted total 2.74.
 
 Team-ratings refit error on the priced matches: mean |Δlog λ| 0.172, max 0.601.
 
@@ -75,9 +75,9 @@ qg 0.408, qa 0.048, plays 0.95; xG 9.03, xA 0.96, 1159 min, 13/13 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 70 | 92.8 | 23 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 70 | 93.2 | 23 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
-| low | 47 | 1.3 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 11) vs Spurs (now 15). Strictly more counts as YES. |
+| low | 47 | 1.4 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 11) vs Spurs (now 15). Strictly more counts as YES. |
 | low | 33 | 48.0 | 15 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 69.5 | 23 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
 | low | 45 | 52.0 | 7 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
