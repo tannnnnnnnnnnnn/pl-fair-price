@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:30:50Z",
+ "generated_at": "2026-12-04T07:40:51Z",
  "gw": 14,
  "sources": [
   {
@@ -41,7 +41,7 @@
    "pos": "MID",
    "ours": 6.13,
    "eleven": 5.27,
-   "solio": 6.79,
+   "solio": 6.82,
    "pundit": 6.93,
    "fpl": 4.2
   },
@@ -63,7 +63,7 @@
    "pos": "DEF",
    "ours": 5.85,
    "eleven": 6.24,
-   "solio": 5.67,
+   "solio": 5.65,
    "pundit": 4.17,
    "fpl": 6.0
   },
@@ -74,7 +74,7 @@
    "pos": "MID",
    "ours": 5.79,
    "eleven": 6.31,
-   "solio": null,
+   "solio": 3.85,
    "pundit": 6.16,
    "fpl": 2.0
   },
@@ -96,7 +96,7 @@
    "pos": "DEF",
    "ours": 5.69,
    "eleven": 5.9,
-   "solio": 5.74,
+   "solio": 5.73,
    "pundit": 3.98,
    "fpl": 7.5
   },
@@ -173,7 +173,7 @@
    "pos": "FWD",
    "ours": 4.79,
    "eleven": 5.26,
-   "solio": 5.41,
+   "solio": 5.4,
    "pundit": 4.51,
    "fpl": 6.0
   },
@@ -184,7 +184,7 @@
    "pos": "MID",
    "ours": 4.78,
    "eleven": 5.54,
-   "solio": 4.73,
+   "solio": 4.72,
    "pundit": 4.67,
    "fpl": 2.5
   },
@@ -195,7 +195,7 @@
    "pos": "DEF",
    "ours": 4.76,
    "eleven": 5.31,
-   "solio": 4.45,
+   "solio": 4.46,
    "pundit": 3.47,
    "fpl": 3.0
   },
@@ -206,7 +206,7 @@
    "pos": "DEF",
    "ours": 4.75,
    "eleven": 4.99,
-   "solio": 5.13,
+   "solio": 5.14,
    "pundit": null,
    "fpl": 4.0
   },
@@ -228,7 +228,7 @@
    "pos": "DEF",
    "ours": 4.63,
    "eleven": 4.86,
-   "solio": 4.34,
+   "solio": 4.33,
    "pundit": 4.22,
    "fpl": 5.2
   },
@@ -250,7 +250,7 @@
    "pos": "FWD",
    "ours": 4.49,
    "eleven": 5.17,
-   "solio": 5.31,
+   "solio": 5.32,
    "pundit": 4.61,
    "fpl": 4.2
   },
@@ -261,7 +261,7 @@
    "pos": "DEF",
    "ours": 4.47,
    "eleven": 4.85,
-   "solio": 5.45,
+   "solio": 5.43,
    "pundit": 4.3,
    "fpl": 3.5
   },
@@ -314,11 +314,22 @@
    "name": "Vuskovic",
    "team": "BHA",
    "pos": "DEF",
-   "ours": 4.09,
+   "ours": 4.1,
    "eleven": 4.49,
    "solio": null,
    "pundit": 2.19,
    "fpl": 4.5
+  },
+  {
+   "id": 115,
+   "name": "De Cuyper",
+   "team": "BHA",
+   "pos": "DEF",
+   "ours": 4.07,
+   "eleven": 4.68,
+   "solio": 4.44,
+   "pundit": 3.27,
+   "fpl": 3.5
   },
   {
    "id": 356,
@@ -330,17 +341,6 @@
    "solio": null,
    "pundit": 2.75,
    "fpl": 4.0
-  },
-  {
-   "id": 115,
-   "name": "De Cuyper",
-   "team": "BHA",
-   "pos": "DEF",
-   "ours": 4.06,
-   "eleven": 4.68,
-   "solio": 4.44,
-   "pundit": 3.27,
-   "fpl": 3.5
   },
   {
    "id": 338,
@@ -387,17 +387,6 @@
    "fpl": 1.8
   },
   {
-   "id": 480,
-   "name": "Gibbs-White",
-   "team": "NFO",
-   "pos": "MID",
-   "ours": 3.91,
-   "eleven": 4.22,
-   "solio": 4.75,
-   "pundit": 5.01,
-   "fpl": 7.0
-  },
-  {
    "id": 418,
    "name": "Maguire",
    "team": "MUN",
@@ -407,6 +396,17 @@
    "solio": null,
    "pundit": null,
    "fpl": 0.5
+  },
+  {
+   "id": 480,
+   "name": "Gibbs-White",
+   "team": "NFO",
+   "pos": "MID",
+   "ours": 3.89,
+   "eleven": 4.22,
+   "solio": 4.75,
+   "pundit": 5.01,
+   "fpl": 7.0
   },
   {
    "id": 15,
@@ -446,7 +446,7 @@
    "name": "Murillo",
    "team": "NFO",
    "pos": "DEF",
-   "ours": 3.83,
+   "ours": 3.84,
    "eleven": 4.38,
    "solio": 3.74,
    "pundit": 3.0,
@@ -457,7 +457,7 @@
    "name": "Gomez",
    "team": "BHA",
    "pos": "MID",
-   "ours": 3.82,
+   "ours": 3.81,
    "eleven": 4.05,
    "solio": null,
    "pundit": 3.33,
@@ -666,7 +666,7 @@
    "name": "Groß",
    "team": "BHA",
    "pos": "MID",
-   "ours": 3.49,
+   "ours": 3.48,
    "eleven": 3.97,
    "solio": 4.29,
    "pundit": 3.94,
@@ -739,6 +739,17 @@
    "fpl": 2.8
   },
   {
+   "id": 469,
+   "name": "N.Williams",
+   "team": "NFO",
+   "pos": "DEF",
+   "ours": 3.38,
+   "eleven": 3.79,
+   "solio": null,
+   "pundit": 3.04,
+   "fpl": 1.5
+  },
+  {
    "id": 226,
    "name": "Pickford",
    "team": "EVE",
@@ -759,17 +770,6 @@
    "solio": null,
    "pundit": 4.18,
    "fpl": 4.0
-  },
-  {
-   "id": 469,
-   "name": "N.Williams",
-   "team": "NFO",
-   "pos": "DEF",
-   "ours": 3.37,
-   "eleven": 3.79,
-   "solio": null,
-   "pundit": 3.04,
-   "fpl": 1.5
   },
   {
    "id": 391,
@@ -798,7 +798,7 @@
    "name": "Verbruggen",
    "team": "BHA",
    "pos": "GK",
-   "ours": 3.33,
+   "ours": 3.34,
    "eleven": 3.09,
    "solio": null,
    "pundit": 3.48,
@@ -822,7 +822,7 @@
    "pos": "MID",
    "ours": 3.31,
    "eleven": 3.67,
-   "solio": 3.75,
+   "solio": 3.74,
    "pundit": 2.1,
    "fpl": 0.8
   },
@@ -932,7 +932,7 @@
    "pos": "MID",
    "ours": 3.23,
    "eleven": 5.58,
-   "solio": 4.56,
+   "solio": 4.57,
    "pundit": 5.42,
    "fpl": 6.2
   },
@@ -1029,11 +1029,22 @@
    "name": "Muñoz",
    "team": "NFO",
    "pos": "DEF",
-   "ours": 3.14,
+   "ours": 3.16,
    "eleven": 3.78,
    "solio": null,
    "pundit": 3.15,
    "fpl": 2.5
+  },
+  {
+   "id": 474,
+   "name": "Jair Cunha",
+   "team": "NFO",
+   "pos": "DEF",
+   "ours": 3.13,
+   "eleven": 3.49,
+   "solio": null,
+   "pundit": 2.68,
+   "fpl": 3.8
   },
   {
    "id": 257,
@@ -1045,17 +1056,6 @@
    "solio": null,
    "pundit": 2.8,
    "fpl": 2.0
-  },
-  {
-   "id": 474,
-   "name": "Jair Cunha",
-   "team": "NFO",
-   "pos": "DEF",
-   "ours": 3.12,
-   "eleven": 3.49,
-   "solio": null,
-   "pundit": 2.68,
-   "fpl": 3.8
   },
   {
    "id": 244,
@@ -1086,7 +1086,7 @@
    "pos": "DEF",
    "ours": 3.1,
    "eleven": 3.83,
-   "solio": 3.34,
+   "solio": 3.31,
    "pundit": 1.54,
    "fpl": 3.0
   },
@@ -1102,6 +1102,17 @@
    "fpl": 4.8
   },
   {
+   "id": 467,
+   "name": "Sels",
+   "team": "NFO",
+   "pos": "GK",
+   "ours": 3.09,
+   "eleven": 2.9,
+   "solio": null,
+   "pundit": 3.35,
+   "fpl": 2.0
+  },
+  {
    "id": 350,
    "name": "A.Becker",
    "team": "LIV",
@@ -1111,17 +1122,6 @@
    "solio": null,
    "pundit": 3.29,
    "fpl": 4.0
-  },
-  {
-   "id": 467,
-   "name": "Sels",
-   "team": "NFO",
-   "pos": "GK",
-   "ours": 3.07,
-   "eleven": 2.9,
-   "solio": null,
-   "pundit": 3.35,
-   "fpl": 2.0
   },
   {
    "id": 572,
@@ -1218,7 +1218,7 @@
    "pos": "MID",
    "ours": 2.97,
    "eleven": 3.91,
-   "solio": 4.42,
+   "solio": 4.41,
    "pundit": null,
    "fpl": 3.8
   },
@@ -1322,17 +1322,6 @@
    "fpl": 2.5
   },
   {
-   "id": 138,
-   "name": "Kostoulas",
-   "team": "BHA",
-   "pos": "FWD",
-   "ours": 2.78,
-   "eleven": 3.93,
-   "solio": null,
-   "pundit": 2.85,
-   "fpl": 1.2
-  },
-  {
    "id": 129,
    "name": "Ayari",
    "team": "BHA",
@@ -1342,6 +1331,17 @@
    "solio": null,
    "pundit": 2.82,
    "fpl": 2.2
+  },
+  {
+   "id": 138,
+   "name": "Kostoulas",
+   "team": "BHA",
+   "pos": "FWD",
+   "ours": 2.77,
+   "eleven": 3.93,
+   "solio": null,
+   "pundit": 2.85,
+   "fpl": 1.2
   },
   {
    "id": 481,
@@ -1465,17 +1465,6 @@
    "fpl": 0.2
   },
   {
-   "id": 486,
-   "name": "McAtee",
-   "team": "NFO",
-   "pos": "MID",
-   "ours": 2.63,
-   "eleven": 2.93,
-   "solio": null,
-   "pundit": 3.17,
-   "fpl": 1.7
-  },
-  {
    "id": 316,
    "name": "Emersonn",
    "team": "IPS",
@@ -1485,6 +1474,17 @@
    "solio": null,
    "pundit": 2.03,
    "fpl": 2.2
+  },
+  {
+   "id": 486,
+   "name": "McAtee",
+   "team": "NFO",
+   "pos": "MID",
+   "ours": 2.62,
+   "eleven": 2.93,
+   "solio": null,
+   "pundit": 3.17,
+   "fpl": 1.7
   },
   {
    "id": 88,
@@ -1751,6 +1751,17 @@
    "fpl": 2.2
   },
   {
+   "id": 113,
+   "name": "F.Kadıoğlu",
+   "team": "BHA",
+   "pos": "DEF",
+   "ours": 2.26,
+   "eleven": 3.42,
+   "solio": null,
+   "pundit": 2.79,
+   "fpl": 3.0
+  },
+  {
    "id": 75,
    "name": "Christie",
    "team": "BOU",
@@ -1759,17 +1770,6 @@
    "eleven": 3.38,
    "solio": null,
    "pundit": 2.55,
-   "fpl": 3.0
-  },
-  {
-   "id": 113,
-   "name": "F.Kadıoğlu",
-   "team": "BHA",
-   "pos": "DEF",
-   "ours": 2.25,
-   "eleven": 3.42,
-   "solio": null,
-   "pundit": 2.79,
    "fpl": 3.0
   },
   {
@@ -1806,17 +1806,6 @@
    "fpl": 1.2
   },
   {
-   "id": 483,
-   "name": "Ndoye",
-   "team": "NFO",
-   "pos": "MID",
-   "ours": 2.22,
-   "eleven": 3.04,
-   "solio": null,
-   "pundit": 2.84,
-   "fpl": 0.5
-  },
-  {
    "id": 279,
    "name": "Ajayi",
    "team": "HUL",
@@ -1826,6 +1815,17 @@
    "solio": null,
    "pundit": 1.68,
    "fpl": 4.8
+  },
+  {
+   "id": 483,
+   "name": "Ndoye",
+   "team": "NFO",
+   "pos": "MID",
+   "ours": 2.21,
+   "eleven": 3.04,
+   "solio": null,
+   "pundit": 2.84,
+   "fpl": 0.5
   },
   {
    "id": 175,
@@ -1988,7 +1988,7 @@
    "pos": "DEF",
    "ours": 2.02,
    "eleven": 3.28,
-   "solio": 2.85,
+   "solio": 2.86,
    "pundit": 1.89,
    "fpl": 3.5
   },
@@ -2305,7 +2305,7 @@
    "name": "Igor Jesus",
    "team": "NFO",
    "pos": "FWD",
-   "ours": 1.48,
+   "ours": 1.47,
    "eleven": 2.5,
    "solio": null,
    "pundit": 2.23,
@@ -2659,7 +2659,7 @@
    "pos": "FWD",
    "ours": 0.96,
    "eleven": 1.59,
-   "solio": 3.21,
+   "solio": null,
    "pundit": 2.45,
    "fpl": 5.8
   },
@@ -3781,7 +3781,7 @@
    "pos": "MID",
    "ours": null,
    "eleven": null,
-   "solio": 3.39,
+   "solio": 3.38,
    "pundit": 2.22,
    "fpl": 2.8
   },
@@ -3825,7 +3825,7 @@
    "pos": "DEF",
    "ours": null,
    "eleven": null,
-   "solio": 3.22,
+   "solio": 3.19,
    "pundit": 1.54,
    "fpl": 3.2
   },
