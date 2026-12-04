@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:23:50Z",
+ "generated_at": "2026-12-04T15:33:47Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -90,8 +90,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.931,
-    "low": 0.831,
+    "p": 0.9283,
+    "low": 0.8283,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -293,7 +293,7 @@
    "xo_price": 0.4,
    "best_bid": 0.001,
    "best_ask": 0.999,
-   "liquidity_usd": 1357.04,
+   "liquidity_usd": 4210.98,
    "volume_usd": 0,
    "expires_at": "2027-06-30T22:59:00.000Z",
    "group": "season",
@@ -315,13 +315,13 @@
      "bids": [
       {
        "price": 0.001,
-       "size": 694.5
+       "size": 1194.3
       }
      ],
      "asks": [
       {
        "price": 0.999,
-       "size": 1357.7
+       "size": 4214.0
       }
      ],
      "last": 0.5
@@ -330,13 +330,13 @@
      "bids": [
       {
        "price": 0.001,
-       "size": 1357.7
+       "size": 4214.0
       }
      ],
      "asks": [
       {
        "price": 0.999,
-       "size": 694.5
+       "size": 1194.3
       }
      ],
      "last": 0.5
@@ -511,7 +511,7 @@
    "xo_price": 0.3,
    "best_bid": 0.3,
    "best_ask": 0.999,
-   "liquidity_usd": 2302.51,
+   "liquidity_usd": 5005.0,
    "volume_usd": 0,
    "expires_at": "2027-05-30T23:59:59.000Z",
    "group": "season",
@@ -539,7 +539,7 @@
      "asks": [
       {
        "price": 0.999,
-       "size": 2294.8
+       "size": 5000.0
       }
      ],
      "last": 0.65
@@ -548,7 +548,7 @@
      "bids": [
       {
        "price": 0.001,
-       "size": 2294.8
+       "size": 5000.0
       }
      ],
      "asks": [
@@ -800,9 +800,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4982,
-    "low": 0.3982,
-    "high": 0.5982,
+    "p": 0.4986,
+    "low": 0.3986,
+    "high": 0.5986,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -824,7 +824,7 @@
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "15.2%",
+      "value": "15.3%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -938,9 +938,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5391,
-    "low": 0.4391,
-    "high": 0.6391,
+    "p": 0.5395,
+    "low": 0.4395,
+    "high": 0.6395,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -962,7 +962,7 @@
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "15.2%",
+      "value": "15.3%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -1022,9 +1022,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0141,
+    "p": 0.0126,
     "low": 0,
-    "high": 0.1141,
+    "high": 0.1126,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 11) vs Spurs (now 15). Strictly more counts as YES.",
