@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:41:20Z",
+ "generated_at": "2026-12-05T16:51:21Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -145,8 +145,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.912,
-    "low": 0.812,
+    "p": 0.9128,
+    "low": 0.8128,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -342,7 +342,7 @@
    "xo_price": 0.4,
    "best_bid": 0.001,
    "best_ask": 0.999,
-   "liquidity_usd": 5000.0,
+   "liquidity_usd": 2285.72,
    "volume_usd": 0,
    "expires_at": "2027-06-30T22:59:00.000Z",
    "group": "season",
@@ -370,7 +370,7 @@
      "asks": [
       {
        "price": 0.999,
-       "size": 5000.0
+       "size": 2283.0
       }
      ],
      "last": 0.5
@@ -379,7 +379,7 @@
      "bids": [
       {
        "price": 0.001,
-       "size": 5000.0
+       "size": 2283.0
       }
      ],
      "asks": [
@@ -769,7 +769,7 @@
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      },
      {
-      "label": "B.Fernandes: xG 4.61, xA 2.63 in 1082 min, 13/13 starts",
+      "label": "B.Fernandes: xG 4.61, xA 3.01 in 1091 min, 13/13 starts",
       "value": "19% of team goals, plays 95% next match",
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      }
@@ -825,7 +825,7 @@
    "group": "season",
    "fixture": null,
    "fair": null,
-   "fair_reason": "Two readings: season total (he has 3 already): 100%. only goals from now: 1%. They differ too much to show one number.",
+   "fair_reason": "Two readings: season total (he has 3 already): 100%. only goals from now: 2%. They differ too much to show one number.",
    "lock_at": "2026-12-19T12:30:00Z",
    "gap_pts": null,
    "status": "ACTIVE",
@@ -864,9 +864,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5038,
-    "low": 0.4038,
-    "high": 0.6038,
+    "p": 0.504,
+    "low": 0.404,
+    "high": 0.604,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -1002,9 +1002,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5416,
-    "low": 0.4416,
-    "high": 0.6416,
+    "p": 0.5418,
+    "low": 0.4418,
+    "high": 0.6418,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -1086,9 +1086,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0099,
+    "p": 0.0118,
     "low": 0,
-    "high": 0.1099,
+    "high": 0.1119,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 11) vs Spurs (now 15). Strictly more counts as YES.",
