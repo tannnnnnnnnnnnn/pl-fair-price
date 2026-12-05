@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:08:43Z",
+ "generated_at": "2026-12-05T08:18:43Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -22,8 +22,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9317,
-    "low": 0.8317,
+    "p": 0.9291,
+    "low": 0.8291,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -344,6 +344,65 @@
    }
   },
   {
+   "slug": "will-manchester-united-finish-the-202627-premier-l-3079",
+   "title": "Will Manchester United finish the 2026/27 Premier League season in the relegation zone?",
+   "url": "https://beta.xo.market/event/will-manchester-united-finish-the-202627-premier-l-3079?r=cryptotan01",
+   "creator": "0xAizek",
+   "is_ours": false,
+   "xo_price": 0.3,
+   "best_bid": 0.3,
+   "best_ask": 0.999,
+   "liquidity_usd": 5005.0,
+   "volume_usd": 0,
+   "expires_at": "2027-05-30T23:59:59.000Z",
+   "group": "season",
+   "fixture": null,
+   "fair": null,
+   "fair_reason": "Fair price coming: not modelled yet.",
+   "lock_at": "2027-05-30T15:00:00Z",
+   "gap_pts": null,
+   "status": "ACTIVE",
+   "horizon": "long",
+   "taker_fee_bps": 400,
+   "pitch": "Can the Red Devils turn things around, or are we about to witness one of football's biggest shocks?",
+   "description": "This market resolves based on whether Manchester United finishes the 2026/27 Premier League season in positions 18, 19, or 20 according to the official final league table published by the Premier League on May 30, 2027. Primary source: Premier League (https://www. premierleague. com). The primary source governs. If the season is cancelled or abandoned without official final standings or the official final standings are permanently retracted, the market voids and all positions resolve equally.",
+   "resolution_sources": [
+    "https://www.premierleague.com"
+   ],
+   "books": {
+    "yes": {
+     "bids": [
+      {
+       "price": 0.3,
+       "size": 33.333333
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.999,
+       "size": 5000.0
+      }
+     ],
+     "last": 0.65
+    },
+    "no": {
+     "bids": [
+      {
+       "price": 0.001,
+       "size": 5000.0
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.7,
+       "size": 33.333333
+      }
+     ],
+     "last": 0.351
+    }
+   }
+  },
+  {
    "slug": "will-manchester-united-receive-12-red-cards-in-202-6503",
    "title": "Will Manchester United receive 12+ red cards in 2026/27?",
    "url": "https://beta.xo.market/event/will-manchester-united-receive-12-red-cards-in-202-6503?r=cryptotan01",
@@ -499,65 +558,6 @@
      ],
      "asks": [],
      "last": 0.99
-    }
-   }
-  },
-  {
-   "slug": "will-manchester-united-finish-the-202627-premier-l-3079",
-   "title": "Will Manchester United finish the 2026/27 Premier League season in the relegation zone?",
-   "url": "https://beta.xo.market/event/will-manchester-united-finish-the-202627-premier-l-3079?r=cryptotan01",
-   "creator": "0xAizek",
-   "is_ours": false,
-   "xo_price": 0.3,
-   "best_bid": 0.3,
-   "best_ask": 0.999,
-   "liquidity_usd": 5005.0,
-   "volume_usd": 0,
-   "expires_at": "2027-05-30T23:59:59.000Z",
-   "group": "season",
-   "fixture": null,
-   "fair": null,
-   "fair_reason": "Fair price coming: not modelled yet.",
-   "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": null,
-   "status": "ACTIVE",
-   "horizon": "long",
-   "taker_fee_bps": 400,
-   "pitch": "Can the Red Devils turn things around, or are we about to witness one of football's biggest shocks?",
-   "description": "This market resolves based on whether Manchester United finishes the 2026/27 Premier League season in positions 18, 19, or 20 according to the official final league table published by the Premier League on May 30, 2027. Primary source: Premier League (https://www. premierleague. com). The primary source governs. If the season is cancelled or abandoned without official final standings or the official final standings are permanently retracted, the market voids and all positions resolve equally.",
-   "resolution_sources": [
-    "https://www.premierleague.com"
-   ],
-   "books": {
-    "yes": {
-     "bids": [
-      {
-       "price": 0.3,
-       "size": 33.333333
-      }
-     ],
-     "asks": [
-      {
-       "price": 0.999,
-       "size": 5000.0
-      }
-     ],
-     "last": 0.65
-    },
-    "no": {
-     "bids": [
-      {
-       "price": 0.001,
-       "size": 5000.0
-      }
-     ],
-     "asks": [
-      {
-       "price": 0.7,
-       "size": 33.333333
-      }
-     ],
-     "last": 0.351
     }
    }
   },
@@ -1022,9 +1022,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0137,
+    "p": 0.012,
     "low": 0,
-    "high": 0.1137,
+    "high": 0.112,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 11) vs Spurs (now 15). Strictly more counts as YES.",
