@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:31:14Z",
+ "generated_at": "2026-12-05T16:41:20Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -145,8 +145,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9125,
-    "low": 0.8125,
+    "p": 0.912,
+    "low": 0.812,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -407,23 +407,23 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.715,
-    "low": 0.685,
-    "high": 0.745,
+    "p": 0.725,
+    "low": 0.695,
+    "high": 0.755,
     "confidence": "high",
     "method": "polymarket",
     "method_text": "Taken straight from Polymarket's matching market: \"Will Arsenal win the 2026-27 English Premier League (EPL) Championship?\"",
     "inputs": [
      {
       "label": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
-      "value": "71.5% (spread 1c, $1,525,045 traded on this market)",
+      "value": "72.5% (spread 1c, $1,525,045 traded on this market)",
       "source_url": "https://polymarket.com/event/epl-2027-champion-20260701200428749"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 25,
+   "gap_pts": 26,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -769,7 +769,7 @@
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      },
      {
-      "label": "B.Fernandes: xG 4.61, xA 2.63 in 1080 min, 12/13 starts",
+      "label": "B.Fernandes: xG 4.61, xA 2.63 in 1082 min, 13/13 starts",
       "value": "19% of team goals, plays 95% next match",
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      }
@@ -864,9 +864,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5036,
-    "low": 0.4036,
-    "high": 0.6036,
+    "p": 0.5038,
+    "low": 0.4038,
+    "high": 0.6038,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -948,23 +948,23 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.35,
-    "low": 0.25,
-    "high": 0.45,
+    "p": 0.345,
+    "low": 0.245,
+    "high": 0.445,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Taken straight from Polymarket's matching market: \"Will Manchester City be stripped of a Premier League title by June 30, 2027?\" Polymarket only covers up to 30 Jun 2027 while this XO market runs longer, so treat it as a floor.",
     "inputs": [
      {
       "label": "Will Manchester City be stripped of a Premier League title by June 30, 2027?",
-      "value": "35.0% (spread 18c, $5,147 traded on this market)",
+      "value": "34.5% (spread 19c, $5,147 traded on this market)",
       "source_url": "https://polymarket.com/event/will-manchester-city-be-stripped-of-a-premier-league-title-by-june-30-2027"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": -31,
+   "gap_pts": -32,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -1002,9 +1002,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5414,
-    "low": 0.4414,
-    "high": 0.6414,
+    "p": 0.5416,
+    "low": 0.4416,
+    "high": 0.6416,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -1086,9 +1086,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0112,
+    "p": 0.0099,
     "low": 0,
-    "high": 0.1111,
+    "high": 0.1099,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 11) vs Spurs (now 15). Strictly more counts as YES.",
@@ -1144,28 +1144,28 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.2137,
-    "low": 0.1137,
-    "high": 0.3137,
+    "p": 0.198,
+    "low": 0.098,
+    "high": 0.298,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a few points lower (about 21% under a correlated model).",
     "inputs": [
      {
       "label": "Will Coventry City be relegated from the 2026-27 Premier League?",
-      "value": "37.5%",
+      "value": "37.0%",
       "source_url": "https://polymarket.com/event/premier-league-teams-relegated-2026-27"
      },
      {
       "label": "Will Ipswich Town be relegated from the 2026-27 Premier League?",
-      "value": "57.0%",
+      "value": "53.5%",
       "source_url": "https://polymarket.com/event/premier-league-teams-relegated-2026-27"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": -34,
+   "gap_pts": -35,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -2520,6 +2520,7 @@
  "live": [
   "AVL-CRY",
   "BOU-HUL",
-  "LEE-IPS"
+  "LEE-IPS",
+  "MUN-COV"
  ]
 }
