@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-05T15:10:47Z)
+# VERIFY — PL Fair Price (2026-12-05T15:20:52Z)
 
 GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -6,25 +6,25 @@ GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 
 | Fixture | GW | Poly raw H/D/A | Poly H/D/A | Kalshi H/D/A | Blend H/D/A | Model H/D/A | λ | Volume |
 |---|---|---|---|---|---|---|---|---|
-| NFO-BHA | 14 | 29.5/28.5/42.5 | 29.4/28.4/42.3 | 29.6/28.6/41.7 | 29.5/28.5/42.0 | 29.5/28.5/42.0 | 1.12-1.38 | $31,386 |
-| BRE-MCI | 14 | 28.5/25.5/46.5 | 28.4/25.4/46.3 | 28.6/24.6/46.7 | 28.5/25.0/46.5 | 28.5/25.0/46.5 | 1.32-1.74 | $84,097 |
-| NEW-SUN | 14 | 53.5/26.5/20.5 | 53.2/26.4/20.4 | 53.8/25.6/20.6 | 53.5/26.0/20.5 | 53.5/26.0/20.5 | 1.66-0.94 | $8,929 |
-| EVE-FUL | 14 | 40.5/28.5/30.5 | 40.7/28.6/30.7 | 40.7/28.6/30.7 | 40.7/28.6/30.7 | 40.7/28.6/30.7 | 1.35-1.14 | $3,263 |
-| TOT-ARS | 14 | 23.5/27.5/49.5 | 23.4/27.4/49.3 | 23.4/27.4/49.3 | 23.4/27.4/49.3 | 23.4/27.4/49.3 | 0.98-1.54 | $78,273 |
-| IPS-NEW | 15 | 31.5/26.5/42.0 | 31.5/26.5/42.0 | 31.3/26.3/42.4 | 31.4/26.4/42.2 | 31.4/26.4/42.2 | 1.31-1.55 | $22 |
-| FUL-BRE | 15 | 37.0/27.5/36.5 | 36.6/27.2/36.1 | 37.2/26.6/36.2 | 36.9/26.9/36.2 | 36.9/26.9/36.2 | 1.41-1.39 | $158 |
-| LIV-LEE | 15 | 53.5/24.0/22.0 | 53.8/24.1/22.1 | 53.5/24.0/22.5 | 53.6/24.1/22.3 | 53.6/24.1/22.3 | 1.87-1.14 | $1,250 |
-| MCI-CHE | 15 | 63.5/20.0/17.0 | 63.2/19.9/16.9 | 64.0/19.3/16.8 | 63.6/19.6/16.8 | 63.6/19.6/16.8 | 2.39-1.18 | $766 |
-| ARS-BOU | 15 | 54.5/53.0/49.5 | 34.7/33.8/31.5 | 61.0/22.0/17.0 | 47.9/27.9/24.3 | 47.9/27.9/24.3 | 1.49-0.99 | $694 |
-| BHA-EVE | 15 | 74.0/56.0/52.5 | 40.5/30.7/28.8 | 59.3/22.6/18.1 | 49.9/26.6/23.4 | 49.9/26.6/23.4 | 1.60-1.02 | $48 |
-| SUN-NFO | 15 | 56.5/57.0/53.0 | 33.9/34.2/31.8 | 30.2/29.6/40.2 | 32.0/31.9/36.0 | 32.0/31.9/36.0 | 1.00-1.08 | $40 |
-| COV-AVL | 15 | - | - | 25.1/24.6/50.3 | 25.1/24.6/50.3 | 25.1/24.6/50.3 | 1.22-1.80 | $37 |
-| CRY-MUN | 15 | - | - | 28.5/25.0/46.5 | 28.5/25.0/46.5 | 28.5/25.0/46.5 | 1.32-1.74 | $734 |
-| HUL-TOT | 15 | - | - | 19.6/24.1/56.3 | 19.6/24.1/56.3 | 19.6/24.1/56.3 | 1.01-1.85 | $41 |
+| NFO-BHA | 14 | 29.5/28.5/42.5 | 29.4/28.4/42.3 | 29.6/28.6/41.7 | 29.5/28.5/42.0 | 29.5/28.5/42.0 | 1.08-1.34 | $34,218 |
+| BRE-MCI | 14 | 28.5/25.5/46.5 | 28.4/25.4/46.3 | 28.6/24.6/46.7 | 28.5/25.0/46.5 | 28.5/25.0/46.5 | 1.28-1.69 | $87,363 |
+| NEW-SUN | 14 | 53.5/26.5/20.5 | 53.2/26.4/20.4 | 53.8/25.6/20.6 | 53.5/26.0/20.5 | 53.5/26.0/20.5 | 1.62-0.91 | $8,940 |
+| EVE-FUL | 14 | 40.5/28.5/30.5 | 40.7/28.6/30.7 | 40.7/28.6/30.7 | 40.7/28.6/30.7 | 40.7/28.6/30.7 | 1.31-1.11 | $3,263 |
+| TOT-ARS | 14 | 23.5/27.5/49.5 | 23.4/27.4/49.3 | 23.4/27.4/49.3 | 23.4/27.4/49.3 | 23.4/27.4/49.3 | 0.95-1.49 | $78,786 |
+| IPS-NEW | 15 | 31.5/26.5/42.0 | 31.5/26.5/42.0 | 31.3/26.3/42.4 | 31.4/26.4/42.2 | 31.4/26.4/42.2 | 1.27-1.51 | $22 |
+| FUL-BRE | 15 | 36.5/27.5/36.5 | 36.3/27.4/36.3 | 37.2/26.6/36.2 | 36.8/27.0/36.2 | 36.8/27.0/36.2 | 1.36-1.35 | $158 |
+| LIV-LEE | 15 | 53.5/24.0/22.0 | 53.8/24.1/22.1 | 53.5/24.0/22.5 | 53.6/24.1/22.3 | 53.6/24.1/22.3 | 1.82-1.10 | $1,270 |
+| MCI-CHE | 15 | 63.5/20.0/17.5 | 62.9/19.8/17.3 | 64.0/19.3/16.8 | 63.4/19.5/17.0 | 63.4/19.5/17.0 | 2.34-1.16 | $766 |
+| ARS-BOU | 15 | 60.0/21.5/16.5 | 61.2/21.9/16.8 | 61.3/21.6/17.1 | 61.3/21.8/17.0 | 61.3/21.8/17.0 | 2.03-0.98 | $694 |
+| BHA-EVE | 15 | 59.0/22.5/17.5 | 59.6/22.7/17.7 | 59.3/22.6/18.1 | 59.4/22.7/17.9 | 59.4/22.7/17.9 | 1.94-0.97 | $48 |
+| SUN-NFO | 15 | 29.5/29.0/39.0 | 30.3/29.7/40.0 | 30.3/29.3/40.4 | 30.3/29.5/40.2 | 30.3/29.5/40.2 | 1.05-1.25 | $40 |
+| COV-AVL | 15 | - | - | 25.1/24.6/50.3 | 25.1/24.6/50.3 | 25.1/24.6/50.3 | 1.18-1.75 | $37 |
+| CRY-MUN | 15 | - | - | 30.8/25.6/43.6 | 30.8/25.6/43.6 | 30.8/25.6/43.6 | 1.31-1.59 | $725 |
+| HUL-TOT | 15 | - | - | 19.6/24.1/56.3 | 19.6/24.1/56.3 | 19.6/24.1/56.3 | 0.97-1.80 | $41 |
 
-League average 2.76 goals per game from 131 finished matches; Dixon-Coles rho -0.07; mean fitted total 2.77.
+League average 2.76 goals per game from 131 finished matches; Dixon-Coles rho -0.05; mean fitted total 2.77.
 
-Team-ratings refit error on the priced matches: mean |Δlog λ| 0.216, max 0.673.
+Team-ratings refit error on the priced matches: mean |Δlog λ| 0.216, max 0.663.
 
 ## Current table (from finished FPL fixtures)
 
@@ -70,16 +70,16 @@ qg 0.408, qa 0.048, plays 0.95; xG 9.03, xA 0.96, 1159 min, 13/13 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 70 | 91.4 | 22 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 70 | 91.5 | 22 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
-| low | 47 | 1.2 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 11) vs Spurs (now 15). Strictly more counts as YES. |
+| low | 47 | 1.3 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 11) vs Spurs (now 15). Strictly more counts as YES. |
 | low | 33 | 50.3 | 17 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
-| high | 46 | 70.5 | 24 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
+| high | 46 | 71.5 | 25 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
 | low | 45 | 54.1 | 9 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
-| low | 66 | 34.0 | -32 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
-| low | 55 | 18.8 | -36 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
+| low | 66 | 32.5 | -34 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
+| low | 55 | 18.6 | -36 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 28 | - |  | - | Next Premier League Hat-Trick before Christmas? | The question's wording is open to more than one reading. |
-| - | 33 | - |  | - | Will Bukayo Saka score 3+ EPL goals for Arsenal before Christmas? | Two readings: season total (he has 3 already): 100%. only goals from now: 1%. They differ too much to show one number. |
+| - | 33 | - |  | - | Will Bukayo Saka score 3+ EPL goals for Arsenal before Christmas? | Two readings: season total (he has 3 already): 100%. only goals from now: 2%. They differ too much to show one number. |
 | - | 40 | - |  | - | Will Manchester City be relegated or expelled from the Premier League for 2027/28? | Fair price coming: not modelled yet. |
 | - | 45 | - |  | - | Will Manchester United finish the 2026/27 Premier League season in the relegation zone? | Fair price coming: not modelled yet. |
 | - | 20 | - |  | - | Will Manchester United receive 12+ red cards in 2026/27? | Fair price coming: not modelled yet. |
