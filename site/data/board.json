@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:11:28Z",
+ "generated_at": "2026-12-05T17:21:29Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -13,11 +13,11 @@
    "url": "https://beta.xo.market/event/will-manchester-united-finish-the-202627-premier-l-3079?r=cryptotan01",
    "creator": "0xAizek",
    "is_ours": false,
-   "xo_price": 0.22,
-   "best_bid": 0.198,
-   "best_ask": 0.242,
-   "liquidity_usd": 314.92,
-   "volume_usd": 722.08,
+   "xo_price": 0.145,
+   "best_bid": 0.124,
+   "best_ask": 0.166,
+   "liquidity_usd": 203.84,
+   "volume_usd": 1022.08,
    "expires_at": "2027-05-30T23:59:59.000Z",
    "group": "season",
    "fixture": null,
@@ -37,104 +37,96 @@
     "yes": {
      "bids": [
       {
-       "price": 0.198,
-       "size": 100.0
-      },
-      {
-       "price": 0.188,
+       "price": 0.124,
        "size": 80.0
       },
       {
-       "price": 0.169,
+       "price": 0.11,
        "size": 80.0
       },
       {
-       "price": 0.151,
+       "price": 0.098,
        "size": 80.0
       },
       {
-       "price": 0.135,
+       "price": 0.086,
        "size": 80.0
       },
       {
-       "price": 0.12,
+       "price": 0.076,
        "size": 80.0
       }
      ],
      "asks": [
       {
-       "price": 0.242,
+       "price": 0.166,
        "size": 160.0
       },
       {
-       "price": 0.266,
+       "price": 0.184,
        "size": 160.0
       },
       {
-       "price": 0.291,
+       "price": 0.204,
        "size": 160.0
       },
       {
-       "price": 0.318,
+       "price": 0.225,
        "size": 160.0
       },
       {
-       "price": 0.346,
+       "price": 0.248,
        "size": 160.0
       }
      ],
-     "last": 0.22
+     "last": 0.145
     },
     "no": {
      "bids": [
       {
-       "price": 0.758,
+       "price": 0.834,
        "size": 160.0
       },
       {
-       "price": 0.734,
+       "price": 0.816,
        "size": 160.0
       },
       {
-       "price": 0.709,
+       "price": 0.796,
        "size": 160.0
       },
       {
-       "price": 0.682,
+       "price": 0.775,
        "size": 160.0
       },
       {
-       "price": 0.654,
+       "price": 0.752,
        "size": 160.0
       }
      ],
      "asks": [
       {
-       "price": 0.802,
-       "size": 100.0
-      },
-      {
-       "price": 0.812,
+       "price": 0.876,
        "size": 80.0
       },
       {
-       "price": 0.831,
+       "price": 0.89,
        "size": 80.0
       },
       {
-       "price": 0.849,
+       "price": 0.902,
        "size": 80.0
       },
       {
-       "price": 0.865,
+       "price": 0.914,
        "size": 80.0
       },
       {
-       "price": 0.88,
+       "price": 0.924,
        "size": 80.0
       }
      ],
-     "last": 0.78
+     "last": 0.855
     }
    }
   },
@@ -153,8 +145,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9084,
-    "low": 0.8085,
+    "p": 0.9145,
+    "low": 0.8145,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -174,7 +166,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 21,
+   "gap_pts": 22,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -777,7 +769,7 @@
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      },
      {
-      "label": "B.Fernandes: xG 4.82, xA 3.04 in 1113 min, 13/13 starts",
+      "label": "B.Fernandes: xG 4.82, xA 3.04 in 1120 min, 13/13 starts",
       "value": "19% of team goals, plays 95% next match",
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      }
@@ -872,9 +864,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5038,
-    "low": 0.4038,
-    "high": 0.6038,
+    "p": 0.504,
+    "low": 0.404,
+    "high": 0.604,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -1010,9 +1002,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5416,
-    "low": 0.4416,
-    "high": 0.6416,
+    "p": 0.5418,
+    "low": 0.4418,
+    "high": 0.6418,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -1094,9 +1086,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0106,
+    "p": 0.0117,
     "low": 0,
-    "high": 0.1106,
+    "high": 0.1116,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 11) vs Spurs (now 15). Strictly more counts as YES.",
