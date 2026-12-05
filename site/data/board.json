@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:01:46Z",
+ "generated_at": "2026-12-05T19:12:01Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -145,8 +145,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9099,
-    "low": 0.8099,
+    "p": 0.9048,
+    "low": 0.8048,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -1086,9 +1086,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0097,
+    "p": 0.0101,
     "low": 0,
-    "high": 0.1098,
+    "high": 0.1101,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 11) vs Spurs (now 15). Strictly more counts as YES.",
@@ -1144,16 +1144,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.2223,
-    "low": 0.1223,
-    "high": 0.3223,
+    "p": 0.2251,
+    "low": 0.1251,
+    "high": 0.3251,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a few points lower (about 21% under a correlated model).",
     "inputs": [
      {
       "label": "Will Coventry City be relegated from the 2026-27 Premier League?",
-      "value": "39.0%",
+      "value": "39.5%",
       "source_url": "https://polymarket.com/event/premier-league-teams-relegated-2026-27"
      },
      {
@@ -1165,7 +1165,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": -33,
+   "gap_pts": -32,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
