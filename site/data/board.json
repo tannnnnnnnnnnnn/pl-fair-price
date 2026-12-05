@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:20:52Z",
+ "generated_at": "2026-12-05T15:30:58Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -161,8 +161,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9145,
-    "low": 0.8145,
+    "p": 0.9108,
+    "low": 0.8108,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -182,7 +182,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 22,
+   "gap_pts": 21,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -432,7 +432,7 @@
     "inputs": [
      {
       "label": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
-      "value": "71.5% (spread 1c, $1,524,083 traded on this market)",
+      "value": "71.5% (spread 1c, $1,524,145 traded on this market)",
       "source_url": "https://polymarket.com/event/epl-2027-champion-20260701200428749"
      }
     ]
@@ -964,23 +964,23 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.325,
-    "low": 0.225,
-    "high": 0.425,
+    "p": 0.33,
+    "low": 0.23,
+    "high": 0.43,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Taken straight from Polymarket's matching market: \"Will Manchester City be stripped of a Premier League title by June 30, 2027?\" Polymarket only covers up to 30 Jun 2027 while this XO market runs longer, so treat it as a floor.",
     "inputs": [
      {
       "label": "Will Manchester City be stripped of a Premier League title by June 30, 2027?",
-      "value": "32.5% (spread 15c, $5,147 traded on this market)",
+      "value": "33.0% (spread 14c, $5,147 traded on this market)",
       "source_url": "https://polymarket.com/event/will-manchester-city-be-stripped-of-a-premier-league-title-by-june-30-2027"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": -34,
+   "gap_pts": -33,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -1102,9 +1102,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0126,
+    "p": 0.0119,
     "low": 0,
-    "high": 0.1127,
+    "high": 0.1119,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 11) vs Spurs (now 15). Strictly more counts as YES.",
