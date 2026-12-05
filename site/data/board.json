@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:30:01Z",
+ "generated_at": "2026-12-05T12:40:13Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -22,15 +22,15 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9304,
-    "low": 0.8305,
+    "p": 0.9294,
+    "low": 0.8294,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Chance Isak has strictly more goals than Jo\u00e3o Pedro by 31 May (season totals). A tie counts as NO.",
     "inputs": [
      {
-      "label": "Isak: xG 7.48, xA 0.54 in 1011 min, 12/13 starts",
+      "label": "Isak: xG 7.48, xA 0.58 in 1015 min, 13/13 starts",
       "value": "28% of team goals, plays 95% next match",
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      },
@@ -293,7 +293,7 @@
     "inputs": [
      {
       "label": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
-      "value": "69.5% (spread 1c, $1,519,416 traded on this market)",
+      "value": "69.5% (spread 1c, $1,519,580 traded on this market)",
       "source_url": "https://polymarket.com/event/epl-2027-champion-20260701200428749"
      }
     ]
@@ -884,16 +884,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.345,
-    "low": 0.245,
-    "high": 0.445,
+    "p": 0.34,
+    "low": 0.24,
+    "high": 0.44,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Taken straight from Polymarket's matching market: \"Will Manchester City be stripped of a Premier League title by June 30, 2027?\" Polymarket only covers up to 30 Jun 2027 while this XO market runs longer, so treat it as a floor.",
     "inputs": [
      {
       "label": "Will Manchester City be stripped of a Premier League title by June 30, 2027?",
-      "value": "34.5% (spread 17c, $5,147 traded on this market)",
+      "value": "34.0% (spread 16c, $5,147 traded on this market)",
       "source_url": "https://polymarket.com/event/will-manchester-city-be-stripped-of-a-premier-league-title-by-june-30-2027"
      }
     ]
@@ -1022,9 +1022,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0129,
+    "p": 0.0135,
     "low": 0,
-    "high": 0.1129,
+    "high": 0.1135,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 11) vs Spurs (now 15). Strictly more counts as YES.",
@@ -2453,5 +2453,7 @@
   "open": 0
  },
  "best_value": [],
- "live": []
+ "live": [
+  "CHE-LIV"
+ ]
 }
