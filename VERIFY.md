@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-06T23:11:48Z)
+# VERIFY — PL Fair Price (2026-12-06T23:21:58Z)
 
 GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -9,10 +9,10 @@ GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 | IPS-NEW | 15 | 26.5/26.5/47.0 | 26.5/26.5/47.0 | 27.0/26.0/47.0 | 26.8/26.2/47.0 | 26.8/26.2/47.0 | 1.07-1.51 | $6,663 |
 | FUL-BRE | 15 | 32.5/27.5/40.5 | 32.3/27.4/40.3 | 32.5/27.5/40.0 | 32.4/27.4/40.1 | 32.4/27.4/40.1 | 1.17-1.33 | $1,784 |
 | LIV-LEE | 15 | 52.5/24.5/22.5 | 52.8/24.6/22.6 | 53.5/24.7/21.7 | 53.1/24.7/22.2 | 53.1/24.7/22.2 | 1.68-1.00 | $3,307 |
-| MCI-CHE | 15 | 62.5/20.5/16.5 | 62.8/20.6/16.6 | 63.5/19.8/16.8 | 63.1/20.2/16.7 | 63.1/20.2/16.7 | 2.15-1.02 | $3,642 |
+| MCI-CHE | 15 | 62.5/20.5/16.5 | 62.8/20.6/16.6 | 63.5/19.8/16.8 | 63.1/20.2/16.7 | 63.1/20.2/16.7 | 2.15-1.02 | $3,728 |
 | ARS-BOU | 15 | 61.5/23.0/14.5 | 62.1/23.2/14.6 | 61.1/23.2/15.7 | 61.6/23.2/15.2 | 61.6/23.2/15.2 | 1.77-0.75 | $8,316 |
 | BHA-EVE | 15 | 58.0/23.5/18.5 | 58.0/23.5/18.5 | 57.8/23.6/18.6 | 57.9/23.6/18.5 | 57.9/23.6/18.5 | 1.78-0.90 | $397 |
-| SUN-NFO | 15 | 30.0/30.5/40.0 | 29.9/30.3/39.8 | 30.3/29.8/39.9 | 30.1/30.1/39.8 | 30.1/30.1/39.8 | 0.97-1.16 | $74 |
+| SUN-NFO | 15 | 30.0/30.5/39.5 | 30.0/30.5/39.5 | 30.3/29.8/39.9 | 30.2/30.1/39.7 | 30.2/30.1/39.7 | 0.97-1.15 | $74 |
 | COV-AVL | 15 | 25.5/25.5/49.5 | 25.4/25.4/49.3 | 25.5/25.0/49.5 | 25.4/25.2/49.4 | 25.4/25.2/49.4 | 1.09-1.62 | $351 |
 | CRY-MUN | 15 | 29.0/25.0/46.5 | 28.9/24.9/46.3 | 28.8/24.7/46.5 | 28.8/24.8/46.4 | 28.8/24.8/46.4 | 1.24-1.64 | $2,697 |
 | HUL-TOT | 15 | 21.5/25.0/54.0 | 21.4/24.9/53.7 | 21.1/24.6/54.3 | 21.2/24.7/54.0 | 21.2/24.7/54.0 | 0.95-1.67 | $151 |
@@ -71,12 +71,12 @@ qg 0.401, qa 0.047, plays 0.95; xG 9.82, xA 1.01, 1249 min, 14/14 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 36 | 91.1 | 55 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 36 | 91.5 | 56 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
 | low | 47 | 1.7 | -45 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
 | low | 33 | 43.0 | 10 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 70.5 | 24 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
-| low | 45 | 45.8 | 1 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 45.6 | 1 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 37.5 | -29 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
 | low | 55 | 23.5 | -32 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 28 | - |  | - | Next Premier League Hat-Trick before Christmas? | The question's wording is open to more than one reading. |
