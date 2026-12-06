@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-06T13:33:42Z)
+# VERIFY — PL Fair Price (2026-12-06T13:43:51Z)
 
 GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -6,14 +6,14 @@ GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 
 | Fixture | GW | Poly raw H/D/A | Poly H/D/A | Kalshi H/D/A | Blend H/D/A | Model H/D/A | λ | Volume |
 |---|---|---|---|---|---|---|---|---|
-| NEW-SUN | 14 | 55.5/26.5/18.5 | 55.2/26.4/18.4 | 55.3/25.9/18.8 | 55.3/26.1/18.6 | 55.3/26.1/18.6 | 1.56-0.79 | $110,839 |
-| EVE-FUL | 14 | 42.5/29.5/28.5 | 42.3/29.4/28.4 | 42.3/29.4/28.4 | 42.3/29.4/28.4 | 42.3/29.4/28.4 | 1.25-0.97 | $70,075 |
-| TOT-ARS | 14 | 22.5/27.5/50.5 | 22.4/27.4/50.2 | 22.6/27.6/49.7 | 22.5/27.5/50.0 | 22.5/27.5/50.0 | 0.88-1.45 | $301,078 |
-| IPS-NEW | 15 | 28.5/26.5/45.5 | 28.4/26.4/45.3 | 28.3/26.3/45.5 | 28.3/26.3/45.4 | 28.3/26.3/45.4 | 1.14-1.51 | $825 |
-| FUL-BRE | 15 | 35.5/27.5/36.5 | 35.7/27.6/36.7 | 35.7/27.6/36.7 | 35.7/27.6/36.7 | 35.7/27.6/36.7 | 1.25-1.27 | $652 |
+| NEW-SUN | 14 | 55.5/26.5/18.5 | 55.2/26.4/18.4 | 55.3/25.9/18.8 | 55.3/26.1/18.6 | 55.3/26.1/18.6 | 1.56-0.79 | $114,524 |
+| EVE-FUL | 14 | 42.5/29.5/28.5 | 42.3/29.4/28.4 | 42.7/29.6/27.6 | 42.5/29.5/28.0 | 42.5/29.5/28.0 | 1.25-0.96 | $86,461 |
+| TOT-ARS | 14 | 22.5/27.5/50.5 | 22.4/27.4/50.2 | 22.6/27.6/49.7 | 22.5/27.5/50.0 | 22.5/27.5/50.0 | 0.88-1.45 | $304,834 |
+| IPS-NEW | 15 | 28.5/26.5/45.5 | 28.4/26.4/45.3 | 28.3/26.3/45.5 | 28.3/26.3/45.4 | 28.3/26.3/45.4 | 1.14-1.51 | $1,104 |
+| FUL-BRE | 15 | 35.5/27.5/36.5 | 35.7/27.6/36.7 | 35.7/27.6/36.7 | 35.7/27.6/36.7 | 35.7/27.6/36.7 | 1.25-1.27 | $663 |
 | LIV-LEE | 15 | 53.5/25.0/22.5 | 53.0/24.8/22.3 | 53.8/24.6/21.6 | 53.4/24.7/21.9 | 53.4/24.7/21.9 | 1.70-1.01 | $2,430 |
 | MCI-CHE | 15 | 63.5/20.0/16.5 | 63.5/20.0/16.5 | 63.8/19.6/16.6 | 63.7/19.8/16.5 | 63.7/19.8/16.5 | 2.24-1.06 | $1,916 |
-| ARS-BOU | 15 | 62.0/22.5/14.5 | 62.6/22.7/14.6 | 61.5/22.0/16.5 | 62.1/22.4/15.6 | 62.1/22.4/15.6 | 1.89-0.83 | $1,201 |
+| ARS-BOU | 15 | 62.0/22.5/14.5 | 62.6/22.7/14.6 | 61.5/22.0/16.5 | 62.1/22.4/15.6 | 62.1/22.4/15.6 | 1.89-0.83 | $1,234 |
 | BHA-EVE | 15 | 58.5/23.0/18.5 | 58.5/23.0/18.5 | 59.3/22.6/18.1 | 58.9/22.8/18.3 | 58.9/22.8/18.3 | 1.88-0.95 | $182 |
 | SUN-NFO | 15 | 30.5/30.0/40.0 | 30.3/29.9/39.8 | 30.2/29.6/40.2 | 30.2/29.7/40.0 | 30.2/29.7/40.0 | 1.00-1.20 | $61 |
 | COV-AVL | 15 | 26.5/25.5/49.5 | 26.1/25.1/48.8 | 26.5/24.5/49.0 | 26.3/24.8/48.9 | 26.3/24.8/48.9 | 1.17-1.68 | $351 |
@@ -70,12 +70,12 @@ qg 0.401, qa 0.047, plays 0.95; xG 9.82, xA 1.01, 1249 min, 14/14 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 69 | 91.5 | 22 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 69 | 91.3 | 22 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
-| low | 47 | 2.2 | -45 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 15). Strictly more counts as YES. |
-| low | 33 | 50.3 | 17 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 47 | 2.3 | -45 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 15). Strictly more counts as YES. |
+| low | 33 | 50.1 | 17 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 74.5 | 28 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
-| low | 45 | 54.1 | 9 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 53.9 | 9 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 34.5 | -32 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
 | low | 55 | 23.9 | -31 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 28 | - |  | - | Next Premier League Hat-Trick before Christmas? | The question's wording is open to more than one reading. |
