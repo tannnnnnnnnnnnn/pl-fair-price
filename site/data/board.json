@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T21:24:54Z",
+ "generated_at": "2026-12-06T00:50:41Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -145,8 +145,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9128,
-    "low": 0.8128,
+    "p": 0.9104,
+    "low": 0.8105,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -166,7 +166,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 22,
+   "gap_pts": 21,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -348,23 +348,23 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.735,
-    "low": 0.705,
-    "high": 0.765,
+    "p": 0.745,
+    "low": 0.715,
+    "high": 0.775,
     "confidence": "high",
     "method": "polymarket",
     "method_text": "Taken straight from Polymarket's matching market: \"Will Arsenal win the 2026-27 English Premier League (EPL) Championship?\"",
     "inputs": [
      {
       "label": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
-      "value": "73.5% (spread 1c, $1,525,319 traded on this market)",
+      "value": "74.5% (spread 1c, $1,531,033 traded on this market)",
       "source_url": "https://polymarket.com/event/epl-2027-champion-20260701200428749"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 27,
+   "gap_pts": 28,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -416,7 +416,7 @@
    "xo_price": 0.4,
    "best_bid": 0.001,
    "best_ask": 0.999,
-   "liquidity_usd": 2282.05,
+   "liquidity_usd": 4996.34,
    "volume_usd": 0,
    "expires_at": "2027-06-30T22:59:00.000Z",
    "group": "season",
@@ -438,13 +438,13 @@
      "bids": [
       {
        "price": 0.001,
-       "size": 1330.9
+       "size": 1336.7
       }
      ],
      "asks": [
       {
        "price": 0.999,
-       "size": 2283.0
+       "size": 5000.0
       }
      ],
      "last": 0.5
@@ -453,13 +453,13 @@
      "bids": [
       {
        "price": 0.001,
-       "size": 2283.0
+       "size": 5000.0
       }
      ],
      "asks": [
       {
        "price": 0.999,
-       "size": 1330.9
+       "size": 1336.7
       }
      ],
      "last": 0.5
@@ -764,8 +764,8 @@
     "method_text": "Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO.",
     "inputs": [
      {
-      "label": "Haaland: xG 9.82, xA 0.99 in 1220 min, 14/13 starts",
-      "value": "39% of team goals, plays 95% next match",
+      "label": "Haaland: xG 9.82, xA 1.00 in 1249 min, 14/14 starts",
+      "value": "40% of team goals, plays 95% next match",
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      },
      {
@@ -864,9 +864,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5027,
-    "low": 0.4027,
-    "high": 0.6027,
+    "p": 0.5043,
+    "low": 0.4043,
+    "high": 0.6043,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -893,7 +893,7 @@
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "5.7%",
+      "value": "6.0%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -1002,9 +1002,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5406,
-    "low": 0.4406,
-    "high": 0.6406,
+    "p": 0.542,
+    "low": 0.442,
+    "high": 0.642,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -1031,7 +1031,7 @@
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "5.7%",
+      "value": "6.0%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -1086,16 +1086,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0561,
+    "p": 0.0348,
     "low": 0,
-    "high": 0.1562,
+    "high": 0.1348,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 15). Strictly more counts as YES.",
     "inputs": [
      {
-      "label": "Haaland: xG 9.82, xA 0.99 in 1220 min, 14/13 starts",
-      "value": "39% of team goals, plays 95% next match",
+      "label": "Haaland: xG 9.82, xA 1.00 in 1249 min, 14/14 starts",
+      "value": "40% of team goals, plays 95% next match",
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      },
      {
@@ -1107,7 +1107,7 @@
    },
    "fair_reason": null,
    "lock_at": "2026-12-26T12:30:00Z",
-   "gap_pts": -41,
+   "gap_pts": -44,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -1144,16 +1144,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.2479,
-    "low": 0.1479,
-    "high": 0.3479,
+    "p": 0.2251,
+    "low": 0.1251,
+    "high": 0.3251,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a few points lower (about 21% under a correlated model).",
     "inputs": [
      {
       "label": "Will Coventry City be relegated from the 2026-27 Premier League?",
-      "value": "43.5%",
+      "value": "39.5%",
       "source_url": "https://polymarket.com/event/premier-league-teams-relegated-2026-27"
      },
      {
@@ -1165,7 +1165,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": -30,
+   "gap_pts": -32,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -2517,7 +2517,5 @@
   "open": 0
  },
  "best_value": [],
- "live": [
-  "BRE-MCI"
- ]
+ "live": []
 }
