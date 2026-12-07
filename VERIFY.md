@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-07T16:07:50Z)
+# VERIFY — PL Fair Price (2026-12-07T16:11:08Z)
 
 GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -15,7 +15,7 @@ GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 | SUN-NFO | 15 | 30.5/30.5/39.5 | 30.3/30.3/39.3 | 30.0/30.5/39.5 | 30.2/30.4/39.4 | 30.2/30.4/39.4 | 0.93-1.10 | $94 |
 | COV-AVL | 15 | 25.5/25.5/49.5 | 25.4/25.4/49.3 | 25.6/25.1/49.2 | 25.5/25.2/49.2 | 25.5/25.2/49.2 | 1.05-1.57 | $355 |
 | CRY-MUN | 15 | 28.5/25.0/46.5 | 28.5/25.0/46.5 | 28.9/24.9/46.2 | 28.7/24.9/46.3 | 28.7/24.9/46.3 | 1.19-1.58 | $4,132 |
-| HUL-TOT | 15 | 21.0/25.0/54.5 | 20.9/24.9/54.2 | 21.0/24.5/54.5 | 20.9/24.7/54.4 | 20.9/24.7/54.4 | 0.91-1.63 | $350 |
+| HUL-TOT | 15 | 20.5/25.0/54.5 | 20.5/25.0/54.5 | 21.0/24.5/54.5 | 20.8/24.8/54.5 | 20.8/24.8/54.5 | 0.90-1.63 | $350 |
 | BRE-NEW | 16 | - | - | 53.5/23.2/23.2 | 53.5/23.2/23.2 | 53.5/23.2/23.2 | 1.79-1.10 | $209 |
 | BOU-COV | 16 | - | - | 66.2/19.4/14.4 | 66.2/19.4/14.4 | 66.2/19.4/14.4 | 2.15-0.89 | $25 |
 | LEE-FUL | 16 | - | - | 50.8/26.1/23.1 | 50.8/26.1/23.1 | 50.8/26.1/23.1 | 1.50-0.92 | $33 |
@@ -74,12 +74,12 @@ qg 0.401, qa 0.047, plays 0.95; xG 9.82, xA 1.01, 1249 min, 14/14 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 75 | 94.3 | 19 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 75 | 94.0 | 19 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
 | low | 47 | 1.4 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
-| low | 33 | 40.8 | 8 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 33 | 40.3 | 7 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 69.5 | 23 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
-| low | 45 | 43.8 | -1 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 43.0 | -2 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 36.0 | -30 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
 | low | 55 | 24.6 | -30 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 28 | - |  | - | Next Premier League Hat-Trick before Christmas? | The question's wording is open to more than one reading. |
