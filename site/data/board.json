@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T16:58:04Z",
+ "generated_at": "2026-12-07T17:08:15Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -13,11 +13,11 @@
    "url": "https://beta.xo.market/event/will-manchester-united-finish-the-202627-premier-l-3079?r=cryptotan01",
    "creator": "0xAizek",
    "is_ours": false,
-   "xo_price": 0.187,
-   "best_bid": 0.17,
-   "best_ask": 0.221,
-   "liquidity_usd": 269.6,
-   "volume_usd": 3658.86,
+   "xo_price": 0.103,
+   "best_bid": null,
+   "best_ask": 0.999,
+   "liquidity_usd": 3573.92,
+   "volume_usd": 10112.88,
    "expires_at": "2027-05-30T23:59:59.000Z",
    "group": "season",
    "fixture": null,
@@ -35,98 +35,24 @@
    ],
    "books": {
     "yes": {
-     "bids": [
-      {
-       "price": 0.17,
-       "size": 80.0
-      },
-      {
-       "price": 0.152,
-       "size": 80.0
-      },
-      {
-       "price": 0.136,
-       "size": 80.0
-      },
-      {
-       "price": 0.121,
-       "size": 80.0
-      },
-      {
-       "price": 0.107,
-       "size": 80.0
-      }
-     ],
+     "bids": [],
      "asks": [
       {
-       "price": 0.221,
-       "size": 160.0
-      },
-      {
-       "price": 0.243,
-       "size": 160.0
-      },
-      {
-       "price": 0.267,
-       "size": 160.0
-      },
-      {
-       "price": 0.292,
-       "size": 160.0
-      },
-      {
-       "price": 0.319,
-       "size": 160.0
+       "price": 0.999,
+       "size": 3577.5
       }
      ],
-     "last": 0.196
+     "last": 0.999
     },
     "no": {
      "bids": [
       {
-       "price": 0.779,
-       "size": 160.0
-      },
-      {
-       "price": 0.757,
-       "size": 160.0
-      },
-      {
-       "price": 0.733,
-       "size": 160.0
-      },
-      {
-       "price": 0.708,
-       "size": 160.0
-      },
-      {
-       "price": 0.681,
-       "size": 160.0
+       "price": 0.001,
+       "size": 3577.5
       }
      ],
-     "asks": [
-      {
-       "price": 0.83,
-       "size": 80.0
-      },
-      {
-       "price": 0.848,
-       "size": 80.0
-      },
-      {
-       "price": 0.864,
-       "size": 80.0
-      },
-      {
-       "price": 0.879,
-       "size": 80.0
-      },
-      {
-       "price": 0.893,
-       "size": 80.0
-      }
-     ],
-     "last": 0.805
+     "asks": [],
+     "last": 0.001
     }
    }
   },
@@ -145,8 +71,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9436,
-    "low": 0.8437,
+    "p": 0.9454,
+    "low": 0.8454,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -166,7 +92,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 19,
+   "gap_pts": 20,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -856,9 +782,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4129,
-    "low": 0.3129,
-    "high": 0.5129,
+    "p": 0.411,
+    "low": 0.311,
+    "high": 0.511,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -875,12 +801,12 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "1.9%",
+      "value": "2.3%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "10.5%",
+      "value": "10.4%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -994,9 +920,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4367,
-    "low": 0.3367,
-    "high": 0.5367,
+    "p": 0.4383,
+    "low": 0.3383,
+    "high": 0.5383,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -1013,12 +939,12 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "1.9%",
+      "value": "2.3%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "10.5%",
+      "value": "10.4%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -1078,9 +1004,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0122,
+    "p": 0.0118,
     "low": 0,
-    "high": 0.1122,
+    "high": 0.1119,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES.",
