@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-07T15:47:41Z)
+# VERIFY — PL Fair Price (2026-12-07T15:57:45Z)
 
 GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -9,26 +9,26 @@ GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 | IPS-NEW | 15 | 26.5/26.5/47.0 | 26.5/26.5/47.0 | 26.5/26.5/47.0 | 26.5/26.5/47.0 | 26.5/26.5/47.0 | 1.01-1.44 | $6,696 |
 | FUL-BRE | 15 | 32.5/27.5/40.5 | 32.3/27.4/40.3 | 32.0/27.5/40.5 | 32.2/27.4/40.4 | 32.2/27.4/40.4 | 1.12-1.29 | $1,967 |
 | LIV-LEE | 15 | 52.5/24.5/22.5 | 52.8/24.6/22.6 | 53.0/24.7/22.2 | 52.9/24.7/22.4 | 52.9/24.7/22.4 | 1.63-0.97 | $3,924 |
-| MCI-CHE | 15 | 62.0/20.5/17.5 | 62.0/20.5/17.5 | 62.8/19.6/17.6 | 62.4/20.0/17.5 | 62.4/20.0/17.5 | 2.14-1.04 | $6,820 |
+| MCI-CHE | 15 | 62.0/20.5/17.5 | 62.0/20.5/17.5 | 62.8/19.6/17.6 | 62.4/20.0/17.5 | 62.4/20.0/17.5 | 2.14-1.04 | $6,971 |
 | ARS-BOU | 15 | 61.5/22.5/15.5 | 61.8/22.6/15.6 | 61.0/22.5/16.5 | 61.4/22.6/16.0 | 61.4/22.6/16.0 | 1.81-0.80 | $13,917 |
 | BHA-EVE | 15 | 58.0/23.5/18.5 | 58.0/23.5/18.5 | 58.0/23.5/18.5 | 58.0/23.5/18.5 | 58.0/23.5/18.5 | 1.74-0.87 | $524 |
 | SUN-NFO | 15 | 30.5/30.5/39.5 | 30.3/30.3/39.3 | 30.0/30.5/39.5 | 30.2/30.4/39.4 | 30.2/30.4/39.4 | 0.93-1.10 | $94 |
 | COV-AVL | 15 | 25.5/25.5/49.5 | 25.4/25.4/49.3 | 25.6/25.1/49.2 | 25.5/25.2/49.2 | 25.5/25.2/49.2 | 1.05-1.57 | $355 |
 | CRY-MUN | 15 | 28.5/25.0/46.5 | 28.5/25.0/46.5 | 28.9/24.9/46.2 | 28.7/24.9/46.3 | 28.7/24.9/46.3 | 1.19-1.58 | $4,132 |
 | HUL-TOT | 15 | 21.0/25.0/54.5 | 20.9/24.9/54.2 | 21.0/24.5/54.5 | 20.9/24.7/54.4 | 20.9/24.7/54.4 | 0.91-1.63 | $350 |
-| BRE-NEW | 16 | - | - | 53.8/22.8/23.4 | 53.8/22.8/23.4 | 53.8/22.8/23.4 | 1.84-1.13 | $209 |
+| BRE-NEW | 16 | - | - | 53.5/23.2/23.2 | 53.5/23.2/23.2 | 53.5/23.2/23.2 | 1.79-1.10 | $209 |
 | BOU-COV | 16 | - | - | 66.2/19.4/14.4 | 66.2/19.4/14.4 | 66.2/19.4/14.4 | 2.15-0.89 | $25 |
-| LEE-FUL | 16 | - | - | 50.5/26.0/23.5 | 50.5/26.0/23.5 | 50.5/26.0/23.5 | 1.51-0.94 | $33 |
+| LEE-FUL | 16 | - | - | 50.8/26.1/23.1 | 50.8/26.1/23.1 | 50.8/26.1/23.1 | 1.50-0.92 | $33 |
 | MCI-HUL | 16 | - | - | 82.7/10.7/6.6 | 82.7/10.7/6.6 | 82.7/10.7/6.6 | 3.28-0.90 | $357 |
-| LIV-TOT | 16 | - | - | 54.0/23.2/22.7 | 54.0/23.2/22.7 | 54.0/23.2/22.7 | 1.79-1.08 | $8 |
+| LIV-TOT | 16 | - | - | 54.3/22.8/22.8 | 54.3/22.8/22.8 | 54.3/22.8/22.8 | 1.83-1.11 | $8 |
 | BHA-IPS | 16 | - | - | 70.2/17.7/12.1 | 70.2/17.7/12.1 | 70.2/17.7/12.1 | 2.31-0.84 | $1 |
 | NFO-EVE | 16 | - | - | 47.2/27.9/24.9 | 47.2/27.9/24.9 | 47.2/27.9/24.9 | 1.34-0.89 | $551 |
-| ARS-MUN | 16 | - | - | 67.2/19.2/13.6 | 67.2/19.2/13.6 | 67.2/19.2/13.6 | 2.15-0.85 | $54 |
-| CHE-AVL | 16 | - | - | 49.2/24.4/26.4 | 49.2/24.4/26.4 | 49.2/24.4/26.4 | 1.65-1.15 | $0 |
+| ARS-MUN | 16 | - | - | 66.8/19.1/14.1 | 66.8/19.1/14.1 | 66.8/19.1/14.1 | 2.18-0.89 | $54 |
+| CHE-AVL | 16 | - | - | 49.0/24.2/26.8 | 49.0/24.2/26.8 | 49.0/24.2/26.8 | 1.67-1.17 | $0 |
 
-League average 2.75 goals per game from 140 finished matches; Dixon-Coles rho 0.0; mean fitted total 2.76.
+League average 2.75 goals per game from 140 finished matches; Dixon-Coles rho 0.0; mean fitted total 2.77.
 
-Team-ratings refit error on the priced matches: mean |Δlog λ| 0.183, max 0.563.
+Team-ratings refit error on the priced matches: mean |Δlog λ| 0.182, max 0.564.
 
 ## Current table (from finished FPL fixtures)
 
@@ -74,12 +74,12 @@ qg 0.401, qa 0.047, plays 0.95; xG 9.82, xA 1.01, 1249 min, 14/14 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 75 | 94.2 | 19 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 75 | 94.3 | 19 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
-| low | 47 | 1.3 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
+| low | 47 | 1.4 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
 | low | 33 | 41.1 | 8 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 69.5 | 23 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
-| low | 45 | 44.0 | -1 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 43.9 | -1 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 36.0 | -30 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
 | low | 55 | 24.6 | -30 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 28 | - |  | - | Next Premier League Hat-Trick before Christmas? | The question's wording is open to more than one reading. |
