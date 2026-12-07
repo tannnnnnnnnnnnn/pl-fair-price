@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-07T09:55:21Z)
+# VERIFY — PL Fair Price (2026-12-07T10:05:18Z)
 
 GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -22,12 +22,12 @@ GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 | MCI-HUL | 16 | - | - | 81.3/11.6/7.1 | 81.3/11.6/7.1 | 81.3/11.6/7.1 | 3.12-0.87 | $357 |
 | BHA-IPS | 16 | - | - | 71.1/17.3/11.7 | 71.1/17.3/11.7 | 71.1/17.3/11.7 | 2.38-0.86 | $1 |
 | NFO-EVE | 16 | - | - | 47.2/27.9/24.9 | 47.2/27.9/24.9 | 47.2/27.9/24.9 | 1.36-0.91 | $551 |
-| SUN-CRY | 16 | - | - | 45.2/27.6/27.1 | 45.2/27.6/27.1 | 45.2/27.6/27.1 | 1.36-0.99 | $0 |
+| SUN-CRY | 16 | - | - | 44.7/27.6/27.6 | 44.7/27.6/27.6 | 44.7/27.6/27.6 | 1.36-1.01 | $0 |
 | ARS-MUN | 16 | - | - | 67.0/19.0/14.0 | 67.0/19.0/14.0 | 67.0/19.0/14.0 | 2.22-0.91 | $53 |
 
 League average 2.75 goals per game from 140 finished matches; Dixon-Coles rho -0.01; mean fitted total 2.76.
 
-Team-ratings refit error on the priced matches: mean |Δlog λ| 0.181, max 0.593.
+Team-ratings refit error on the priced matches: mean |Δlog λ| 0.182, max 0.593.
 
 ## Current table (from finished FPL fixtures)
 
@@ -73,10 +73,10 @@ qg 0.401, qa 0.047, plays 0.95; xG 9.82, xA 1.01, 1249 min, 14/14 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 75 | 91.1 | 16 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 75 | 90.8 | 16 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
-| low | 47 | 1.8 | -45 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
-| low | 33 | 41.2 | 8 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 47 | 1.7 | -45 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
+| low | 33 | 41.3 | 8 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 69.5 | 23 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
 | low | 45 | 44.0 | -1 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 37.5 | -29 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
