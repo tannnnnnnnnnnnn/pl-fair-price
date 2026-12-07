@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-07T21:49:33Z)
+# VERIFY — PL Fair Price (2026-12-07T21:59:24Z)
 
 GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -15,7 +15,7 @@ GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 | SUN-NFO | 15 | 30.5/30.5/40.0 | 30.2/30.2/39.6 | 30.0/30.5/39.5 | 30.1/30.3/39.6 | 30.1/30.3/39.6 | 0.93-1.11 | $103 |
 | COV-AVL | 15 | 25.5/24.5/49.5 | 25.6/24.6/49.7 | 25.8/24.7/49.5 | 25.7/24.7/49.6 | 25.7/24.7/49.6 | 1.10-1.62 | $401 |
 | CRY-MUN | 15 | 28.5/24.5/46.5 | 28.6/24.6/46.7 | 29.4/24.4/46.3 | 29.0/24.5/46.5 | 29.0/24.5/46.5 | 1.23-1.62 | $4,388 |
-| HUL-TOT | 15 | 20.5/25.0/54.5 | 20.5/25.0/54.5 | 20.6/24.6/54.8 | 20.6/24.8/54.6 | 20.6/24.8/54.6 | 0.89-1.62 | $500 |
+| HUL-TOT | 15 | 20.5/25.0/54.5 | 20.5/25.0/54.5 | 20.6/24.6/54.8 | 20.6/24.8/54.6 | 20.6/24.8/54.6 | 0.89-1.62 | $502 |
 | BRE-NEW | 16 | - | - | 53.8/22.6/23.6 | 53.8/22.6/23.6 | 53.8/22.6/23.6 | 1.86-1.16 | $209 |
 | BOU-COV | 16 | - | - | 66.2/19.4/14.4 | 66.2/19.4/14.4 | 66.2/19.4/14.4 | 2.15-0.89 | $25 |
 | LEE-FUL | 16 | - | - | 50.8/26.1/23.1 | 50.8/26.1/23.1 | 50.8/26.1/23.1 | 1.50-0.92 | $43 |
@@ -77,15 +77,15 @@ qg 0.401, qa 0.047, plays 0.95; xG 9.82, xA 1.01, 1249 min, 14/14 starts.
 | low | 75 | 94.6 | 20 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
 | low | 47 | 1.3 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
-| low | 33 | 41.5 | 8 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 33 | 40.6 | 8 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 69.5 | 23 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
-| low | 45 | 44.6 | 0 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 43.5 | -2 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 36.0 | -30 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
 | low | 55 | 24.9 | -30 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 28 | - |  | - | Next Premier League Hat-Trick before Christmas? | The question's wording is open to more than one reading. |
 | - | 33 | - |  | - | Will Bukayo Saka score 3+ EPL goals for Arsenal before Christmas? | Two readings: season total (he has 3 already): 100%. only goals from now: 0%. They differ too much to show one number. |
 | - | 40 | - |  | - | Will Manchester City be relegated or expelled from the Premier League for 2027/28? | Fair price coming: not modelled yet. |
-| - | 18 | - |  | - | Will Manchester United finish the 2026/27 Premier League season in the relegation zone? | Fair price coming: not modelled yet. |
+| - | 29 | - |  | - | Will Manchester United finish the 2026/27 Premier League season in the relegation zone? | Fair price coming: not modelled yet. |
 | - | 20 | - |  | - | Will Manchester United receive 12+ red cards in 2026/27? | Fair price coming: not modelled yet. |
 | - | 50 | - |  | - | Will Manchester United win 3 consecutive EPL matches under Pochettino in 2026/27? | Fair price coming: not modelled yet. |
 | - | 1 | - |  | - | Will Manchester United win the 2026/27 Premier League? | Fair price coming: not modelled yet. |
