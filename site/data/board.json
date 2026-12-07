@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T03:43:01Z",
+ "generated_at": "2026-12-07T03:53:09Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -145,8 +145,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.915,
-    "low": 0.815,
+    "p": 0.9117,
+    "low": 0.8117,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -166,7 +166,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 17,
+   "gap_pts": 16,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -856,9 +856,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4157,
-    "low": 0.3157,
-    "high": 0.5157,
+    "p": 0.4086,
+    "low": 0.3086,
+    "high": 0.5086,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -875,17 +875,17 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "2.0%",
+      "value": "2.8%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "10.6%",
+      "value": "10.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "1.9%",
+      "value": "1.1%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -902,7 +902,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 9,
+   "gap_pts": 8,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -994,9 +994,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4404,
-    "low": 0.3404,
-    "high": 0.5404,
+    "p": 0.4397,
+    "low": 0.3397,
+    "high": 0.5397,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -1013,17 +1013,17 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "2.0%",
+      "value": "2.8%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "10.6%",
+      "value": "10.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "1.9%",
+      "value": "1.1%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -1078,9 +1078,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0156,
+    "p": 0.0182,
     "low": 0,
-    "high": 0.1156,
+    "high": 0.1182,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES.",
@@ -1136,9 +1136,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.2398,
-    "low": 0.1398,
-    "high": 0.3398,
+    "p": 0.2442,
+    "low": 0.1442,
+    "high": 0.3442,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a few points lower (about 21% under a correlated model).",
@@ -1150,7 +1150,7 @@
      },
      {
       "label": "Will Ipswich Town be relegated from the 2026-27 Premier League?",
-      "value": "54.5%",
+      "value": "55.5%",
       "source_url": "https://polymarket.com/event/premier-league-teams-relegated-2026-27"
      }
     ]
