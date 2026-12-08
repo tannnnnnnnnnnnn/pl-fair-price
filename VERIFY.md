@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-08T16:15:45Z)
+# VERIFY — PL Fair Price (2026-12-08T16:25:47Z)
 
 GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -12,12 +12,12 @@ GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 | MCI-CHE | 15 | 61.5/20.5/17.5 | 61.8/20.6/17.6 | 61.6/20.2/18.2 | 61.7/20.4/17.9 | 61.7/20.4/17.9 | 2.10-1.04 | $11,687 |
 | ARS-BOU | 15 | 60.5/23.5/15.5 | 60.8/23.6/15.6 | 60.8/22.6/16.6 | 60.8/23.1/16.1 | 60.8/23.1/16.1 | 1.75-0.77 | $14,580 |
 | BHA-EVE | 15 | 58.0/23.5/18.5 | 58.0/23.5/18.5 | 57.8/23.6/18.6 | 57.9/23.6/18.5 | 57.9/23.6/18.5 | 1.73-0.87 | $605 |
-| SUN-NFO | 15 | 29.5/31.5/39.5 | 29.4/31.3/39.3 | 29.3/30.8/39.9 | 29.3/31.1/39.6 | 29.3/31.1/39.6 | 0.88-1.07 | $415 |
+| SUN-NFO | 15 | 29.5/31.5/39.5 | 29.4/31.3/39.3 | 29.6/30.7/39.7 | 29.5/31.0/39.5 | 29.5/31.0/39.5 | 0.89-1.08 | $415 |
 | COV-AVL | 15 | 25.5/25.5/49.5 | 25.4/25.4/49.3 | 25.8/24.7/49.5 | 25.6/25.1/49.4 | 25.6/25.1/49.4 | 1.07-1.59 | $568 |
 | CRY-MUN | 15 | 28.5/24.5/46.5 | 28.6/24.6/46.7 | 28.9/24.9/46.3 | 28.7/24.7/46.5 | 28.7/24.7/46.5 | 1.20-1.59 | $4,952 |
 | HUL-TOT | 15 | 20.5/25.0/54.5 | 20.5/25.0/54.5 | 20.0/25.0/55.0 | 20.2/25.0/54.8 | 20.3/25.0/54.7 | 0.86-1.60 | $630 |
 | BRE-NEW | 16 | - | - | 53.8/22.8/23.4 | 53.8/22.8/23.4 | 53.8/22.8/23.4 | 1.84-1.13 | $209 |
-| BOU-COV | 16 | - | - | 66.0/19.5/14.5 | 66.0/19.5/14.5 | 66.0/19.5/14.5 | 2.14-0.89 | $25 |
+| BOU-COV | 16 | - | - | 65.7/19.9/14.4 | 65.7/19.9/14.4 | 65.7/19.9/14.4 | 2.08-0.86 | $25 |
 | MCI-HUL | 16 | - | - | 82.8/10.6/6.6 | 82.8/10.6/6.6 | 82.8/10.6/6.6 | 3.29-0.90 | $406 |
 | LIV-TOT | 16 | - | - | 54.3/22.8/22.8 | 54.3/22.8/22.8 | 54.3/22.8/22.8 | 1.83-1.11 | $82 |
 | BHA-IPS | 16 | - | - | 70.7/17.7/11.6 | 70.7/17.7/11.6 | 70.7/17.7/11.6 | 2.28-0.80 | $1 |
@@ -28,7 +28,7 @@ GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 
 League average 2.75 goals per game from 140 finished matches; Dixon-Coles rho 0.0; mean fitted total 2.75.
 
-Team-ratings refit error on the priced matches: mean |Δlog λ| 0.173, max 0.571.
+Team-ratings refit error on the priced matches: mean |Δlog λ| 0.173, max 0.570.
 
 ## Current table (from finished FPL fixtures)
 
@@ -77,9 +77,9 @@ qg 0.401, qa 0.047, plays 0.95; xG 9.82, xA 1.01, 1249 min, 14/14 starts.
 | low | 75 | 94.4 | 19 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
 | low | 47 | 1.3 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
-| low | 33 | 40.9 | 8 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 33 | 41.1 | 8 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 69.5 | 23 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
-| low | 45 | 44.0 | -1 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 44.2 | -1 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 36.5 | -30 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
 | low | 55 | 25.1 | -30 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 28 | - |  | - | Next Premier League Hat-Trick before Christmas? | The question's wording is open to more than one reading. |
