@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-08T08:43:26Z)
+# VERIFY — PL Fair Price (2026-12-08T08:53:27Z)
 
 GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -7,7 +7,7 @@ GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 | Fixture | GW | Poly raw H/D/A | Poly H/D/A | Kalshi H/D/A | Blend H/D/A | Model H/D/A | λ | Volume |
 |---|---|---|---|---|---|---|---|---|
 | IPS-NEW | 15 | 26.5/26.0/47.0 | 26.6/26.1/47.2 | 26.6/25.6/47.7 | 26.6/25.9/47.5 | 26.6/25.9/47.5 | 1.04-1.48 | $6,853 |
-| FUL-BRE | 15 | 31.5/27.5/41.5 | 31.3/27.4/41.3 | 31.0/27.5/41.5 | 31.2/27.4/41.4 | 31.2/27.4/41.4 | 1.08-1.29 | $2,083 |
+| FUL-BRE | 15 | 31.0/27.5/41.5 | 31.0/27.5/41.5 | 31.0/27.5/41.5 | 31.0/27.5/41.5 | 31.0/27.5/41.5 | 1.07-1.29 | $2,083 |
 | LIV-LEE | 15 | 52.5/24.5/22.5 | 52.8/24.6/22.6 | 52.8/24.6/22.6 | 52.8/24.6/22.6 | 52.8/24.6/22.6 | 1.62-0.96 | $4,223 |
 | MCI-CHE | 15 | 61.5/20.5/17.5 | 61.8/20.6/17.6 | 62.2/19.4/18.4 | 62.0/20.0/18.0 | 62.0/20.0/18.0 | 2.13-1.05 | $11,251 |
 | ARS-BOU | 15 | 61.5/23.5/15.5 | 61.2/23.4/15.4 | 61.2/22.4/16.4 | 61.2/22.9/15.9 | 61.2/22.9/15.9 | 1.75-0.76 | $14,323 |
@@ -73,12 +73,12 @@ qg 0.401, qa 0.047, plays 0.95; xG 9.82, xA 1.01, 1249 min, 14/14 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 75 | 94.4 | 19 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 75 | 94.5 | 20 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
-| low | 47 | 1.2 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
-| low | 33 | 41.5 | 9 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 47 | 1.3 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
+| low | 33 | 41.6 | 9 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 69.5 | 23 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
-| low | 45 | 44.7 | 0 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 44.5 | -1 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 36.5 | -30 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
 | low | 55 | 25.1 | -30 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 28 | - |  | - | Next Premier League Hat-Trick before Christmas? | The question's wording is open to more than one reading. |
