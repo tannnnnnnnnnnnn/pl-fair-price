@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-08T19:16:35Z)
+# VERIFY — PL Fair Price (2026-12-08T19:26:45Z)
 
 GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -14,7 +14,7 @@ GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 | BHA-EVE | 15 | 57.5/23.5/18.5 | 57.8/23.6/18.6 | 57.8/23.6/18.6 | 57.8/23.6/18.6 | 57.8/23.6/18.6 | 1.75-0.88 | $605 |
 | SUN-NFO | 15 | 29.5/31.5/39.5 | 29.4/31.3/39.3 | 29.4/30.3/40.3 | 29.4/30.8/39.8 | 29.4/30.8/39.8 | 0.90-1.10 | $467 |
 | COV-AVL | 15 | 26.0/25.5/49.5 | 25.7/25.2/49.0 | 25.4/25.4/49.3 | 25.6/25.3/49.1 | 25.6/25.3/49.1 | 1.07-1.58 | $568 |
-| CRY-MUN | 15 | 29.0/24.5/46.5 | 29.0/24.5/46.5 | 28.9/24.9/46.3 | 28.9/24.7/46.4 | 28.9/24.7/46.4 | 1.23-1.62 | $5,249 |
+| CRY-MUN | 15 | 29.0/24.5/46.5 | 29.0/24.5/46.5 | 28.9/24.9/46.3 | 28.9/24.7/46.4 | 28.9/24.7/46.4 | 1.23-1.62 | $5,189 |
 | HUL-TOT | 15 | 20.5/25.0/54.5 | 20.5/25.0/54.5 | 20.0/25.0/55.0 | 20.2/25.0/54.8 | 20.3/25.0/54.7 | 0.88-1.62 | $645 |
 | BRE-NEW | 16 | - | - | 53.8/23.1/23.1 | 53.8/23.1/23.1 | 53.8/23.1/23.1 | 1.83-1.12 | $209 |
 | BOU-COV | 16 | - | - | 66.0/19.5/14.5 | 66.0/19.5/14.5 | 66.0/19.5/14.5 | 2.16-0.91 | $25 |
@@ -76,9 +76,9 @@ qg 0.401, qa 0.047, plays 0.95; xG 9.82, xA 1.01, 1249 min, 14/14 starts.
 | low | 75 | 91.1 | 16 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
 | low | 47 | 1.9 | -45 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
-| low | 33 | 39.4 | 6 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 33 | 41.6 | 9 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 69.5 | 23 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
-| low | 45 | 42.2 | -3 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 44.7 | 0 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 36.5 | -30 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
 | low | 55 | 25.1 | -30 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 28 | - |  | - | Next Premier League Hat-Trick before Christmas? | The question's wording is open to more than one reading. |
