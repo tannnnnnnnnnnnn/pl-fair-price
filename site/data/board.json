@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:04:50Z",
+ "generated_at": "2026-12-08T14:14:55Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -82,16 +82,16 @@
    "creator": "GuigsLuke",
    "is_ours": false,
    "xo_price": 0.7495,
-   "best_bid": 0.713,
-   "best_ask": 0.786,
-   "liquidity_usd": 118.96,
+   "best_bid": null,
+   "best_ask": null,
+   "liquidity_usd": 0,
    "volume_usd": 567.08,
    "expires_at": "2027-05-30T23:59:59.000Z",
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.947,
-    "low": 0.847,
+    "p": 0.9456,
+    "low": 0.8456,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -123,82 +123,14 @@
    ],
    "books": {
     "yes": {
-     "bids": [
-      {
-       "price": 0.713,
-       "size": 20.0
-      },
-      {
-       "price": 0.684,
-       "size": 20.0
-      },
-      {
-       "price": 0.654,
-       "size": 20.0
-      },
-      {
-       "price": 0.622,
-       "size": 20.0
-      }
-     ],
-     "asks": [
-      {
-       "price": 0.786,
-       "size": 20.0
-      },
-      {
-       "price": 0.809,
-       "size": 20.0
-      },
-      {
-       "price": 0.83,
-       "size": 20.0
-      },
-      {
-       "price": 0.85,
-       "size": 20.0
-      }
-     ],
-     "last": 0.75
+     "bids": [],
+     "asks": [],
+     "last": null
     },
     "no": {
-     "bids": [
-      {
-       "price": 0.214,
-       "size": 20.0
-      },
-      {
-       "price": 0.191,
-       "size": 20.0
-      },
-      {
-       "price": 0.17,
-       "size": 20.0
-      },
-      {
-       "price": 0.15,
-       "size": 20.0
-      }
-     ],
-     "asks": [
-      {
-       "price": 0.287,
-       "size": 20.0
-      },
-      {
-       "price": 0.316,
-       "size": 20.0
-      },
-      {
-       "price": 0.346,
-       "size": 20.0
-      },
-      {
-       "price": 0.378,
-       "size": 20.0
-      }
-     ],
-     "last": 0.251
+     "bids": [],
+     "asks": [],
+     "last": null
     }
    }
   },
@@ -208,7 +140,7 @@
    "url": "https://beta.xo.market/event/will-manchester-united-finish-the-202627-premier-l-3079?r=cryptotan01",
    "creator": "0xAizek",
    "is_ours": false,
-   "xo_price": 0.165,
+   "xo_price": 0.17,
    "best_bid": 0.142,
    "best_ask": 0.188,
    "liquidity_usd": 173.87,
@@ -357,7 +289,7 @@
     "inputs": [
      {
       "label": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
-      "value": "69.5% (spread 1c, $1,537,002 traded on this market)",
+      "value": "69.5% (spread 1c, $1,537,004 traded on this market)",
       "source_url": "https://polymarket.com/event/epl-2027-champion-20260701200428749"
      }
     ]
@@ -463,116 +395,6 @@
       }
      ],
      "last": 0.5
-    }
-   }
-  },
-  {
-   "slug": "will-manchester-united-receive-12-red-cards-in-202-6503",
-   "title": "Will Manchester United receive 12+ red cards in 2026/27?",
-   "url": "https://beta.xo.market/event/will-manchester-united-receive-12-red-cards-in-202-6503?r=cryptotan01",
-   "creator": "KnightPredict",
-   "is_ours": false,
-   "xo_price": 0.201,
-   "best_bid": 0.165,
-   "best_ask": 0.237,
-   "liquidity_usd": 33.46,
-   "volume_usd": 0,
-   "expires_at": "2027-06-15T23:00:00.000Z",
-   "group": "season",
-   "fixture": null,
-   "fair": null,
-   "fair_reason": "Fair price coming: not modelled yet.",
-   "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": null,
-   "status": "ACTIVE",
-   "horizon": "long",
-   "taker_fee_bps": 400,
-   "pitch": "Will Manchester United receive 12+ red cards in 2026/27?",
-   "description": "This market will resolve based on whether Manchester United\u2019s men\u2019s first team receives at least 12 qualifying red cards in eligible matches on or before 23:00 UTC on 15 June 2027. \n\nIt resolves \u201cYes\u201d if the total is 12 or more, and \u201cNo\u201d if it is 11 or fewer.\n\nEligible matches are all 2026/27 Premier League, UEFA Champions League, FA Cup, and EFL Cup (Carabao Cup) matches involving Manchester United\u2019s men\u2019s first team, including matches played before this market opens. Only matches completed before the cutoff count; replays count separately. Friendlies and youth, reserve, and women\u2019s-team fixtures are excluded.\n\nA qualifying red card is a direct red card or dismissal for a second yellow card shown by the referee before the cutoff to a Manchester United player listed in the starting lineup or among the substitutes on the official match sheet, including unused substitutes and substituted players. Cards shown before kickoff, at halftime, in extra time, during a penalty shootout, or after the final whistle count if officially recorded against that match. Cards shown to opponents, coaches, or other staff, standalone yellow cards, and retrospective sanctions without a red card being shown do not count.\n\nThe primary resolution source is the official match records of the relevant competition organizer. For domestic competitions, published decisions from The FA may be used; for UEFA Champions League matches, published decisions from UEFA may be used. The latest official disciplinary decision published before the cutoff takes priority over the match record. A card is excluded if a decision published before the cutoff rescinds it or upholds a wrongful-dismissal claim; a decision that only changes the suspension length does not affect the count. If a card is officially reassigned, it counts only if the corrected recipient is an eligible Manchester United player.\n\nIf no decision on a card\u2019s status or recipient has been published before the cutoff, the official match record will be used, including where a review or appeal is pending. Decisions published after the cutoff do not affect the count. The final check will be carried out after 23:00 UTC on 15 June 2027. If missing or conflicting official evidence prevents a reasonable determination of whether the total reached 12, the market will resolve as Void.",
-   "resolution_sources": [
-    "https://premierleague.com",
-    "https://www.premierleague.com/en/clubs/1/fixtures",
-    "https://www.uefa.com/uefachampionsleague/clubs/52682--man-united/matches/",
-    "https://www.efl.com/competitions/carabao-cup/"
-   ],
-   "books": {
-    "yes": {
-     "bids": [
-      {
-       "price": 0.165,
-       "size": 20.0
-      },
-      {
-       "price": 0.143,
-       "size": 20.0
-      },
-      {
-       "price": 0.123,
-       "size": 20.0
-      },
-      {
-       "price": 0.106,
-       "size": 20.0
-      }
-     ],
-     "asks": [
-      {
-       "price": 0.237,
-       "size": 20.0
-      },
-      {
-       "price": 0.267,
-       "size": 20.0
-      },
-      {
-       "price": 0.299,
-       "size": 20.0
-      },
-      {
-       "price": 0.333,
-       "size": 20.0
-      }
-     ],
-     "last": 0.201
-    },
-    "no": {
-     "bids": [
-      {
-       "price": 0.763,
-       "size": 20.0
-      },
-      {
-       "price": 0.733,
-       "size": 20.0
-      },
-      {
-       "price": 0.701,
-       "size": 20.0
-      },
-      {
-       "price": 0.667,
-       "size": 20.0
-      }
-     ],
-     "asks": [
-      {
-       "price": 0.835,
-       "size": 20.0
-      },
-      {
-       "price": 0.857,
-       "size": 20.0
-      },
-      {
-       "price": 0.877,
-       "size": 20.0
-      },
-      {
-       "price": 0.894,
-       "size": 20.0
-      }
-     ],
-     "last": 0.799
     }
    }
   },
@@ -860,6 +682,48 @@
    }
   },
   {
+   "slug": "will-manchester-united-receive-12-red-cards-in-202-6503",
+   "title": "Will Manchester United receive 12+ red cards in 2026/27?",
+   "url": "https://beta.xo.market/event/will-manchester-united-receive-12-red-cards-in-202-6503?r=cryptotan01",
+   "creator": "KnightPredict",
+   "is_ours": false,
+   "xo_price": 0.201,
+   "best_bid": null,
+   "best_ask": null,
+   "liquidity_usd": 0,
+   "volume_usd": 0,
+   "expires_at": "2027-06-15T23:00:00.000Z",
+   "group": "season",
+   "fixture": null,
+   "fair": null,
+   "fair_reason": "Fair price coming: not modelled yet.",
+   "lock_at": "2027-05-30T15:00:00Z",
+   "gap_pts": null,
+   "status": "ACTIVE",
+   "horizon": "long",
+   "taker_fee_bps": 400,
+   "pitch": "Will Manchester United receive 12+ red cards in 2026/27?",
+   "description": "This market will resolve based on whether Manchester United\u2019s men\u2019s first team receives at least 12 qualifying red cards in eligible matches on or before 23:00 UTC on 15 June 2027. \n\nIt resolves \u201cYes\u201d if the total is 12 or more, and \u201cNo\u201d if it is 11 or fewer.\n\nEligible matches are all 2026/27 Premier League, UEFA Champions League, FA Cup, and EFL Cup (Carabao Cup) matches involving Manchester United\u2019s men\u2019s first team, including matches played before this market opens. Only matches completed before the cutoff count; replays count separately. Friendlies and youth, reserve, and women\u2019s-team fixtures are excluded.\n\nA qualifying red card is a direct red card or dismissal for a second yellow card shown by the referee before the cutoff to a Manchester United player listed in the starting lineup or among the substitutes on the official match sheet, including unused substitutes and substituted players. Cards shown before kickoff, at halftime, in extra time, during a penalty shootout, or after the final whistle count if officially recorded against that match. Cards shown to opponents, coaches, or other staff, standalone yellow cards, and retrospective sanctions without a red card being shown do not count.\n\nThe primary resolution source is the official match records of the relevant competition organizer. For domestic competitions, published decisions from The FA may be used; for UEFA Champions League matches, published decisions from UEFA may be used. The latest official disciplinary decision published before the cutoff takes priority over the match record. A card is excluded if a decision published before the cutoff rescinds it or upholds a wrongful-dismissal claim; a decision that only changes the suspension length does not affect the count. If a card is officially reassigned, it counts only if the corrected recipient is an eligible Manchester United player.\n\nIf no decision on a card\u2019s status or recipient has been published before the cutoff, the official match record will be used, including where a review or appeal is pending. Decisions published after the cutoff do not affect the count. The final check will be carried out after 23:00 UTC on 15 June 2027. If missing or conflicting official evidence prevents a reasonable determination of whether the total reached 12, the market will resolve as Void.",
+   "resolution_sources": [
+    "https://premierleague.com",
+    "https://www.premierleague.com/en/clubs/1/fixtures",
+    "https://www.uefa.com/uefachampionsleague/clubs/52682--man-united/matches/",
+    "https://www.efl.com/competitions/carabao-cup/"
+   ],
+   "books": {
+    "yes": {
+     "bids": [],
+     "asks": [],
+     "last": null
+    },
+    "no": {
+     "bids": [],
+     "asks": [],
+     "last": null
+    }
+   }
+  },
+  {
    "slug": "manchester-city-over-20-points-docked-in-202627-se-4746",
    "title": "Manchester City over 20 points docked in 2026/27 season?",
    "url": "https://beta.xo.market/event/manchester-city-over-20-points-docked-in-202627-se-4746?r=cryptotan01",
@@ -874,16 +738,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4099,
-    "low": 0.3099,
-    "high": 0.5099,
+    "p": 0.4022,
+    "low": 0.3022,
+    "high": 0.5022,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
     "inputs": [
      {
       "label": "Will Manchester City be deducted 0 Premier League points?",
-      "value": "47.5%",
+      "value": "49.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -893,17 +757,17 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "2.5%",
+      "value": "2.9%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "10.5%",
+      "value": "10.4%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "1.0%",
+      "value": "1.2%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -920,7 +784,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 8,
+   "gap_pts": 7,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -1012,16 +876,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4384,
-    "low": 0.3384,
-    "high": 0.5384,
+    "p": 0.4332,
+    "low": 0.3332,
+    "high": 0.5332,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
     "inputs": [
      {
       "label": "Will Manchester City be deducted 0 Premier League points?",
-      "value": "47.5%",
+      "value": "49.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -1031,17 +895,17 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "2.5%",
+      "value": "2.9%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "10.5%",
+      "value": "10.4%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "1.0%",
+      "value": "1.2%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -1058,7 +922,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": -1,
+   "gap_pts": -2,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -1096,9 +960,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0113,
+    "p": 0.0109,
     "low": 0,
-    "high": 0.1113,
+    "high": 0.111,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES.",
