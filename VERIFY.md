@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-10T19:55:21Z)
+# VERIFY — PL Fair Price (2026-12-10T20:05:31Z)
 
 GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -8,9 +8,9 @@ GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 |---|---|---|---|---|---|---|---|---|
 | IPS-NEW | 15 | 26.5/26.5/47.5 | 26.4/26.4/47.3 | 26.5/26.5/47.0 | 26.4/26.4/47.1 | 26.4/26.4/47.1 | 1.03-1.47 | $8,524 |
 | FUL-BRE | 15 | 30.5/27.5/42.5 | 30.3/27.4/42.3 | 30.3/27.4/42.3 | 30.3/27.4/42.3 | 30.3/27.4/42.3 | 1.10-1.35 | $5,225 |
-| LIV-LEE | 15 | 53.5/24.5/22.5 | 53.2/24.4/22.4 | 53.0/24.5/22.5 | 53.1/24.4/22.4 | 53.1/24.4/22.4 | 1.68-1.00 | $10,637 |
-| MCI-CHE | 15 | 60.5/20.5/19.0 | 60.5/20.5/19.0 | 60.2/20.4/19.4 | 60.3/20.4/19.2 | 60.3/20.4/19.2 | 2.14-1.13 | $23,410 |
-| ARS-BOU | 15 | 60.5/23.5/16.5 | 60.2/23.4/16.4 | 60.0/23.5/16.5 | 60.1/23.4/16.5 | 60.1/23.4/16.5 | 1.75-0.79 | $19,217 |
+| LIV-LEE | 15 | 53.5/24.5/22.5 | 53.2/24.4/22.4 | 53.0/24.5/22.5 | 53.1/24.4/22.4 | 53.1/24.4/22.4 | 1.68-1.00 | $10,646 |
+| MCI-CHE | 15 | 60.5/20.5/19.5 | 60.2/20.4/19.4 | 60.2/20.4/19.4 | 60.2/20.4/19.4 | 60.2/20.4/19.4 | 2.16-1.15 | $23,449 |
+| ARS-BOU | 15 | 60.5/23.5/16.5 | 60.2/23.4/16.4 | 59.8/23.6/16.6 | 60.0/23.5/16.5 | 60.0/23.5/16.5 | 1.74-0.79 | $19,217 |
 | BHA-EVE | 15 | 57.5/23.5/19.5 | 57.2/23.4/19.4 | 57.2/23.4/19.4 | 57.2/23.4/19.4 | 57.2/23.4/19.4 | 1.78-0.93 | $2,883 |
 | SUN-NFO | 15 | 29.5/31.5/39.5 | 29.4/31.3/39.3 | 28.9/30.8/40.3 | 29.1/31.1/39.8 | 29.1/31.1/39.8 | 0.89-1.09 | $2,219 |
 | COV-AVL | 15 | 25.5/27.5/48.0 | 25.2/27.2/47.5 | 25.4/26.4/48.3 | 25.3/26.8/47.9 | 25.3/26.8/47.9 | 0.98-1.45 | $2,103 |
@@ -75,9 +75,9 @@ qg 0.401, qa 0.047, plays 0.95; xG 9.82, xA 1.01, 1249 min, 14/14 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 75 | 94.3 | 19 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 75 | 94.6 | 20 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
-| low | 47 | 1.5 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
+| low | 47 | 1.4 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
 | low | 40 | 60.3 | 20 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 69.5 | 23 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
 | low | 45 | 63.2 | 18 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
