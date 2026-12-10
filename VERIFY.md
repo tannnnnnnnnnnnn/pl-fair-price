@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-10T21:15:51Z)
+# VERIFY — PL Fair Price (2026-12-10T21:17:58Z)
 
 GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -12,7 +12,7 @@ GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 | MCI-CHE | 15 | 60.5/20.5/19.5 | 60.2/20.4/19.4 | 60.2/20.4/19.4 | 60.2/20.4/19.4 | 60.2/20.4/19.4 | 2.13-1.13 | $25,512 |
 | ARS-BOU | 15 | 60.5/23.5/16.5 | 60.2/23.4/16.4 | 59.8/23.6/16.6 | 60.0/23.5/16.5 | 60.0/23.5/16.5 | 1.72-0.77 | $19,342 |
 | BHA-EVE | 15 | 57.5/23.5/19.5 | 57.2/23.4/19.4 | 57.2/23.4/19.4 | 57.2/23.4/19.4 | 57.2/23.4/19.4 | 1.76-0.91 | $2,894 |
-| SUN-NFO | 15 | 25.5/31.5/44.5 | 25.1/31.0/43.8 | 25.6/30.7/43.7 | 25.4/30.8/43.8 | 25.4/30.8/43.8 | 0.79-1.14 | $12,627 |
+| SUN-NFO | 15 | 25.5/31.5/44.5 | 25.1/31.0/43.8 | 24.6/30.7/44.7 | 24.9/30.8/44.3 | 24.9/30.8/44.3 | 0.78-1.14 | $12,627 |
 | COV-AVL | 15 | 25.5/27.5/47.5 | 25.4/27.4/47.3 | 25.4/26.4/48.3 | 25.4/26.9/47.8 | 25.4/26.9/47.8 | 0.96-1.42 | $2,103 |
 | CRY-MUN | 15 | 29.5/25.5/46.5 | 29.1/25.1/45.8 | 29.6/24.6/45.7 | 29.4/24.9/45.8 | 29.4/24.9/45.8 | 1.21-1.58 | $12,104 |
 | HUL-TOT | 15 | 20.5/25.5/54.5 | 20.4/25.4/54.2 | 20.4/25.4/54.2 | 20.4/25.4/54.2 | 20.4/25.4/54.2 | 0.85-1.57 | $1,650 |
@@ -74,7 +74,7 @@ qg 0.401, qa 0.047, plays 0.95; xG 9.82, xA 1.01, 1249 min, 14/14 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 75 | 94.7 | 20 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 75 | 94.5 | 20 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
 | low | 47 | 1.3 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
 | low | 40 | 60.7 | 21 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
