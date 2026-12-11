@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-11T03:27:31Z)
+# VERIFY — PL Fair Price (2026-12-11T03:37:41Z)
 
 GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -8,8 +8,8 @@ GW15 deadline 2026-12-12T13:30:00Z. 16 XO PL markets; 8 priced (high 1, medium 0
 |---|---|---|---|---|---|---|---|---|
 | IPS-NEW | 15 | 26.5/26.5/47.5 | 26.4/26.4/47.3 | 26.0/26.5/47.5 | 26.2/26.4/47.4 | 26.2/26.4/47.4 | 1.01-1.45 | $9,365 |
 | FUL-BRE | 15 | 30.5/27.5/42.5 | 30.3/27.4/42.3 | 30.3/27.4/42.3 | 30.3/27.4/42.3 | 30.3/27.4/42.3 | 1.08-1.33 | $10,575 |
-| LIV-LEE | 15 | 53.5/24.5/22.5 | 53.2/24.4/22.4 | 53.0/24.5/22.5 | 53.1/24.4/22.4 | 53.1/24.4/22.4 | 1.66-0.99 | $12,718 |
-| MCI-CHE | 15 | 60.5/20.5/19.5 | 60.2/20.4/19.4 | 60.2/20.4/19.4 | 60.2/20.4/19.4 | 60.2/20.4/19.4 | 2.13-1.13 | $29,555 |
+| LIV-LEE | 15 | 53.5/24.5/22.5 | 53.2/24.4/22.4 | 53.0/24.5/22.5 | 53.1/24.4/22.4 | 53.1/24.4/22.4 | 1.66-0.99 | $12,727 |
+| MCI-CHE | 15 | 60.5/20.5/19.5 | 60.2/20.4/19.4 | 60.2/20.4/19.4 | 60.2/20.4/19.4 | 60.2/20.4/19.4 | 2.13-1.13 | $29,567 |
 | ARS-BOU | 15 | 60.5/23.5/16.5 | 60.2/23.4/16.4 | 60.2/23.4/16.4 | 60.2/23.4/16.4 | 60.2/23.4/16.4 | 1.73-0.77 | $20,205 |
 | BHA-EVE | 15 | 57.5/24.5/19.5 | 56.7/24.1/19.2 | 56.8/23.6/19.6 | 56.7/23.9/19.4 | 56.7/23.9/19.4 | 1.71-0.89 | $3,094 |
 | SUN-NFO | 15 | 24.5/31.5/45.5 | 24.1/31.0/44.8 | 24.4/30.3/45.3 | 24.3/30.7/45.1 | 24.3/30.7/45.1 | 0.77-1.16 | $13,629 |
@@ -77,9 +77,9 @@ qg 0.401, qa 0.047, plays 0.95; xG 9.82, xA 1.01, 1249 min, 14/14 starts.
 | low | 75 | 94.2 | 19 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
 | low | 47 | 1.4 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 12) vs Spurs (now 16). Strictly more counts as YES. |
-| low | 40 | 60.0 | 20 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 40 | 60.4 | 20 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 69.5 | 23 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
-| low | 45 | 62.8 | 18 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 63.3 | 18 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 36.5 | -30 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
 | low | 55 | 24.9 | -30 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 28 | - |  | - | Next Premier League Hat-Trick before Christmas? | The question's wording is open to more than one reading. |
