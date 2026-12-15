@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:57:50Z",
+ "generated_at": "2026-12-15T16:07:59Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -153,8 +153,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9238,
-    "low": 0.8238,
+    "p": 0.923,
+    "low": 0.823,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -634,9 +634,9 @@
    "creator": "AlenaChramtsova",
    "is_ours": false,
    "xo_price": 0.4,
-   "best_bid": null,
-   "best_ask": null,
-   "liquidity_usd": 0,
+   "best_bid": 0.001,
+   "best_ask": 0.999,
+   "liquidity_usd": 1578.62,
    "volume_usd": 0,
    "expires_at": "2027-06-30T22:59:00.000Z",
    "group": "season",
@@ -655,14 +655,34 @@
    ],
    "books": {
     "yes": {
-     "bids": [],
-     "asks": [],
-     "last": null
+     "bids": [
+      {
+       "price": 0.001,
+       "size": 5000.0
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.999,
+       "size": 1575.2
+      }
+     ],
+     "last": 0.5
     },
     "no": {
-     "bids": [],
-     "asks": [],
-     "last": null
+     "bids": [
+      {
+       "price": 0.001,
+       "size": 1575.2
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.999,
+       "size": 5000.0
+      }
+     ],
+     "last": 0.5
     }
    }
   },
@@ -942,9 +962,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0194,
+    "p": 0.02,
     "low": 0,
-    "high": 0.1195,
+    "high": 0.12,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 13) vs Spurs (now 16). Strictly more counts as YES.",
@@ -1050,9 +1070,9 @@
    "creator": "Cyberflems",
    "is_ours": false,
    "xo_price": 0.46,
-   "best_bid": null,
-   "best_ask": null,
-   "liquidity_usd": 0,
+   "best_bid": 0.001,
+   "best_ask": 0.999,
+   "liquidity_usd": 5000.0,
    "volume_usd": 139.31,
    "expires_at": "2027-05-30T23:59:59.000Z",
    "group": "season",
@@ -1086,14 +1106,34 @@
    ],
    "books": {
     "yes": {
-     "bids": [],
-     "asks": [],
-     "last": null
+     "bids": [
+      {
+       "price": 0.001,
+       "size": 5000.0
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.999,
+       "size": 5000.0
+      }
+     ],
+     "last": 0.5
     },
     "no": {
-     "bids": [],
-     "asks": [],
-     "last": null
+     "bids": [
+      {
+       "price": 0.001,
+       "size": 5000.0
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.999,
+       "size": 5000.0
+      }
+     ],
+     "last": 0.5
     }
    }
   }
