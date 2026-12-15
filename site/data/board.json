@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T12:06:45Z",
+ "generated_at": "2026-12-15T12:16:48Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -153,8 +153,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9245,
-    "low": 0.8246,
+    "p": 0.928,
+    "low": 0.828,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -174,7 +174,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 17,
+   "gap_pts": 18,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -814,9 +814,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.6044,
-    "low": 0.5044,
-    "high": 0.7044,
+    "p": 0.6041,
+    "low": 0.5041,
+    "high": 0.7041,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -952,9 +952,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.6353,
-    "low": 0.5353,
-    "high": 0.7353,
+    "p": 0.6355,
+    "low": 0.5355,
+    "high": 0.7355,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -1036,9 +1036,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0217,
+    "p": 0.0215,
     "low": 0,
-    "high": 0.1217,
+    "high": 0.1215,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 13) vs Spurs (now 16). Strictly more counts as YES.",
@@ -1094,9 +1094,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.3451,
-    "low": 0.2451,
-    "high": 0.4451,
+    "p": 0.3476,
+    "low": 0.2476,
+    "high": 0.4476,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a few points lower (about 21% under a correlated model).",
@@ -1108,7 +1108,7 @@
      },
      {
       "label": "Will Ipswich Town be relegated from the 2026-27 Premier League?",
-      "value": "67.0%",
+      "value": "67.5%",
       "source_url": "https://polymarket.com/event/premier-league-teams-relegated-2026-27"
      }
     ]
