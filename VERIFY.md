@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-16T00:30:09Z)
+# VERIFY — PL Fair Price (2026-12-16T00:40:05Z)
 
 GW16 deadline 2026-12-19T11:00:00Z. 15 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -7,19 +7,19 @@ GW16 deadline 2026-12-19T11:00:00Z. 15 XO PL markets; 8 priced (high 1, medium 0
 | Fixture | GW | Poly raw H/D/A | Poly H/D/A | Kalshi H/D/A | Blend H/D/A | Model H/D/A | λ | Volume |
 |---|---|---|---|---|---|---|---|---|
 | BRE-NEW | 16 | 49.5/25.5/25.5 | 49.3/25.4/25.4 | 49.3/25.4/25.4 | 49.3/25.4/25.4 | 49.3/25.4/25.4 | 1.58-1.06 | $5,805 |
-| MCI-HUL | 16 | 78.5/13.5/8.5 | 78.1/13.4/8.5 | 77.1/13.4/9.5 | 77.6/13.4/9.0 | 77.6/13.4/9.0 | 2.91-0.93 | $30,914 |
+| MCI-HUL | 16 | 78.5/13.5/8.5 | 78.1/13.4/8.5 | 77.1/13.4/9.5 | 77.6/13.4/9.0 | 77.6/13.4/9.0 | 2.91-0.93 | $30,935 |
 | LEE-FUL | 16 | 53.5/25.5/20.5 | 53.8/25.6/20.6 | 53.8/25.6/20.6 | 53.8/25.6/20.6 | 53.8/25.6/20.6 | 1.57-0.86 | $4,873 |
 | BOU-COV | 16 | 70.5/18.5/11.5 | 70.1/18.4/11.4 | 70.1/18.4/11.4 | 70.1/18.4/11.4 | 70.1/18.4/11.4 | 2.20-0.76 | $1,331 |
-| LIV-TOT | 16 | 51.5/24.5/24.5 | 51.2/24.4/24.4 | 51.2/24.4/24.4 | 51.2/24.4/24.4 | 51.2/24.4/24.4 | 1.69-1.09 | $12,595 |
+| LIV-TOT | 16 | 51.5/24.5/24.5 | 51.2/24.4/24.4 | 51.2/24.4/24.4 | 51.2/24.4/24.4 | 51.2/24.4/24.4 | 1.69-1.09 | $12,615 |
 | SUN-CRY | 16 | 41.5/29.5/30.5 | 40.9/29.1/30.0 | 41.0/28.5/30.5 | 40.9/28.8/30.3 | 40.9/28.8/30.3 | 1.23-1.02 | $754 |
 | NFO-EVE | 16 | 45.0/28.5/26.5 | 45.0/28.5/26.5 | 45.3/28.4/26.4 | 45.1/28.4/26.4 | 45.1/28.4/26.4 | 1.31-0.93 | $1,972 |
 | BHA-IPS | 16 | 74.5/16.5/9.5 | 74.1/16.4/9.5 | 74.1/16.4/9.5 | 74.1/16.4/9.5 | 74.1/16.4/9.5 | 2.38-0.73 | $1,962 |
-| ARS-MUN | 16 | 71.5/16.5/11.5 | 71.9/16.6/11.6 | 71.1/16.4/12.4 | 71.5/16.5/12.0 | 71.5/16.5/12.0 | 2.53-0.95 | $55,617 |
+| ARS-MUN | 16 | 71.5/16.5/11.5 | 71.9/16.6/11.6 | 71.1/16.4/12.4 | 71.5/16.5/12.0 | 71.5/16.5/12.0 | 2.53-0.95 | $54,761 |
 | CHE-AVL | 16 | 47.5/25.5/27.5 | 47.3/25.4/27.4 | 47.7/24.6/27.6 | 47.5/25.0/27.5 | 47.5/25.0/27.5 | 1.60-1.16 | $4,212 |
 | AVL-LEE | 17 | - | - | 41.8/27.4/30.8 | 41.8/27.4/30.8 | 41.8/27.4/30.8 | 1.34-1.11 | $177 |
 | EVE-SUN | 17 | - | - | 49.7/27.6/22.6 | 49.7/27.6/22.6 | 49.7/27.6/22.6 | 1.40-0.85 | $120 |
 | FUL-BHA | 17 | - | - | 25.5/26.5/48.0 | 25.5/26.5/48.0 | 25.5/26.5/48.0 | 1.00-1.47 | $135 |
-| IPS-BRE | 17 | - | - | 23.6/23.6/52.8 | 23.6/23.6/52.8 | 23.6/23.6/52.8 | 1.11-1.77 | $1,906 |
+| IPS-BRE | 17 | - | - | 23.6/23.6/52.8 | 23.6/23.6/52.8 | 23.6/23.6/52.8 | 1.11-1.77 | $1,918 |
 | TOT-BOU | 17 | - | - | 45.2/26.6/28.1 | 45.2/26.6/28.1 | 45.2/26.6/28.1 | 1.44-1.08 | $205 |
 | HUL-LIV | 17 | - | - | 18.0/21.5/60.5 | 18.0/21.5/60.5 | 18.0/21.5/60.5 | 0.98-1.98 | $144 |
 | NEW-MCI | 17 | - | - | 23.5/23.0/53.5 | 23.5/23.0/53.5 | 23.5/23.0/53.5 | 1.15-1.84 | $40 |
@@ -83,7 +83,7 @@ qg 0.398, qa 0.044, plays 0.95; xG 11.51, xA 1.03, 1339 min, 15/15 starts.
 | high | 46 | 75.5 | 30 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
 | low | 45 | 63.0 | 18 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 36.5 | -30 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
-| low | 55 | 35.3 | -20 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
+| low | 55 | 35.6 | -19 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 33 | - |  | - | Will Bukayo Saka score 3+ EPL goals for Arsenal before Christmas? | Two readings: season total (he has 3 already): 100%. only goals from now: 0%. They differ too much to show one number. |
 | - | 40 | - |  | - | Will Manchester City be relegated or expelled from the Premier League for 2027/28? | Fair price coming: not modelled yet. |
 | - | 19 | - |  | - | Will Manchester United finish the 2026/27 Premier League season in the relegation zone? | Fair price coming: not modelled yet. |
