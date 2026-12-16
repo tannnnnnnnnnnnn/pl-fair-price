@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-16T15:00:18Z)
+# VERIFY — PL Fair Price (2026-12-16T15:03:53Z)
 
 GW16 deadline 2026-12-19T11:00:00Z. 15 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
