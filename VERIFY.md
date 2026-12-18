@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-18T09:05:56Z)
+# VERIFY — PL Fair Price (2026-12-18T09:16:00Z)
 
 GW16 deadline 2026-12-19T11:00:00Z. 15 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -6,15 +6,15 @@ GW16 deadline 2026-12-19T11:00:00Z. 15 XO PL markets; 8 priced (high 1, medium 0
 
 | Fixture | GW | Poly raw H/D/A | Poly H/D/A | Kalshi H/D/A | Blend H/D/A | Model H/D/A | λ | Volume |
 |---|---|---|---|---|---|---|---|---|
-| BRE-NEW | 16 | 48.5/25.5/26.5 | 48.3/25.4/26.4 | 48.5/25.2/26.2 | 48.4/25.3/26.3 | 48.4/25.3/26.3 | 1.56-1.08 | $21,190 |
+| BRE-NEW | 16 | 48.5/25.5/26.5 | 48.3/25.4/26.4 | 48.5/25.2/26.2 | 48.4/25.3/26.3 | 48.4/25.3/26.3 | 1.56-1.08 | $21,194 |
 | MCI-HUL | 16 | 78.5/13.5/8.5 | 78.1/13.4/8.5 | 78.3/12.6/9.1 | 78.2/13.0/8.8 | 78.2/13.0/8.8 | 2.95-0.93 | $78,441 |
 | LEE-FUL | 16 | 53.5/26.5/20.5 | 53.2/26.4/20.4 | 53.2/25.4/21.4 | 53.2/25.9/20.9 | 53.2/25.9/20.9 | 1.53-0.85 | $16,926 |
 | BOU-COV | 16 | 69.5/18.5/11.5 | 69.8/18.6/11.6 | 69.8/18.6/11.6 | 69.8/18.6/11.6 | 69.8/18.6/11.6 | 2.15-0.74 | $3,932 |
-| LIV-TOT | 16 | 52.0/24.5/23.5 | 52.0/24.5/23.5 | 52.7/24.1/23.2 | 52.4/24.3/23.3 | 52.4/24.3/23.3 | 1.67-1.03 | $29,726 |
-| SUN-CRY | 16 | 41.0/29.5/30.5 | 40.6/29.2/30.2 | 40.7/28.6/30.7 | 40.6/28.9/30.4 | 40.6/28.9/30.4 | 1.20-1.00 | $3,944 |
+| LIV-TOT | 16 | 52.5/24.5/23.5 | 52.2/24.4/23.4 | 52.7/24.1/23.2 | 52.5/24.3/23.3 | 52.5/24.3/23.3 | 1.68-1.03 | $29,529 |
+| SUN-CRY | 16 | 41.0/29.5/30.5 | 40.6/29.2/30.2 | 40.5/29.0/30.5 | 40.5/29.1/30.3 | 40.5/29.1/30.3 | 1.19-0.99 | $3,944 |
 | NFO-EVE | 16 | 45.5/28.5/26.5 | 45.3/28.4/26.4 | 44.5/28.5/27.0 | 44.9/28.4/26.7 | 44.9/28.4/26.7 | 1.29-0.92 | $3,702 |
 | BHA-IPS | 16 | 74.5/16.5/9.5 | 74.1/16.4/9.5 | 74.1/16.4/9.5 | 74.1/16.4/9.5 | 74.1/16.4/9.5 | 2.35-0.71 | $2,946 |
-| ARS-MUN | 16 | 70.5/16.5/13.5 | 70.1/16.4/13.4 | 70.1/16.4/13.4 | 70.1/16.4/13.4 | 70.1/16.4/13.4 | 2.59-1.07 | $144,852 |
+| ARS-MUN | 16 | 70.5/16.5/13.5 | 70.1/16.4/13.4 | 70.1/16.4/13.4 | 70.1/16.4/13.4 | 70.1/16.4/13.4 | 2.59-1.07 | $144,873 |
 | CHE-AVL | 16 | 48.5/24.5/27.5 | 48.3/24.4/27.4 | 47.8/25.1/27.1 | 48.0/24.8/27.2 | 48.0/24.8/27.2 | 1.61-1.15 | $7,966 |
 | AVL-LEE | 17 | - | - | 41.8/27.4/30.8 | 41.8/27.4/30.8 | 41.8/27.4/30.8 | 1.32-1.09 | $512 |
 | EVE-SUN | 17 | - | - | 51.5/27.0/21.5 | 51.5/27.0/21.5 | 51.5/27.0/21.5 | 1.43-0.82 | $196 |
@@ -77,7 +77,7 @@ qg 0.398, qa 0.044, plays 0.95; xG 11.51, xA 1.03, 1339 min, 15/15 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 73 | 92.1 | 19 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 73 | 92.0 | 19 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
 | low | 47 | 2.1 | -45 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 13) vs Spurs (now 16). Strictly more counts as YES. |
 | low | 40 | 47.5 | 8 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
