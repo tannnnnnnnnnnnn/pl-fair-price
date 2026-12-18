@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:44:25Z",
+ "generated_at": "2026-12-18T05:54:31Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -153,8 +153,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9174,
-    "low": 0.8175,
+    "p": 0.9211,
+    "low": 0.8211,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -814,16 +814,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4702,
-    "low": 0.3702,
-    "high": 0.5702,
+    "p": 0.4718,
+    "low": 0.3718,
+    "high": 0.5718,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
     "inputs": [
      {
       "label": "Will Manchester City be deducted 0 Premier League points?",
-      "value": "43.0%",
+      "value": "42.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -952,16 +952,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5015,
-    "low": 0.4015,
-    "high": 0.6015,
+    "p": 0.5037,
+    "low": 0.4037,
+    "high": 0.6037,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
     "inputs": [
      {
       "label": "Will Manchester City be deducted 0 Premier League points?",
-      "value": "43.0%",
+      "value": "42.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -1036,9 +1036,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0205,
+    "p": 0.0197,
     "low": 0,
-    "high": 0.1206,
+    "high": 0.1197,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 13) vs Spurs (now 16). Strictly more counts as YES.",
