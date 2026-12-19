@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:22:54Z",
+ "generated_at": "2026-12-19T19:33:01Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -153,16 +153,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9261,
-    "low": 0.8261,
+    "p": 0.9036,
+    "low": 0.8036,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Chance Isak has strictly more goals than Jo\u00e3o Pedro by 31 May (season totals). A tie counts as NO.",
     "inputs": [
      {
-      "label": "Isak: xG 8.18, xA 0.65 in 1229 min, 15/15 starts",
-      "value": "27% of team goals, plays 95% next match",
+      "label": "Isak: xG 8.18, xA 0.65 in 1229 min, 15/16 starts",
+      "value": "26% of team goals, plays 95% next match",
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      },
      {
@@ -174,7 +174,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 20,
+   "gap_pts": 18,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -557,7 +557,7 @@
     "inputs": [
      {
       "label": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
-      "value": "77.5% (spread 1c, $1,589,056 traded on this market)",
+      "value": "77.5% (spread 1c, $1,589,064 traded on this market)",
       "source_url": "https://polymarket.com/event/epl-2027-champion-20260701200428749"
      }
     ]
@@ -1018,12 +1018,12 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0104,
+    "p": 0.0107,
     "low": 0,
-    "high": 0.1104,
+    "high": 0.1108,
     "confidence": "low",
     "method": "player_model",
-    "method_text": "Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 16). Strictly more counts as YES.",
+    "method_text": "Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES.",
     "inputs": [
      {
       "label": "Haaland: xG 12.58, xA 1.09 in 1429 min, 16/16 starts",
@@ -1032,7 +1032,7 @@
      },
      {
       "label": "Spurs goals so far",
-      "value": "16",
+      "value": "17",
       "source_url": "https://fantasy.premierleague.com/api/fixtures/"
      }
     ]
@@ -2476,7 +2476,5 @@
    "shares": 25.8621
   }
  ],
- "live": [
-  "LIV-TOT"
- ]
+ "live": []
 }
