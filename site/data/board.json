@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:23:42Z",
+ "generated_at": "2026-12-20T01:03:19Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -153,15 +153,15 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9066,
-    "low": 0.8066,
+    "p": 0.9091,
+    "low": 0.8091,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Chance Isak has strictly more goals than Jo\u00e3o Pedro by 31 May (season totals). A tie counts as NO.",
     "inputs": [
      {
-      "label": "Isak: xG 8.18, xA 0.65 in 1229 min, 15/16 starts",
+      "label": "Isak: xG 8.21, xA 0.65 in 1229 min, 15/16 starts",
       "value": "26% of team goals, plays 95% next match",
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      },
@@ -324,7 +324,7 @@
    "xo_price": 0.4,
    "best_bid": 0.001,
    "best_ask": 0.999,
-   "liquidity_usd": 4998.5,
+   "liquidity_usd": 4998.38,
    "volume_usd": 0,
    "expires_at": "2027-06-30T22:59:00.000Z",
    "group": "season",
@@ -346,7 +346,7 @@
      "bids": [
       {
        "price": 0.001,
-       "size": 3504.3
+       "size": 3383.7
       }
      ],
      "asks": [
@@ -367,7 +367,7 @@
      "asks": [
       {
        "price": 0.999,
-       "size": 3504.3
+       "size": 3383.7
       }
      ],
      "last": 0.5
@@ -557,7 +557,7 @@
     "inputs": [
      {
       "label": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
-      "value": "76.5% (spread 1c, $1,601,273 traded on this market)",
+      "value": "76.5% (spread 1c, $1,601,287 traded on this market)",
       "source_url": "https://polymarket.com/event/epl-2027-champion-20260701200428749"
      }
     ]
@@ -696,7 +696,7 @@
     "method_text": "Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO.",
     "inputs": [
      {
-      "label": "Haaland: xG 12.58, xA 1.09 in 1429 min, 16/16 starts",
+      "label": "Haaland: xG 12.68, xA 1.08 in 1429 min, 16/16 starts",
       "value": "40% of team goals, plays 95% next match",
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      },
@@ -796,16 +796,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4618,
-    "low": 0.3618,
-    "high": 0.5618,
+    "p": 0.4648,
+    "low": 0.3648,
+    "high": 0.5648,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
     "inputs": [
      {
       "label": "Will Manchester City be deducted 0 Premier League points?",
-      "value": "43.0%",
+      "value": "42.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -815,7 +815,7 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "2.8%",
+      "value": "2.6%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -825,7 +825,7 @@
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "5.5%",
+      "value": "5.8%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -934,16 +934,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4906,
-    "low": 0.3906,
-    "high": 0.5906,
+    "p": 0.4929,
+    "low": 0.3929,
+    "high": 0.5929,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
     "inputs": [
      {
       "label": "Will Manchester City be deducted 0 Premier League points?",
-      "value": "43.0%",
+      "value": "42.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -953,7 +953,7 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "2.8%",
+      "value": "2.6%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -963,7 +963,7 @@
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "5.5%",
+      "value": "5.8%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -1018,15 +1018,15 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0103,
+    "p": 0.0113,
     "low": 0,
-    "high": 0.1104,
+    "high": 0.1113,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES.",
     "inputs": [
      {
-      "label": "Haaland: xG 12.58, xA 1.09 in 1429 min, 16/16 starts",
+      "label": "Haaland: xG 12.68, xA 1.08 in 1429 min, 16/16 starts",
       "value": "40% of team goals, plays 95% next match",
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      },
