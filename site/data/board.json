@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:44:06Z",
+ "generated_at": "2026-12-20T16:54:04Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -161,8 +161,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.902,
-    "low": 0.802,
+    "p": 0.9015,
+    "low": 0.8015,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -565,7 +565,7 @@
     "inputs": [
      {
       "label": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
-      "value": "76.5% (spread 1c, $1,601,646 traded on this market)",
+      "value": "76.5% (spread 1c, $1,601,786 traded on this market)",
       "source_url": "https://polymarket.com/event/epl-2027-champion-20260701200428749"
      }
     ]
@@ -709,7 +709,7 @@
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      },
      {
-      "label": "B.Fernandes: xG 5.02, xA 3.93 in 1268 min, 15/15 starts",
+      "label": "B.Fernandes: xG 5.05, xA 3.93 in 1280 min, 15/15 starts",
       "value": "18% of team goals, plays 95% next match",
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      }
@@ -804,9 +804,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4889,
-    "low": 0.3889,
-    "high": 0.5889,
+    "p": 0.4885,
+    "low": 0.3885,
+    "high": 0.5885,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -942,9 +942,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5175,
-    "low": 0.4175,
-    "high": 0.6175,
+    "p": 0.5179,
+    "low": 0.4179,
+    "high": 0.6179,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -1084,9 +1084,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.3579,
-    "low": 0.2579,
-    "high": 0.4579,
+    "p": 0.3605,
+    "low": 0.2605,
+    "high": 0.4605,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a few points lower (about 21% under a correlated model).",
@@ -1098,7 +1098,7 @@
      },
      {
       "label": "Will Ipswich Town be relegated from the 2026-27 Premier League?",
-      "value": "69.5%",
+      "value": "70.0%",
       "source_url": "https://polymarket.com/event/premier-league-teams-relegated-2026-27"
      }
     ]
