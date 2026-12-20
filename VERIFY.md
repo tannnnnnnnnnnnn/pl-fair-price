@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-20T05:51:12Z)
+# VERIFY — PL Fair Price (2026-12-20T06:01:12Z)
 
 GW17 deadline 2026-12-26T11:00:00Z. 15 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -6,11 +6,11 @@ GW17 deadline 2026-12-26T11:00:00Z. 15 XO PL markets; 8 priced (high 1, medium 0
 
 | Fixture | GW | Poly raw H/D/A | Poly H/D/A | Kalshi H/D/A | Blend H/D/A | Model H/D/A | λ | Volume |
 |---|---|---|---|---|---|---|---|---|
-| SUN-CRY | 16 | 39.5/29.5/31.5 | 39.3/29.4/31.3 | 39.3/29.4/31.3 | 39.3/29.4/31.3 | 39.3/29.4/31.3 | 1.23-1.07 | $140,617 |
-| NFO-EVE | 16 | 44.5/29.5/26.5 | 44.3/29.4/26.4 | 44.8/29.1/26.1 | 44.6/29.2/26.2 | 44.6/29.2/26.2 | 1.31-0.94 | $34,974 |
-| BHA-IPS | 16 | 73.5/16.5/9.5 | 73.9/16.6/9.5 | 74.1/16.4/9.5 | 74.0/16.5/9.5 | 74.0/16.5/9.5 | 2.46-0.78 | $23,152 |
-| ARS-MUN | 16 | 69.5/17.5/13.5 | 69.2/17.4/13.4 | 69.2/17.4/13.4 | 69.2/17.4/13.4 | 69.2/17.4/13.4 | 2.53-1.05 | $406,791 |
-| CHE-AVL | 16 | 46.5/25.5/28.5 | 46.3/25.4/28.4 | 46.7/24.6/28.6 | 46.5/25.0/28.5 | 46.5/25.0/28.5 | 1.67-1.26 | $15,475 |
+| SUN-CRY | 16 | 39.5/29.5/31.5 | 39.3/29.4/31.3 | 39.3/29.4/31.3 | 39.3/29.4/31.3 | 39.3/29.4/31.3 | 1.23-1.07 | $141,504 |
+| NFO-EVE | 16 | 44.5/29.5/26.5 | 44.3/29.4/26.4 | 44.8/29.1/26.1 | 44.6/29.2/26.2 | 44.6/29.2/26.2 | 1.31-0.94 | $35,527 |
+| BHA-IPS | 16 | 73.5/16.5/9.5 | 73.9/16.6/9.5 | 74.1/16.4/9.5 | 74.0/16.5/9.5 | 74.0/16.5/9.5 | 2.46-0.78 | $23,503 |
+| ARS-MUN | 16 | 69.5/17.5/13.5 | 69.2/17.4/13.4 | 69.8/17.6/12.6 | 69.5/17.5/13.0 | 69.5/17.5/13.0 | 2.50-1.01 | $406,985 |
+| CHE-AVL | 16 | 46.5/25.5/28.5 | 46.3/25.4/28.4 | 46.7/24.6/28.6 | 46.5/25.0/28.5 | 46.5/25.0/28.5 | 1.67-1.26 | $15,728 |
 | AVL-LEE | 17 | 41.5/28.5/30.5 | 41.3/28.4/30.3 | 41.5/28.0/30.5 | 41.4/28.2/30.4 | 41.4/28.2/30.4 | 1.34-1.11 | $782 |
 | IPS-BRE | 17 | 23.0/23.5/54.5 | 22.8/23.3/54.0 | 23.4/23.4/53.2 | 23.1/23.3/53.6 | 23.1/23.3/53.6 | 1.17-1.88 | $2,875 |
 | TOT-BOU | 17 | 45.5/26.5/28.5 | 45.3/26.4/28.4 | 45.0/26.5/28.5 | 45.1/26.4/28.4 | 45.1/26.4/28.4 | 1.52-1.16 | $594 |
@@ -20,7 +20,7 @@ GW17 deadline 2026-12-26T11:00:00Z. 15 XO PL markets; 8 priced (high 1, medium 0
 | NEW-MCI | 17 | 24.5/23.5/52.0 | 24.5/23.5/52.0 | 24.5/23.0/52.5 | 24.5/23.2/52.2 | 24.5/23.2/52.3 | 1.24-1.89 | $3,034 |
 | COV-CHE | 17 | 21.5/22.5/56.5 | 21.4/22.4/56.2 | 21.5/21.5/57.0 | 21.4/21.9/56.6 | 21.4/21.9/56.6 | 1.20-2.05 | $597 |
 | MUN-NFO | 17 | 45.5/26.0/28.5 | 45.5/26.0/28.5 | 45.7/25.6/28.6 | 45.6/25.8/28.6 | 45.6/25.8/28.6 | 1.58-1.20 | $1,204 |
-| CRY-ARS | 17 | 12.5/20.5/67.0 | 12.5/20.5/67.0 | 13.4/18.9/67.7 | 13.0/19.7/67.3 | 13.0/19.7/67.3 | 0.84-2.17 | $2,929 |
+| CRY-ARS | 17 | 12.5/20.5/67.0 | 12.5/20.5/67.0 | 13.4/18.9/67.7 | 13.0/19.7/67.3 | 13.0/19.7/67.3 | 0.84-2.17 | $2,939 |
 | HUL-LEE | 18 | - | - | 19.5/26.0/54.5 | 19.5/26.0/54.5 | 19.5/26.0/54.5 | 0.85-1.60 | $26 |
 | TOT-BHA | 18 | - | - | 35.5/28.0/36.5 | 35.5/28.0/36.5 | 35.5/28.0/36.5 | 1.24-1.26 | $38 |
 | EVE-MCI | 18 | - | - | 19.1/22.6/58.3 | 19.1/22.6/58.3 | 19.1/22.6/58.3 | 1.02-1.94 | $282 |
@@ -35,9 +35,9 @@ GW17 deadline 2026-12-26T11:00:00Z. 15 XO PL markets; 8 priced (high 1, medium 0
 | SUN-HUL | 19 | - | - | 48.2/27.1/24.6 | 48.2/27.1/24.6 | 48.2/27.1/24.6 | 1.49-0.99 | $1 |
 | BOU-AVL | 19 | - | - | 40.7/27.1/32.2 | 40.7/27.1/32.2 | 40.7/27.1/32.2 | 1.40-1.22 | $0 |
 
-League average 2.81 goals per game from 155 finished matches; Dixon-Coles rho -0.04; mean fitted total 2.83.
+League average 2.81 goals per game from 155 finished matches; Dixon-Coles rho -0.04; mean fitted total 2.82.
 
-Team-ratings refit error on the priced matches: mean |Δlog λ| 0.170, max 0.544.
+Team-ratings refit error on the priced matches: mean |Δlog λ| 0.169, max 0.544.
 
 ## Current table (from finished FPL fixtures)
 
@@ -85,7 +85,7 @@ qg 0.400, qa 0.043, plays 0.95; xG 12.68, xA 1.08, 1429 min, 16/16 starts.
 |---|---|---|---|---|---|---|
 | low | 73 | 90.5 | 18 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
-| low | 47 | 1.2 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES. |
+| low | 47 | 1.0 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES. |
 | low | 40 | 46.1 | 6 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 76.5 | 30 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
 | low | 45 | 49.1 | 4 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
