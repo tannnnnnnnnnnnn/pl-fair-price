@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:07:35Z",
+ "generated_at": "2026-12-20T20:42:47Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -153,8 +153,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9068,
-    "low": 0.8068,
+    "p": 0.91,
+    "low": 0.81,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -324,7 +324,7 @@
    "xo_price": 0.4,
    "best_bid": 0.001,
    "best_ask": 0.999,
-   "liquidity_usd": 5000.0,
+   "liquidity_usd": 1840.26,
    "volume_usd": 0,
    "expires_at": "2027-06-30T22:59:00.000Z",
    "group": "season",
@@ -352,7 +352,7 @@
      "asks": [
       {
        "price": 0.999,
-       "size": 5000.0
+       "size": 1837.1
       }
      ],
      "last": 0.5
@@ -361,7 +361,7 @@
      "bids": [
       {
        "price": 0.001,
-       "size": 5000.0
+       "size": 1837.1
       }
      ],
      "asks": [
@@ -743,6 +743,45 @@
    }
   },
   {
+   "slug": "will-bukayo-saka-score-3-epl-goals-for-arsenal-bef-8898",
+   "title": "Will Bukayo Saka score 3+ EPL goals for Arsenal before Christmas?",
+   "url": "https://beta.xo.market/event/will-bukayo-saka-score-3-epl-goals-for-arsenal-bef-8898?r=cryptotan01",
+   "creator": "0xshrdlu",
+   "is_ours": false,
+   "xo_price": 0.33,
+   "best_bid": null,
+   "best_ask": null,
+   "liquidity_usd": 0,
+   "volume_usd": 60.3,
+   "expires_at": "2026-12-25T00:00:00.000Z",
+   "group": "season",
+   "fixture": null,
+   "fair": null,
+   "fair_reason": "Two readings: season total (he has 3 already): 100%. only goals from now: 0%. They differ too much to show one number.",
+   "lock_at": "2026-12-19T12:30:00Z",
+   "gap_pts": null,
+   "status": "ACTIVE",
+   "horizon": "long",
+   "taker_fee_bps": 400,
+   "pitch": "Will Bukayo Saka score 3+ EPL goals for Arsenal before Christmas?",
+   "description": "This market resolves based on whether Bukayo Saka scores 3 or more English Premier League goals for Arsenal prior to December 25, 2026 based on official Premier League match statistics. Goals scored in UEFA competitions, domestic cup matches, or international fixtures do not count. Goals scored on or after December 25, 2026 do not count. Primary source: Premier League (https://www. premierleague. com). the primary source governs. If the named record is officially retracted by the Premier League or the season is permanently cancelled before the threshold is met, the market voids and all positions resolve equally.",
+   "resolution_sources": [
+    "https://www.premierleague.com"
+   ],
+   "books": {
+    "yes": {
+     "bids": [],
+     "asks": [],
+     "last": null
+    },
+    "no": {
+     "bids": [],
+     "asks": [],
+     "last": null
+    }
+   }
+  },
+  {
    "slug": "manchester-city-over-20-points-docked-in-202627-se-4746",
    "title": "Manchester City over 20 points docked in 2026/27 season?",
    "url": "https://beta.xo.market/event/manchester-city-over-20-points-docked-in-202627-se-4746?r=cryptotan01",
@@ -757,9 +796,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4873,
-    "low": 0.3873,
-    "high": 0.5873,
+    "p": 0.4889,
+    "low": 0.3889,
+    "high": 0.5889,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -776,7 +815,7 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "2.9%",
+      "value": "2.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -895,9 +934,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5183,
-    "low": 0.4183,
-    "high": 0.6183,
+    "p": 0.5167,
+    "low": 0.4167,
+    "high": 0.6167,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -914,7 +953,7 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "2.9%",
+      "value": "2.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -979,9 +1018,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0115,
+    "p": 0.0106,
     "low": 0,
-    "high": 0.1115,
+    "high": 0.1106,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES.",
@@ -1037,9 +1076,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.3682,
-    "low": 0.2682,
-    "high": 0.4682,
+    "p": 0.3656,
+    "low": 0.2656,
+    "high": 0.4657,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a few points lower (about 21% under a correlated model).",
@@ -1051,7 +1090,7 @@
      },
      {
       "label": "Will Ipswich Town be relegated from the 2026-27 Premier League?",
-      "value": "71.5%",
+      "value": "71.0%",
       "source_url": "https://polymarket.com/event/premier-league-teams-relegated-2026-27"
      }
     ]
