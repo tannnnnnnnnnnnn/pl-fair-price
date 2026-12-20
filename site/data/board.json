@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:03:50Z",
+ "generated_at": "2026-12-20T16:13:57Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -13,11 +13,11 @@
    "url": "https://beta.xo.market/event/will-manchester-united-finish-the-202627-premier-l-3079?r=cryptotan01",
    "creator": "0xAizek",
    "is_ours": false,
-   "xo_price": 0.1935,
-   "best_bid": 0.168,
-   "best_ask": 0.219,
-   "liquidity_usd": 161.3,
-   "volume_usd": 28635.55,
+   "xo_price": 0.259,
+   "best_bid": 0.25,
+   "best_ask": 0.268,
+   "liquidity_usd": 203.51,
+   "volume_usd": 28675.55,
    "expires_at": "2027-05-30T23:59:59.000Z",
    "group": "season",
    "fixture": null,
@@ -37,23 +37,27 @@
     "yes": {
      "bids": [
       {
-       "price": 0.168,
+       "price": 0.25,
+       "size": 21.0
+      },
+      {
+       "price": 0.211,
        "size": 80.0
       },
       {
-       "price": 0.15,
+       "price": 0.19,
        "size": 80.0
       },
       {
-       "price": 0.134,
+       "price": 0.171,
        "size": 80.0
       },
       {
-       "price": 0.12,
+       "price": 0.153,
        "size": 80.0
       },
       {
-       "price": 0.106,
+       "price": 0.137,
        "size": 80.0
       },
       {
@@ -63,70 +67,74 @@
      ],
      "asks": [
       {
-       "price": 0.219,
+       "price": 0.268,
        "size": 80.0
       },
       {
-       "price": 0.241,
+       "price": 0.294,
        "size": 80.0
       },
       {
-       "price": 0.265,
+       "price": 0.321,
        "size": 80.0
       },
       {
-       "price": 0.29,
+       "price": 0.349,
        "size": 80.0
       },
       {
-       "price": 0.317,
+       "price": 0.378,
        "size": 80.0
       }
      ],
-     "last": 0.194
+     "last": 0.259
     },
     "no": {
      "bids": [
       {
-       "price": 0.781,
+       "price": 0.732,
        "size": 80.0
       },
       {
-       "price": 0.759,
+       "price": 0.706,
        "size": 80.0
       },
       {
-       "price": 0.735,
+       "price": 0.679,
        "size": 80.0
       },
       {
-       "price": 0.71,
+       "price": 0.651,
        "size": 80.0
       },
       {
-       "price": 0.683,
+       "price": 0.622,
        "size": 80.0
       }
      ],
      "asks": [
       {
-       "price": 0.832,
+       "price": 0.75,
+       "size": 21.0
+      },
+      {
+       "price": 0.789,
        "size": 80.0
       },
       {
-       "price": 0.85,
+       "price": 0.81,
        "size": 80.0
       },
       {
-       "price": 0.866,
+       "price": 0.829,
        "size": 80.0
       },
       {
-       "price": 0.88,
+       "price": 0.847,
        "size": 80.0
       },
       {
-       "price": 0.894,
+       "price": 0.863,
        "size": 80.0
       },
       {
@@ -134,7 +142,7 @@
        "size": 50.0
       }
      ],
-     "last": 0.807
+     "last": 0.741
     }
    }
   },
@@ -153,9 +161,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.8974,
-    "low": 0.7974,
-    "high": 0.9974,
+    "p": 0.8981,
+    "low": 0.7981,
+    "high": 0.9981,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Chance Isak has strictly more goals than Jo\u00e3o Pedro by 31 May (season totals). A tie counts as NO.",
@@ -796,16 +804,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4862,
-    "low": 0.3862,
-    "high": 0.5862,
+    "p": 0.4736,
+    "low": 0.3736,
+    "high": 0.5736,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
     "inputs": [
      {
       "label": "Will Manchester City be deducted 0 Premier League points?",
-      "value": "41.0%",
+      "value": "42.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -825,7 +833,7 @@
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "8.8%",
+      "value": "7.4%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -842,7 +850,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 9,
+   "gap_pts": 7,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -934,16 +942,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5149,
-    "low": 0.4149,
-    "high": 0.6149,
+    "p": 0.5031,
+    "low": 0.4031,
+    "high": 0.6031,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
     "inputs": [
      {
       "label": "Will Manchester City be deducted 0 Premier League points?",
-      "value": "41.0%",
+      "value": "42.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -963,7 +971,7 @@
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "8.8%",
+      "value": "7.4%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -980,7 +988,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 6,
+   "gap_pts": 5,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -1018,9 +1026,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.012,
+    "p": 0.0119,
     "low": 0,
-    "high": 0.1121,
+    "high": 0.1119,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES.",
