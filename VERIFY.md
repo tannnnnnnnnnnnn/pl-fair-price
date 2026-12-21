@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-21T11:19:05Z)
+# VERIFY — PL Fair Price (2026-12-21T11:29:10Z)
 
 GW17 deadline 2026-12-26T11:00:00Z. 15 XO PL markets; 8 priced (high 1, medium 0, low 7).
 
@@ -6,16 +6,16 @@ GW17 deadline 2026-12-26T11:00:00Z. 15 XO PL markets; 8 priced (high 1, medium 0
 
 | Fixture | GW | Poly raw H/D/A | Poly H/D/A | Kalshi H/D/A | Blend H/D/A | Model H/D/A | λ | Volume |
 |---|---|---|---|---|---|---|---|---|
-| CHE-AVL | 16 | 47.5/25.5/27.5 | 47.3/25.4/27.4 | 47.3/25.4/27.4 | 47.3/25.4/27.4 | 47.3/25.4/27.4 | 1.64-1.19 | $519,995 |
+| CHE-AVL | 16 | 47.5/25.5/27.5 | 47.3/25.4/27.4 | 47.3/25.4/27.4 | 47.3/25.4/27.4 | 47.3/25.4/27.4 | 1.64-1.19 | $522,492 |
 | AVL-LEE | 17 | 41.0/28.5/30.5 | 41.0/28.5/30.5 | 41.3/28.4/30.3 | 41.1/28.4/30.4 | 41.1/28.4/30.4 | 1.32-1.09 | $2,254 |
 | IPS-BRE | 17 | 20.5/23.0/56.5 | 20.5/23.0/56.5 | 20.4/23.4/56.2 | 20.4/23.2/56.4 | 20.4/23.2/56.4 | 1.05-1.88 | $13,836 |
 | TOT-BOU | 17 | 43.5/26.5/28.5 | 44.2/26.9/28.9 | 44.3/26.4/29.4 | 44.2/26.6/29.1 | 44.2/26.6/29.1 | 1.49-1.16 | $3,051 |
 | EVE-SUN | 17 | 51.5/27.5/20.5 | 51.8/27.6/20.6 | 51.8/27.6/20.6 | 51.8/27.6/20.6 | 51.8/27.6/20.6 | 1.46-0.82 | $6,352 |
 | FUL-BHA | 17 | 22.5/26.5/51.5 | 22.4/26.4/51.2 | 22.4/26.4/51.2 | 22.4/26.4/51.2 | 22.4/26.4/51.2 | 0.95-1.56 | $10,392 |
 | HUL-LIV | 17 | 15.5/21.5/63.5 | 15.4/21.4/63.2 | 15.6/20.6/63.8 | 15.5/21.0/63.5 | 15.5/21.0/63.5 | 0.93-2.07 | $3,073 |
-| NEW-MCI | 17 | 24.5/22.5/52.5 | 24.6/22.6/52.8 | 24.4/22.4/53.2 | 24.5/22.5/53.0 | 24.5/22.5/53.0 | 1.30-1.99 | $9,148 |
+| NEW-MCI | 17 | 24.5/22.5/52.5 | 24.6/22.6/52.8 | 24.4/22.4/53.2 | 24.5/22.5/53.0 | 24.5/22.5/53.0 | 1.30-1.99 | $9,157 |
 | COV-CHE | 17 | 19.5/21.5/59.0 | 19.5/21.5/59.0 | 19.4/21.4/59.2 | 19.5/21.4/59.1 | 19.5/21.4/59.1 | 1.13-2.09 | $12,194 |
-| MUN-NFO | 17 | 45.5/25.5/29.5 | 45.3/25.4/29.4 | 45.3/25.4/29.4 | 45.3/25.4/29.4 | 45.3/25.4/29.4 | 1.62-1.26 | $11,581 |
+| MUN-NFO | 17 | 45.5/25.5/29.0 | 45.5/25.5/29.0 | 45.3/25.4/29.4 | 45.4/25.4/29.2 | 45.4/25.4/29.2 | 1.61-1.25 | $11,617 |
 | CRY-ARS | 17 | 13.5/20.5/67.5 | 13.3/20.2/66.5 | 13.4/19.4/67.2 | 13.4/19.8/66.8 | 13.4/19.8/66.8 | 0.86-2.17 | $13,914 |
 | HUL-LEE | 18 | - | - | 18.9/25.9/55.2 | 18.9/25.9/55.2 | 18.9/25.9/55.2 | 0.83-1.61 | $37 |
 | TOT-BHA | 18 | - | - | 38.0/26.0/36.0 | 38.0/26.0/36.0 | 38.0/26.0/36.0 | 1.44-1.40 | $102 |
@@ -82,7 +82,7 @@ qg 0.400, qa 0.043, plays 0.95; xG 12.68, xA 1.08, 1429 min, 16/16 starts.
 |---|---|---|---|---|---|---|
 | low | 73 | 90.9 | 18 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 56 | 99.9 | 44 | player_model | Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026 | Chance Haaland has strictly more goals than B.Fernandes by 24 Dec (season totals). A tie counts as NO. |
-| low | 47 | 1.4 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES. |
+| low | 47 | 1.1 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES. |
 | low | 40 | 49.2 | 9 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 77.0 | 31 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
 | low | 45 | 52.3 | 7 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
