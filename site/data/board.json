@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:06:34Z",
+ "generated_at": "2026-12-22T16:16:41Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -153,8 +153,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9335,
-    "low": 0.8335,
+    "p": 0.9334,
+    "low": 0.8334,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -688,9 +688,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.495,
-    "low": 0.395,
-    "high": 0.595,
+    "p": 0.4958,
+    "low": 0.3958,
+    "high": 0.5958,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -707,7 +707,7 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "2.9%",
+      "value": "2.8%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -734,7 +734,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 9,
+   "gap_pts": 10,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -826,9 +826,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5266,
-    "low": 0.4266,
-    "high": 0.6266,
+    "p": 0.5258,
+    "low": 0.4258,
+    "high": 0.6258,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -845,7 +845,7 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "2.9%",
+      "value": "2.8%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -910,9 +910,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0116,
+    "p": 0.012,
     "low": 0,
-    "high": 0.1116,
+    "high": 0.112,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES.",
@@ -1013,6 +1013,18 @@
   }
  ],
  "receipts": [
+  {
+   "slug": "erling-haaland-vs-bruno-fernandes-more-premier-lea-5450",
+   "title": "Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026",
+   "url": "https://beta.xo.market/event/erling-haaland-vs-bruno-fernandes-more-premier-lea-5450?r=cryptotan01",
+   "creator": "Ubik_0",
+   "is_ours": false,
+   "outcome": "YES",
+   "xo_close": 0.56,
+   "fair_close": 0.999,
+   "confidence": "low",
+   "resolved_at": "2026-12-22T16:05:37.000Z"
+  },
   {
    "slug": "will-bukayo-saka-score-3-epl-goals-for-arsenal-bef-8898",
    "title": "Will Bukayo Saka score 3+ EPL goals for Arsenal before Christmas?",
@@ -2350,11 +2362,11 @@
   }
  ],
  "receipt_summary": {
-  "resolved": 95,
-  "compared": 36,
-  "fair_closer": 25,
-  "brier_fair": 0.1437,
-  "brier_xo": 0.2323
+  "resolved": 96,
+  "compared": 37,
+  "fair_closer": 26,
+  "brier_fair": 0.1398,
+  "brier_xo": 0.2313
  },
  "pick_summary": {
   "settled": 13,
