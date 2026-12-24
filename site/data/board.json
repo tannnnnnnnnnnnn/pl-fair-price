@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:01:09Z",
+ "generated_at": "2026-12-24T23:11:15Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -7,6 +7,133 @@
   "deadline_utc": "2026-12-26T11:00:00Z"
  },
  "markets": [
+  {
+   "slug": "alexander-isak-vs-joo-pedro-most-premier-league-go-4016",
+   "title": "Alexander Isak vs Jo\u00e3o Pedro: Most Premier League Goals (2026/27)",
+   "url": "https://beta.xo.market/event/alexander-isak-vs-joo-pedro-most-premier-league-go-4016?r=cryptotan01",
+   "creator": "GuigsLuke",
+   "is_ours": false,
+   "xo_price": 0.4765,
+   "best_bid": 0.431,
+   "best_ask": 0.522,
+   "liquidity_usd": 76.36,
+   "volume_usd": 742.16,
+   "expires_at": "2027-05-30T23:59:59.000Z",
+   "group": "season",
+   "fixture": null,
+   "fair": {
+    "p": 0.9284,
+    "low": 0.8284,
+    "high": 1,
+    "confidence": "low",
+    "method": "player_model",
+    "method_text": "Chance Isak has strictly more goals than Jo\u00e3o Pedro by 31 May (season totals). A tie counts as NO.",
+    "inputs": [
+     {
+      "label": "Isak: xG 8.16, xA 0.65 in 1229 min, 15/16 starts",
+      "value": "26% of team goals, plays 95% next match",
+      "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "label": "Jo\u00e3o Pedro: xG 3.08, xA 0.31 in 549 min, 6/16 starts",
+      "value": "13% of team goals, plays 95% next match",
+      "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   },
+   "fair_reason": null,
+   "lock_at": "2027-05-30T15:00:00Z",
+   "gap_pts": 45,
+   "status": "ACTIVE",
+   "horizon": "long",
+   "taker_fee_bps": 400,
+   "pitch": "Haaland will likely win the Golden boot, so this is more of a race for 2nd. Both have started the season well",
+   "description": "This market resolves based on whether Alexander Isak or Jo\u00e3o Pedro scores more official Premier League goals during the 2026/27 season (running from August 21, 2026, to May 30, 2027). Goals scored in domestic cup competitions, European competitions, and international fixtures are excluded. Friendly matches are excluded. If both players finish the season with the same number of official Premier League goals, the market voids and all positions resolve equally. Primary source: Premier League Official Website (https://www. premierleague. com). If the primary source is unavailable, incomplete, or inconsistent, resolution falls back to BBC Sport (https://www. bbc. com/sport/football). The primary source governs in all cases. Secondary sources are used only if the primary source is unavailable. If the Premier League season is permanently abandoned before any matches are played or official statistics are permanently unavailable from all designated sources, the market voids and all positions resolve equally.",
+   "resolution_sources": [
+    "https://www.premierleague.com",
+    "https://www.bbc.com/sport/football"
+   ],
+   "books": {
+    "yes": {
+     "bids": [
+      {
+       "price": 0.431,
+       "size": 20.0
+      },
+      {
+       "price": 0.398,
+       "size": 20.0
+      },
+      {
+       "price": 0.365,
+       "size": 20.0
+      },
+      {
+       "price": 0.333,
+       "size": 20.0
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.522,
+       "size": 20.0
+      },
+      {
+       "price": 0.556,
+       "size": 20.0
+      },
+      {
+       "price": 0.59,
+       "size": 20.0
+      },
+      {
+       "price": 0.623,
+       "size": 20.0
+      }
+     ],
+     "last": 0.477
+    },
+    "no": {
+     "bids": [
+      {
+       "price": 0.478,
+       "size": 20.0
+      },
+      {
+       "price": 0.444,
+       "size": 20.0
+      },
+      {
+       "price": 0.41,
+       "size": 20.0
+      },
+      {
+       "price": 0.377,
+       "size": 20.0
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.569,
+       "size": 20.0
+      },
+      {
+       "price": 0.602,
+       "size": 20.0
+      },
+      {
+       "price": 0.635,
+       "size": 20.0
+      },
+      {
+       "price": 0.667,
+       "size": 20.0
+      }
+     ],
+     "last": 0.524
+    }
+   }
+  },
   {
    "slug": "will-manchester-united-finish-the-202627-premier-l-3079",
    "title": "Will Manchester United finish the 2026/27 Premier League season in the relegation zone?",
@@ -135,133 +262,6 @@
       }
      ],
      "last": 0.757
-    }
-   }
-  },
-  {
-   "slug": "alexander-isak-vs-joo-pedro-most-premier-league-go-4016",
-   "title": "Alexander Isak vs Jo\u00e3o Pedro: Most Premier League Goals (2026/27)",
-   "url": "https://beta.xo.market/event/alexander-isak-vs-joo-pedro-most-premier-league-go-4016?r=cryptotan01",
-   "creator": "GuigsLuke",
-   "is_ours": false,
-   "xo_price": 0.4765,
-   "best_bid": 0.431,
-   "best_ask": 0.522,
-   "liquidity_usd": 76.36,
-   "volume_usd": 742.16,
-   "expires_at": "2027-05-30T23:59:59.000Z",
-   "group": "season",
-   "fixture": null,
-   "fair": {
-    "p": 0.9299,
-    "low": 0.8299,
-    "high": 1,
-    "confidence": "low",
-    "method": "player_model",
-    "method_text": "Chance Isak has strictly more goals than Jo\u00e3o Pedro by 31 May (season totals). A tie counts as NO.",
-    "inputs": [
-     {
-      "label": "Isak: xG 8.16, xA 0.65 in 1229 min, 15/16 starts",
-      "value": "26% of team goals, plays 95% next match",
-      "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
-     },
-     {
-      "label": "Jo\u00e3o Pedro: xG 3.08, xA 0.31 in 549 min, 6/16 starts",
-      "value": "13% of team goals, plays 95% next match",
-      "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
-     }
-    ]
-   },
-   "fair_reason": null,
-   "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 45,
-   "status": "ACTIVE",
-   "horizon": "long",
-   "taker_fee_bps": 400,
-   "pitch": "Haaland will likely win the Golden boot, so this is more of a race for 2nd. Both have started the season well",
-   "description": "This market resolves based on whether Alexander Isak or Jo\u00e3o Pedro scores more official Premier League goals during the 2026/27 season (running from August 21, 2026, to May 30, 2027). Goals scored in domestic cup competitions, European competitions, and international fixtures are excluded. Friendly matches are excluded. If both players finish the season with the same number of official Premier League goals, the market voids and all positions resolve equally. Primary source: Premier League Official Website (https://www. premierleague. com). If the primary source is unavailable, incomplete, or inconsistent, resolution falls back to BBC Sport (https://www. bbc. com/sport/football). The primary source governs in all cases. Secondary sources are used only if the primary source is unavailable. If the Premier League season is permanently abandoned before any matches are played or official statistics are permanently unavailable from all designated sources, the market voids and all positions resolve equally.",
-   "resolution_sources": [
-    "https://www.premierleague.com",
-    "https://www.bbc.com/sport/football"
-   ],
-   "books": {
-    "yes": {
-     "bids": [
-      {
-       "price": 0.431,
-       "size": 20.0
-      },
-      {
-       "price": 0.398,
-       "size": 20.0
-      },
-      {
-       "price": 0.365,
-       "size": 20.0
-      },
-      {
-       "price": 0.333,
-       "size": 20.0
-      }
-     ],
-     "asks": [
-      {
-       "price": 0.522,
-       "size": 20.0
-      },
-      {
-       "price": 0.556,
-       "size": 20.0
-      },
-      {
-       "price": 0.59,
-       "size": 20.0
-      },
-      {
-       "price": 0.623,
-       "size": 20.0
-      }
-     ],
-     "last": 0.477
-    },
-    "no": {
-     "bids": [
-      {
-       "price": 0.478,
-       "size": 20.0
-      },
-      {
-       "price": 0.444,
-       "size": 20.0
-      },
-      {
-       "price": 0.41,
-       "size": 20.0
-      },
-      {
-       "price": 0.377,
-       "size": 20.0
-      }
-     ],
-     "asks": [
-      {
-       "price": 0.569,
-       "size": 20.0
-      },
-      {
-       "price": 0.602,
-       "size": 20.0
-      },
-      {
-       "price": 0.635,
-       "size": 20.0
-      },
-      {
-       "price": 0.667,
-       "size": 20.0
-      }
-     ],
-     "last": 0.524
     }
    }
   },
@@ -688,9 +688,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.48,
-    "low": 0.38,
-    "high": 0.58,
+    "p": 0.4765,
+    "low": 0.3765,
+    "high": 0.5765,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -707,7 +707,7 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "2.8%",
+      "value": "2.6%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -717,17 +717,17 @@
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "8.9%",
+      "value": "7.9%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 50 or more Premier League points?",
-      "value": "41.5%",
+      "value": "42.0%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be expelled from the Premier League as a sanction?",
-      "value": "15.7%",
+      "value": "16.3%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      }
     ]
@@ -826,9 +826,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5104,
-    "low": 0.4104,
-    "high": 0.6104,
+    "p": 0.5049,
+    "low": 0.4049,
+    "high": 0.6049,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -845,7 +845,7 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "2.8%",
+      "value": "2.6%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -855,24 +855,24 @@
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "8.9%",
+      "value": "7.9%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 50 or more Premier League points?",
-      "value": "41.5%",
+      "value": "42.0%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be expelled from the Premier League as a sanction?",
-      "value": "15.7%",
+      "value": "16.3%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 6,
+   "gap_pts": 5,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -910,9 +910,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0123,
+    "p": 0.0114,
     "low": 0,
-    "high": 0.1123,
+    "high": 0.1114,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES.",
