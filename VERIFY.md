@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-24T09:07:31Z)
+# VERIFY — PL Fair Price (2026-12-24T09:17:37Z)
 
 GW17 deadline 2026-12-26T11:00:00Z. 13 XO PL markets; 7 priced (high 1, medium 0, low 6).
 
@@ -12,8 +12,8 @@ GW17 deadline 2026-12-26T11:00:00Z. 13 XO PL markets; 7 priced (high 1, medium 0
 | EVE-SUN | 17 | 51.5/27.5/20.5 | 51.8/27.6/20.6 | 51.0/28.0/21.0 | 51.4/27.8/20.8 | 51.4/27.8/20.8 | 1.43-0.81 | $10,773 |
 | FUL-BHA | 17 | 22.5/26.5/51.5 | 22.4/26.4/51.2 | 23.0/25.5/51.5 | 22.7/25.9/51.4 | 22.7/25.9/51.4 | 0.96-1.58 | $34,444 |
 | HUL-LIV | 17 | 15.5/21.5/62.5 | 15.6/21.6/62.8 | 15.6/21.6/62.8 | 15.6/21.6/62.8 | 15.6/21.6/62.8 | 0.87-1.98 | $52,496 |
-| NEW-MCI | 17 | 24.5/23.5/52.5 | 24.4/23.4/52.2 | 24.8/22.8/52.5 | 24.6/23.1/52.4 | 24.6/23.1/52.4 | 1.23-1.89 | $77,147 |
-| COV-CHE | 17 | 19.5/21.5/58.5 | 19.6/21.6/58.8 | 19.5/21.5/59.0 | 19.5/21.6/58.9 | 19.5/21.6/58.9 | 1.10-2.05 | $65,105 |
+| NEW-MCI | 17 | 24.5/23.5/52.5 | 24.4/23.4/52.2 | 24.8/22.8/52.5 | 24.6/23.1/52.4 | 24.6/23.1/52.4 | 1.23-1.89 | $77,155 |
+| COV-CHE | 17 | 19.5/21.5/58.5 | 19.6/21.6/58.8 | 19.5/21.5/59.0 | 19.5/21.6/58.9 | 19.5/21.6/58.9 | 1.10-2.05 | $65,110 |
 | MUN-NFO | 17 | 47.5/25.5/26.5 | 47.7/25.6/26.6 | 48.3/24.9/26.9 | 48.0/25.3/26.7 | 48.0/25.3/26.7 | 1.63-1.16 | $85,181 |
 | CRY-ARS | 17 | 12.5/19.5/68.5 | 12.4/19.4/68.2 | 12.5/19.0/68.5 | 12.5/19.2/68.3 | 12.5/19.2/68.3 | 0.82-2.19 | $76,238 |
 | TOT-BHA | 18 | 37.5/27.5/35.5 | 37.3/27.4/35.3 | 37.6/27.3/35.1 | 37.4/27.3/35.2 | 37.4/27.3/35.2 | 1.31-1.26 | $786 |
@@ -22,7 +22,7 @@ GW17 deadline 2026-12-26T11:00:00Z. 13 XO PL markets; 7 priced (high 1, medium 0
 | FUL-ARS | 18 | 16.5/22.5/61.5 | 16.4/22.4/61.2 | 17.0/21.0/62.0 | 16.7/21.7/61.6 | 16.7/21.7/61.6 | 0.93-1.99 | $1,961 |
 | CRY-BOU | 18 | 26.0/25.0/49.0 | 26.0/25.0/49.0 | 26.7/23.8/49.5 | 26.4/24.4/49.3 | 26.4/24.4/49.3 | 1.21-1.73 | $582 |
 | MUN-SUN | 18 | 59.0/23.5/17.5 | 59.0/23.5/17.5 | 58.8/23.5/17.6 | 58.9/23.5/17.6 | 58.9/23.5/17.6 | 1.80-0.87 | $1,335 |
-| COV-BRE | 18 | 24.0/23.0/53.5 | 23.9/22.9/53.2 | 24.2/22.2/53.5 | 24.1/22.6/53.4 | 24.1/22.6/53.4 | 1.25-1.95 | $91 |
+| COV-BRE | 18 | 24.0/23.0/53.0 | 24.0/23.0/53.0 | 24.2/22.2/53.5 | 24.1/22.6/53.3 | 24.1/22.6/53.3 | 1.25-1.95 | $91 |
 | NEW-NFO | 18 | 45.0/26.5/28.5 | 45.0/26.5/28.5 | - | 45.0/26.5/28.5 | 45.0/26.5/28.5 | 1.49-1.13 | $16 |
 | AVL-LIV | 18 | 35.5/24.5/40.5 | 35.3/24.4/40.3 | 35.6/23.8/40.6 | 35.5/24.1/40.4 | 35.5/24.1/40.4 | 1.54-1.65 | $846 |
 | IPS-CHE | 18 | 21.0/22.0/57.5 | 20.9/21.9/57.2 | 21.0/21.0/58.0 | 20.9/21.4/57.6 | 20.9/21.4/57.6 | 1.19-2.08 | $504 |
@@ -79,11 +79,11 @@ qg 0.400, qa 0.043, plays 0.95; xG 12.68, xA 1.08, 1429 min, 16/16 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 48 | 92.7 | 45 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
-| low | 47 | 1.4 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES. |
-| low | 40 | 46.4 | 6 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 48 | 93.0 | 45 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 47 | 1.1 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES. |
+| low | 40 | 45.6 | 6 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 76.5 | 30 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
-| low | 45 | 49.4 | 4 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 48.6 | 4 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 31.5 | -34 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
 | low | 55 | 35.9 | -19 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 40 | - |  | - | Will Manchester City be relegated or expelled from the Premier League for 2027/28? | Fair price coming: not modelled yet. |
