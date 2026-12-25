@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:34:08Z",
+ "generated_at": "2026-12-25T11:44:07Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -14,16 +14,16 @@
    "creator": "GuigsLuke",
    "is_ours": false,
    "xo_price": 0.4765,
-   "best_bid": null,
-   "best_ask": null,
-   "liquidity_usd": 0,
+   "best_bid": 0.431,
+   "best_ask": 0.522,
+   "liquidity_usd": 76.36,
    "volume_usd": 742.16,
    "expires_at": "2027-05-30T23:59:59.000Z",
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9316,
-    "low": 0.8316,
+    "p": 0.9303,
+    "low": 0.8303,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -43,7 +43,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 46,
+   "gap_pts": 45,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -55,14 +55,82 @@
    ],
    "books": {
     "yes": {
-     "bids": [],
-     "asks": [],
-     "last": null
+     "bids": [
+      {
+       "price": 0.431,
+       "size": 20.0
+      },
+      {
+       "price": 0.398,
+       "size": 20.0
+      },
+      {
+       "price": 0.365,
+       "size": 20.0
+      },
+      {
+       "price": 0.333,
+       "size": 20.0
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.522,
+       "size": 20.0
+      },
+      {
+       "price": 0.556,
+       "size": 20.0
+      },
+      {
+       "price": 0.59,
+       "size": 20.0
+      },
+      {
+       "price": 0.623,
+       "size": 20.0
+      }
+     ],
+     "last": 0.477
     },
     "no": {
-     "bids": [],
-     "asks": [],
-     "last": null
+     "bids": [
+      {
+       "price": 0.478,
+       "size": 20.0
+      },
+      {
+       "price": 0.444,
+       "size": 20.0
+      },
+      {
+       "price": 0.41,
+       "size": 20.0
+      },
+      {
+       "price": 0.377,
+       "size": 20.0
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.569,
+       "size": 20.0
+      },
+      {
+       "price": 0.602,
+       "size": 20.0
+      },
+      {
+       "price": 0.635,
+       "size": 20.0
+      },
+      {
+       "price": 0.667,
+       "size": 20.0
+      }
+     ],
+     "last": 0.524
     }
    }
   },
@@ -72,10 +140,10 @@
    "url": "https://beta.xo.market/event/will-manchester-united-finish-the-202627-premier-l-3079?r=cryptotan01",
    "creator": "0xAizek",
    "is_ours": false,
-   "xo_price": 0.251,
-   "best_bid": 0.01,
-   "best_ask": 0.999,
-   "liquidity_usd": 4987.01,
+   "xo_price": 0.243,
+   "best_bid": 0.214,
+   "best_ask": 0.272,
+   "liquidity_usd": 201.14,
    "volume_usd": 28730.96,
    "expires_at": "2027-05-30T23:59:59.000Z",
    "group": "season",
@@ -96,32 +164,104 @@
     "yes": {
      "bids": [
       {
+       "price": 0.214,
+       "size": 80.0
+      },
+      {
+       "price": 0.193,
+       "size": 80.0
+      },
+      {
+       "price": 0.174,
+       "size": 80.0
+      },
+      {
+       "price": 0.156,
+       "size": 80.0
+      },
+      {
+       "price": 0.139,
+       "size": 80.0
+      },
+      {
        "price": 0.01,
        "size": 50.0
       }
      ],
      "asks": [
       {
-       "price": 0.999,
-       "size": 4991.5
+       "price": 0.272,
+       "size": 80.0
+      },
+      {
+       "price": 0.298,
+       "size": 80.0
+      },
+      {
+       "price": 0.325,
+       "size": 80.0
+      },
+      {
+       "price": 0.354,
+       "size": 80.0
+      },
+      {
+       "price": 0.383,
+       "size": 80.0
       }
      ],
-     "last": 0.505
+     "last": 0.243
     },
     "no": {
      "bids": [
       {
-       "price": 0.001,
-       "size": 4991.5
+       "price": 0.728,
+       "size": 80.0
+      },
+      {
+       "price": 0.702,
+       "size": 80.0
+      },
+      {
+       "price": 0.675,
+       "size": 80.0
+      },
+      {
+       "price": 0.646,
+       "size": 80.0
+      },
+      {
+       "price": 0.617,
+       "size": 80.0
       }
      ],
      "asks": [
+      {
+       "price": 0.786,
+       "size": 80.0
+      },
+      {
+       "price": 0.807,
+       "size": 80.0
+      },
+      {
+       "price": 0.826,
+       "size": 80.0
+      },
+      {
+       "price": 0.844,
+       "size": 80.0
+      },
+      {
+       "price": 0.861,
+       "size": 80.0
+      },
       {
        "price": 0.99,
        "size": 50.0
       }
      ],
-     "last": 0.496
+     "last": 0.757
     }
    }
   },
@@ -307,7 +447,7 @@
     "inputs": [
      {
       "label": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
-      "value": "76.5% (spread 1c, $1,612,355 traded on this market)",
+      "value": "76.5% (spread 1c, $1,612,356 traded on this market)",
       "source_url": "https://polymarket.com/event/epl-2027-champion-20260701200428749"
      }
     ]
@@ -430,9 +570,9 @@
    "creator": "KnightPredict",
    "is_ours": false,
    "xo_price": 0.243,
-   "best_bid": null,
-   "best_ask": null,
-   "liquidity_usd": 0,
+   "best_bid": 0.203,
+   "best_ask": 0.283,
+   "liquidity_usd": 39.92,
    "volume_usd": 46.33,
    "expires_at": "2027-06-15T23:00:00.000Z",
    "group": "season",
@@ -454,14 +594,82 @@
    ],
    "books": {
     "yes": {
-     "bids": [],
-     "asks": [],
-     "last": null
+     "bids": [
+      {
+       "price": 0.203,
+       "size": 20.0
+      },
+      {
+       "price": 0.177,
+       "size": 19.0
+      },
+      {
+       "price": 0.154,
+       "size": 20.0
+      },
+      {
+       "price": 0.133,
+       "size": 20.0
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.283,
+       "size": 20.0
+      },
+      {
+       "price": 0.316,
+       "size": 20.0
+      },
+      {
+       "price": 0.351,
+       "size": 20.0
+      },
+      {
+       "price": 0.388,
+       "size": 20.0
+      }
+     ],
+     "last": 0.243
     },
     "no": {
-     "bids": [],
-     "asks": [],
-     "last": null
+     "bids": [
+      {
+       "price": 0.717,
+       "size": 20.0
+      },
+      {
+       "price": 0.684,
+       "size": 20.0
+      },
+      {
+       "price": 0.649,
+       "size": 20.0
+      },
+      {
+       "price": 0.612,
+       "size": 20.0
+      }
+     ],
+     "asks": [
+      {
+       "price": 0.797,
+       "size": 20.0
+      },
+      {
+       "price": 0.823,
+       "size": 19.0
+      },
+      {
+       "price": 0.846,
+       "size": 20.0
+      },
+      {
+       "price": 0.867,
+       "size": 20.0
+      }
+     ],
+     "last": 0.757
     }
    }
   },
@@ -480,9 +688,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4772,
-    "low": 0.3772,
-    "high": 0.5772,
+    "p": 0.4782,
+    "low": 0.3782,
+    "high": 0.5782,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -499,7 +707,7 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "2.9%",
+      "value": "2.6%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -618,9 +826,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5079,
-    "low": 0.4079,
-    "high": 0.6079,
+    "p": 0.5065,
+    "low": 0.4065,
+    "high": 0.6065,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -637,7 +845,7 @@
      },
      {
       "label": "Will Manchester City be deducted 10-19 Premier League points?",
-      "value": "2.9%",
+      "value": "2.6%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -702,9 +910,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.0127,
+    "p": 0.0115,
     "low": 0,
-    "high": 0.1127,
+    "high": 0.1116,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES.",
