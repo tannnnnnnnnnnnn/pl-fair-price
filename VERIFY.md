@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-25T03:22:06Z)
+# VERIFY — PL Fair Price (2026-12-25T03:32:05Z)
 
 GW17 deadline 2026-12-26T11:00:00Z. 13 XO PL markets; 7 priced (high 1, medium 0, low 6).
 
@@ -6,20 +6,20 @@ GW17 deadline 2026-12-26T11:00:00Z. 13 XO PL markets; 7 priced (high 1, medium 0
 
 | Fixture | GW | Poly raw H/D/A | Poly H/D/A | Kalshi H/D/A | Blend H/D/A | Model H/D/A | λ | Volume |
 |---|---|---|---|---|---|---|---|---|
-| AVL-LEE | 17 | 45.5/27.5/27.5 | 45.3/27.4/27.4 | 44.8/28.1/27.1 | 45.1/27.7/27.2 | 45.1/27.7/27.2 | 1.41-1.04 | $46,833 |
+| AVL-LEE | 17 | 45.5/27.5/27.5 | 45.3/27.4/27.4 | 44.8/28.1/27.1 | 45.1/27.7/27.2 | 45.1/27.7/27.2 | 1.41-1.04 | $47,278 |
 | IPS-BRE | 17 | 19.5/22.5/57.5 | 19.6/22.6/57.8 | 19.6/22.6/57.8 | 19.6/22.6/57.8 | 19.6/22.6/57.8 | 1.05-1.94 | $36,378 |
-| TOT-BOU | 17 | 42.5/27.5/29.5 | 42.7/27.6/29.6 | 42.3/27.4/30.3 | 42.5/27.5/30.0 | 42.5/27.5/30.0 | 1.40-1.14 | $11,813 |
+| TOT-BOU | 17 | 42.5/27.5/29.5 | 42.7/27.6/29.6 | 42.3/27.4/30.3 | 42.5/27.5/30.0 | 42.5/27.5/30.0 | 1.40-1.14 | $11,706 |
 | EVE-SUN | 17 | 51.5/27.5/20.5 | 51.8/27.6/20.6 | 51.2/28.4/20.4 | 51.5/28.0/20.5 | 51.5/28.0/20.5 | 1.43-0.80 | $14,340 |
-| FUL-BHA | 17 | 22.5/25.5/51.5 | 22.6/25.6/51.8 | 22.6/25.6/51.8 | 22.6/25.6/51.8 | 22.6/25.6/51.8 | 1.00-1.63 | $42,164 |
-| HUL-LIV | 17 | 15.5/21.5/62.5 | 15.6/21.6/62.8 | 15.6/20.6/63.8 | 15.6/21.1/63.3 | 15.6/21.1/63.3 | 0.92-2.06 | $60,513 |
-| NEW-MCI | 17 | 24.5/23.5/52.5 | 24.4/23.4/52.2 | 24.4/23.4/52.2 | 24.4/23.4/52.2 | 24.4/23.4/52.2 | 1.22-1.87 | $84,183 |
+| FUL-BHA | 17 | 22.5/25.5/51.5 | 22.6/25.6/51.8 | 22.6/25.6/51.8 | 22.6/25.6/51.8 | 22.6/25.6/51.8 | 1.00-1.63 | $42,170 |
+| HUL-LIV | 17 | 15.5/21.5/62.5 | 15.6/21.6/62.8 | 15.6/20.6/63.8 | 15.6/21.1/63.3 | 15.6/21.1/63.3 | 0.92-2.06 | $60,515 |
+| NEW-MCI | 17 | 24.5/23.5/52.5 | 24.4/23.4/52.2 | 24.4/23.4/52.2 | 24.4/23.4/52.2 | 24.4/23.4/52.2 | 1.22-1.87 | $84,190 |
 | COV-CHE | 17 | 19.5/21.5/58.5 | 19.6/21.6/58.8 | 19.6/21.6/58.8 | 19.6/21.6/58.8 | 19.6/21.6/58.8 | 1.12-2.07 | $66,657 |
-| MUN-NFO | 17 | 47.5/25.5/27.5 | 47.3/25.4/27.4 | 47.3/25.4/27.4 | 47.3/25.4/27.4 | 47.3/25.4/27.4 | 1.64-1.19 | $95,093 |
-| CRY-ARS | 17 | 12.5/19.5/69.5 | 12.3/19.2/68.5 | 12.4/18.4/69.2 | 12.4/18.8/68.8 | 12.4/18.8/68.8 | 0.86-2.27 | $83,099 |
+| MUN-NFO | 17 | 47.5/25.5/27.5 | 47.3/25.4/27.4 | 47.3/25.4/27.4 | 47.3/25.4/27.4 | 47.3/25.4/27.4 | 1.64-1.19 | $95,102 |
+| CRY-ARS | 17 | 12.5/19.5/69.5 | 12.3/19.2/68.5 | 12.4/18.4/69.2 | 12.4/18.8/68.8 | 12.4/18.8/68.8 | 0.86-2.27 | $83,100 |
 | TOT-BHA | 18 | 37.5/27.5/35.5 | 37.3/27.4/35.3 | 37.9/27.1/35.0 | 37.6/27.2/35.1 | 37.6/27.2/35.1 | 1.34-1.29 | $943 |
 | HUL-LEE | 18 | 18.5/26.0/55.5 | 18.5/26.0/55.5 | 18.6/25.6/55.8 | 18.5/25.8/55.6 | 18.5/25.8/55.6 | 0.82-1.61 | $7,886 |
 | EVE-MCI | 18 | 19.5/22.5/58.0 | 19.5/22.5/58.0 | 19.5/22.5/58.0 | 19.5/22.5/58.0 | 19.5/22.5/58.0 | 1.05-1.96 | $2,333 |
-| FUL-ARS | 18 | 16.5/22.5/61.0 | 16.5/22.5/61.0 | 16.4/22.4/61.2 | 16.5/22.4/61.1 | 16.5/22.4/61.1 | 0.89-1.92 | $2,638 |
+| FUL-ARS | 18 | 16.5/22.5/61.5 | 16.4/22.4/61.2 | 16.4/22.4/61.2 | 16.4/22.4/61.2 | 16.4/22.4/61.2 | 0.89-1.93 | $2,638 |
 | CRY-BOU | 18 | 26.0/25.0/49.0 | 26.0/25.0/49.0 | 26.0/24.5/49.5 | 26.0/24.8/49.2 | 26.0/24.7/49.2 | 1.19-1.71 | $614 |
 | MUN-SUN | 18 | 59.5/23.5/17.5 | 59.2/23.4/17.4 | 59.8/22.6/17.6 | 59.5/23.0/17.5 | 59.5/23.0/17.5 | 1.88-0.92 | $1,441 |
 | COV-BRE | 18 | 24.0/23.0/53.0 | 24.0/23.0/53.0 | 24.0/23.0/53.0 | 24.0/23.0/53.0 | 24.0/23.0/53.0 | 1.23-1.92 | $121 |
@@ -82,8 +82,8 @@ qg 0.400, qa 0.043, plays 0.95; xG 12.68, xA 1.08, 1429 min, 16/16 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 48 | 93.0 | 45 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
-| low | 47 | 1.1 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES. |
+| low | 48 | 93.1 | 45 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 47 | 1.2 | -46 | player_model | Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026? | Season league goals 26 Dec: Haaland (now 15) vs Spurs (now 17). Strictly more counts as YES. |
 | low | 40 | 47.7 | 8 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 76.5 | 30 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
 | low | 45 | 50.9 | 6 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
