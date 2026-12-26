@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:57:12Z",
+ "generated_at": "2026-12-26T22:07:18Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -153,8 +153,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9135,
-    "low": 0.8135,
+    "p": 0.9181,
+    "low": 0.8181,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -548,23 +548,23 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.765,
-    "low": 0.735,
-    "high": 0.795,
+    "p": 0.775,
+    "low": 0.745,
+    "high": 0.805,
     "confidence": "high",
     "method": "polymarket",
     "method_text": "Taken straight from Polymarket's matching market: \"Will Arsenal win the 2026-27 English Premier League (EPL) Championship?\"",
     "inputs": [
      {
       "label": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
-      "value": "76.5% (spread 1c, $1,614,510 traded on this market)",
+      "value": "77.5% (spread 1c, $1,614,560 traded on this market)",
       "source_url": "https://polymarket.com/event/epl-2027-champion-20260701200428749"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 30,
+   "gap_pts": 32,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -688,9 +688,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4751,
-    "low": 0.3751,
-    "high": 0.5751,
+    "p": 0.4726,
+    "low": 0.3726,
+    "high": 0.5726,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -712,12 +712,12 @@
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "8.3%",
+      "value": "8.8%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "8.8%",
+      "value": "7.9%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -734,7 +734,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 8,
+   "gap_pts": 7,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -826,9 +826,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5033,
-    "low": 0.4033,
-    "high": 0.6033,
+    "p": 0.5012,
+    "low": 0.4012,
+    "high": 0.6012,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -850,12 +850,12 @@
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "8.3%",
+      "value": "8.8%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "8.8%",
+      "value": "7.9%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -881,64 +881,6 @@
    "resolution_sources": [
     "https://www.premierleague.com",
     "https://www.bbc.com/sport/football"
-   ],
-   "books": {
-    "yes": {
-     "bids": [],
-     "asks": [],
-     "last": null
-    },
-    "no": {
-     "bids": [],
-     "asks": [],
-     "last": null
-    }
-   }
-  },
-  {
-   "slug": "haaland-will-score-more-goals-than-tottenham-hotsp-9602",
-   "title": "Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026?",
-   "url": "https://beta.xo.market/event/haaland-will-score-more-goals-than-tottenham-hotsp-9602?r=cryptotan01",
-   "creator": "0xshrdlu",
-   "is_ours": false,
-   "xo_price": 0.47,
-   "best_bid": null,
-   "best_ask": null,
-   "liquidity_usd": 0,
-   "volume_usd": 83.0,
-   "expires_at": "2026-12-26T23:59:00.000Z",
-   "group": "season",
-   "fixture": null,
-   "fair": {
-    "p": 0.001,
-    "low": 0,
-    "high": 0.101,
-    "confidence": "low",
-    "method": "player_model",
-    "method_text": "Season league goals 26 Dec: Haaland (now 16) vs Spurs (now 18). Strictly more counts as YES.",
-    "inputs": [
-     {
-      "label": "Haaland: xG 13.46, xA 1.27 in 1519 min, 17/16 starts",
-      "value": "38% of team goals, plays 95% next match",
-      "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
-     },
-     {
-      "label": "Spurs goals so far",
-      "value": "18",
-      "source_url": "https://fantasy.premierleague.com/api/fixtures/"
-     }
-    ]
-   },
-   "fair_reason": null,
-   "lock_at": "2026-12-26T12:30:00Z",
-   "gap_pts": -47,
-   "status": "ACTIVE",
-   "horizon": "weekend",
-   "taker_fee_bps": 400,
-   "pitch": "Spurs are an abomination to english football",
-   "description": "This market compares Erling Haaland\u2019s official goals with Tottenham Hotspur\u2019s official team goals from the start of the 2026/27 season through Boxing Day, December 26, 2026, 23:59 UTC.\n\nThe market resolves Yes if Haaland has more official goals than Tottenham by the cutoff.\n\nThe market resolves No if Haaland has the same number of official goals as Tottenham, or fewer.\n\nOnly official goals in first-team matches count (Premier League, domestic cups, and UEFA competitions). Own goals against Tottenham do not count as Tottenham goals. Penalty shootout goals do not count. Goals scored after the cutoff do not count. Primary sources are the official Premier League, Tottenham Hotspur, and Manchester City websites. ESPN or BBC Sport may be used only if a primary source is unavailable. If the totals cannot be reasonably determined from these sources within a reasonable time after the cutoff, the market will be voided. Later revisions after resolution will not change the result.",
-   "resolution_sources": [
-    "https://www.premierleague.com/"
    ],
    "books": {
     "yes": {
@@ -2380,19 +2322,17 @@
   {
    "slug": "will-arsenal-win-the-202627-premier-league-9148",
    "title": "Will Arsenal win the 2026/27 Premier League?",
-   "fair": 0.765,
+   "fair": 0.775,
    "confidence": "high",
    "side": "NO",
-   "ev": 0.7397,
-   "ev_low": -0.0362,
-   "ev_high": 1.5155,
-   "roi": 0.1386,
+   "ev": 0.481,
+   "ev_low": -0.2948,
+   "ev_high": 1.2569,
+   "roi": 0.0901,
    "buy_price": 0.2,
    "fillable": 5.3379,
    "shares": 25.8621
   }
  ],
- "live": [
-  "NEW-MCI"
- ]
+ "live": []
 }
