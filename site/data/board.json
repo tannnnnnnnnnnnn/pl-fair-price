@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:07:18Z",
+ "generated_at": "2026-12-26T22:17:28Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -153,8 +153,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9181,
-    "low": 0.8181,
+    "p": 0.922,
+    "low": 0.822,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -174,7 +174,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 44,
+   "gap_pts": 45,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -557,7 +557,7 @@
     "inputs": [
      {
       "label": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
-      "value": "77.5% (spread 1c, $1,614,560 traded on this market)",
+      "value": "77.5% (spread 1c, $1,615,824 traded on this market)",
       "source_url": "https://polymarket.com/event/epl-2027-champion-20260701200428749"
      }
     ]
@@ -688,9 +688,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4726,
-    "low": 0.3726,
-    "high": 0.5726,
+    "p": 0.4759,
+    "low": 0.3759,
+    "high": 0.5759,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -712,12 +712,12 @@
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "8.8%",
+      "value": "8.7%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "7.9%",
+      "value": "8.7%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -734,7 +734,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 7,
+   "gap_pts": 8,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -826,9 +826,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5012,
-    "low": 0.4012,
-    "high": 0.6012,
+    "p": 0.5043,
+    "low": 0.4043,
+    "high": 0.6043,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -850,12 +850,12 @@
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "8.8%",
+      "value": "8.7%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "7.9%",
+      "value": "8.7%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -955,6 +955,18 @@
   }
  ],
  "receipts": [
+  {
+   "slug": "haaland-will-score-more-goals-than-tottenham-hotsp-9602",
+   "title": "Haaland will score more goals than Tottenham Hotspurs by Boxing Day 2026?",
+   "url": "https://beta.xo.market/event/haaland-will-score-more-goals-than-tottenham-hotsp-9602?r=cryptotan01",
+   "creator": "0xshrdlu",
+   "is_ours": false,
+   "outcome": "NO",
+   "xo_close": 0.47,
+   "fair_close": 0.0094,
+   "confidence": "low",
+   "resolved_at": "2026-12-26T22:06:31.000Z"
+  },
   {
    "slug": "erling-haaland-vs-bruno-fernandes-more-premier-lea-5450",
    "title": "Erling Haaland vs Bruno Fernandes: More Premier League goals before Christmas 2026",
@@ -2304,11 +2316,11 @@
   }
  ],
  "receipt_summary": {
-  "resolved": 96,
-  "compared": 37,
-  "fair_closer": 26,
-  "brier_fair": 0.1398,
-  "brier_xo": 0.2313
+  "resolved": 97,
+  "compared": 38,
+  "fair_closer": 27,
+  "brier_fair": 0.1361,
+  "brier_xo": 0.231
  },
  "pick_summary": {
   "settled": 13,
