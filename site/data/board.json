@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:07:40Z",
+ "generated_at": "2026-12-27T07:17:42Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -153,8 +153,8 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.9293,
-    "low": 0.8293,
+    "p": 0.9297,
+    "low": 0.8297,
     "high": 1,
     "confidence": "low",
     "method": "player_model",
@@ -688,9 +688,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4748,
-    "low": 0.3748,
-    "high": 0.5748,
+    "p": 0.4749,
+    "low": 0.3749,
+    "high": 0.5749,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -712,7 +712,7 @@
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "11.7%",
+      "value": "11.8%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -826,9 +826,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5041,
-    "low": 0.4041,
-    "high": 0.6041,
+    "p": 0.5043,
+    "low": 0.4043,
+    "high": 0.6043,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -850,7 +850,7 @@
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "11.7%",
+      "value": "11.8%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -910,16 +910,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.3575,
-    "low": 0.2575,
-    "high": 0.4575,
+    "p": 0.3611,
+    "low": 0.2611,
+    "high": 0.4611,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a few points lower (about 21% under a correlated model).",
     "inputs": [
      {
       "label": "Will Coventry City be relegated from the 2026-27 Premier League?",
-      "value": "50.0%",
+      "value": "50.5%",
       "source_url": "https://polymarket.com/event/premier-league-teams-relegated-2026-27"
      },
      {
