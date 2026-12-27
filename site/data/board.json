@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T15:24:13Z",
+ "generated_at": "2026-12-27T15:45:56Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -153,9 +153,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.7338,
-    "low": 0.6338,
-    "high": 0.8337,
+    "p": 0.6475,
+    "low": 0.5475,
+    "high": 0.7475,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Chance Isak has strictly more goals than Jo\u00e3o Pedro by 31 May (season totals). A tie counts as NO.",
@@ -166,15 +166,15 @@
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      },
      {
-      "label": "Jo\u00e3o Pedro: xG 4.41, xA 0.34 in 609 min, 7/16 starts",
-      "value": "15% of team goals, plays 95% next match",
+      "label": "Jo\u00e3o Pedro: xG 4.59, xA 0.35 in 614 min, 7/16 starts (FPL: 75% chance of playing)",
+      "value": "15% of team goals, plays 71% next match",
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 26,
+   "gap_pts": 17,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -324,7 +324,7 @@
    "xo_price": 0.4,
    "best_bid": 0.001,
    "best_ask": 0.999,
-   "liquidity_usd": 2235.28,
+   "liquidity_usd": 5000.0,
    "volume_usd": 0,
    "expires_at": "2027-06-30T22:59:00.000Z",
    "group": "season",
@@ -346,13 +346,13 @@
      "bids": [
       {
        "price": 0.001,
-       "size": 1613.7
+       "size": 5000.0
       }
      ],
      "asks": [
       {
        "price": 0.999,
-       "size": 2235.9
+       "size": 5000.0
       }
      ],
      "last": 0.5
@@ -361,13 +361,13 @@
      "bids": [
       {
        "price": 0.001,
-       "size": 2235.9
+       "size": 5000.0
       }
      ],
      "asks": [
       {
        "price": 0.999,
-       "size": 1613.7
+       "size": 5000.0
       }
      ],
      "last": 0.5
@@ -688,9 +688,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4138,
-    "low": 0.3138,
-    "high": 0.5138,
+    "p": 0.4491,
+    "low": 0.3491,
+    "high": 0.5491,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -712,7 +712,7 @@
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "11.7%",
+      "value": "11.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -727,14 +727,14 @@
      },
      {
       "label": "Will Manchester City be expelled from the Premier League as a sanction?",
-      "value": "38.2%",
+      "value": "26.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 1,
+   "gap_pts": 5,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -826,9 +826,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.4394,
-    "low": 0.3394,
-    "high": 0.5394,
+    "p": 0.4768,
+    "low": 0.3768,
+    "high": 0.5768,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -850,7 +850,7 @@
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "11.7%",
+      "value": "11.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -865,14 +865,14 @@
      },
      {
       "label": "Will Manchester City be expelled from the Premier League as a sanction?",
-      "value": "38.2%",
+      "value": "26.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": -1,
+   "gap_pts": 3,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -910,16 +910,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.3575,
-    "low": 0.2575,
-    "high": 0.4575,
+    "p": 0.3932,
+    "low": 0.2933,
+    "high": 0.4932,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a few points lower (about 21% under a correlated model).",
     "inputs": [
      {
       "label": "Will Coventry City be relegated from the 2026-27 Premier League?",
-      "value": "50.0%",
+      "value": "55.0%",
       "source_url": "https://polymarket.com/event/premier-league-teams-relegated-2026-27"
      },
      {
@@ -931,7 +931,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": -19,
+   "gap_pts": -16,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
