@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-28T18:12:41Z)
+# VERIFY — PL Fair Price (2026-12-28T18:22:49Z)
 
 GW18 deadline 2026-12-29T18:00:00Z. 12 XO PL markets; 6 priced (high 1, medium 0, low 5).
 
@@ -6,23 +6,23 @@ GW18 deadline 2026-12-29T18:00:00Z. 12 XO PL markets; 6 priced (high 1, medium 0
 
 | Fixture | GW | Poly raw H/D/A | Poly H/D/A | Kalshi H/D/A | Blend H/D/A | Model H/D/A | λ | Volume |
 |---|---|---|---|---|---|---|---|---|
-| TOT-BHA | 18 | 32.5/27.5/39.5 | 32.7/27.6/39.7 | 33.3/28.4/38.3 | 33.0/28.0/39.0 | 33.0/28.0/39.0 | 1.13-1.25 | $33,328 |
-| HUL-LEE | 18 | 20.5/26.5/52.5 | 20.6/26.6/52.8 | 20.6/26.6/52.8 | 20.6/26.6/52.8 | 20.6/26.6/52.8 | 0.82-1.48 | $101,539 |
-| EVE-MCI | 18 | 17.5/22.5/60.5 | 17.4/22.4/60.2 | 17.4/22.4/60.2 | 17.4/22.4/60.2 | 17.4/22.4/60.2 | 0.89-1.87 | $93,724 |
-| FUL-ARS | 18 | 13.5/20.5/65.5 | 13.6/20.6/65.8 | 13.5/21.0/65.5 | 13.5/20.8/65.7 | 13.5/20.8/65.7 | 0.76-1.97 | $33,542 |
-| CRY-BOU | 18 | 27.5/25.5/46.5 | 27.6/25.6/46.7 | 27.6/25.6/46.7 | 27.6/25.6/46.7 | 27.6/25.6/46.7 | 1.12-1.54 | $4,676 |
-| MUN-SUN | 18 | 62.5/21.5/16.5 | 62.2/21.4/16.4 | 61.2/21.4/17.4 | 61.7/21.4/16.9 | 61.7/21.4/16.9 | 1.98-0.93 | $20,470 |
+| TOT-BHA | 18 | 32.5/27.5/39.5 | 32.7/27.6/39.7 | 33.3/28.4/38.3 | 33.0/28.0/39.0 | 33.0/28.0/39.0 | 1.13-1.25 | $33,306 |
+| HUL-LEE | 18 | 20.5/26.5/52.5 | 20.6/26.6/52.8 | 20.6/26.6/52.8 | 20.6/26.6/52.8 | 20.6/26.6/52.8 | 0.82-1.48 | $101,602 |
+| EVE-MCI | 18 | 17.5/22.5/60.5 | 17.4/22.4/60.2 | 17.4/22.4/60.2 | 17.4/22.4/60.2 | 17.4/22.4/60.2 | 0.89-1.87 | $94,055 |
+| FUL-ARS | 18 | 13.5/20.5/65.5 | 13.6/20.6/65.8 | 13.5/21.0/65.5 | 13.5/20.8/65.7 | 13.5/20.8/65.7 | 0.76-1.97 | $33,607 |
+| CRY-BOU | 18 | 27.5/25.5/46.5 | 27.6/25.6/46.7 | 27.6/25.6/46.7 | 27.6/25.6/46.7 | 27.6/25.6/46.7 | 1.12-1.54 | $4,687 |
+| MUN-SUN | 18 | 62.5/21.5/16.5 | 62.2/21.4/16.4 | 61.2/21.4/17.4 | 61.7/21.4/16.9 | 61.7/21.4/16.9 | 1.98-0.93 | $20,471 |
 | COV-BRE | 18 | 21.5/23.5/55.5 | 21.4/23.4/55.2 | 21.4/23.4/55.2 | 21.4/23.4/55.2 | 21.4/23.4/55.2 | 1.03-1.79 | $9,316 |
-| NEW-NFO | 18 | 45.5/26.5/27.5 | 45.7/26.6/27.6 | 45.3/27.4/27.4 | 45.5/27.0/27.5 | 45.5/27.0/27.5 | 1.41-1.04 | $5,550 |
-| AVL-LIV | 18 | 37.5/24.5/38.5 | 37.3/24.4/38.3 | 37.7/24.6/37.7 | 37.5/24.5/38.0 | 37.5/24.5/38.0 | 1.50-1.51 | $26,286 |
+| NEW-NFO | 18 | 45.5/26.5/27.5 | 45.7/26.6/27.6 | 45.3/27.4/27.4 | 45.5/27.0/27.5 | 45.5/27.0/27.5 | 1.41-1.04 | $5,604 |
+| AVL-LIV | 18 | 37.5/24.5/38.5 | 37.3/24.4/38.3 | 37.7/24.6/37.7 | 37.5/24.5/38.0 | 37.5/24.5/38.0 | 1.50-1.51 | $26,442 |
 | IPS-CHE | 18 | 17.5/21.5/61.5 | 17.4/21.4/61.2 | 17.5/21.0/61.5 | 17.5/21.2/61.3 | 17.5/21.2/61.3 | 0.97-2.01 | $7,019 |
 | LEE-EVE | 19 | 51.0/27.5/21.5 | 51.0/27.5/21.5 | 51.0/27.5/21.5 | 51.0/27.5/21.5 | 51.0/27.5/21.5 | 1.41-0.81 | $1,927 |
-| BHA-MUN | 19 | 56.5/22.5/21.5 | 56.2/22.4/21.4 | 56.2/22.4/21.4 | 56.2/22.4/21.4 | 56.2/22.4/21.4 | 1.91-1.10 | $2,146 |
+| BHA-MUN | 19 | 56.5/22.5/21.5 | 56.2/22.4/21.4 | 56.2/22.4/21.4 | 56.2/22.4/21.4 | 56.2/22.4/21.4 | 1.91-1.10 | $2,194 |
 | NFO-FUL | 19 | 50.5/27.5/22.5 | 50.2/27.4/22.4 | 50.5/27.0/22.5 | 50.4/27.2/22.4 | 50.4/27.2/22.4 | 1.43-0.86 | $32 |
 | SUN-HUL | 19 | 46.0/29.0/25.0 | 46.0/29.0/25.0 | 46.2/28.6/25.1 | 46.1/28.8/25.1 | 46.1/28.8/25.1 | 1.29-0.87 | $805 |
 | BRE-CRY | 19 | 59.5/22.5/19.0 | 58.9/22.3/18.8 | 59.1/21.7/19.2 | 59.0/22.0/19.0 | 59.0/22.0/19.0 | 1.93-1.00 | $46 |
 | LIV-COV | 19 | 78.5/13.5/8.5 | 78.1/13.4/8.5 | 77.9/13.6/8.5 | 78.0/13.5/8.5 | 78.0/13.5/8.5 | 2.84-0.86 | $12,765 |
-| ARS-IPS | 19 | 82.5/12.0/6.0 | 82.1/11.9/6.0 | 82.1/11.4/6.5 | 82.1/11.7/6.2 | 82.1/11.7/6.2 | 2.97-0.73 | $13,620 |
+| ARS-IPS | 19 | 82.5/12.0/6.0 | 82.1/11.9/6.0 | 82.0/11.5/6.5 | 82.0/11.7/6.2 | 82.0/11.7/6.2 | 2.96-0.73 | $13,620 |
 | BOU-AVL | 19 | 42.5/25.5/32.0 | 42.5/25.5/32.0 | 42.7/25.6/31.7 | 42.6/25.6/31.8 | 42.6/25.6/31.8 | 1.49-1.26 | $458 |
 | CHE-NEW | 19 | 52.5/24.5/23.5 | 52.2/24.4/23.4 | 52.8/23.6/23.6 | 52.5/24.0/23.5 | 52.5/24.0/23.5 | 1.73-1.08 | $738 |
 | MCI-TOT | 19 | 59.5/21.0/19.5 | 59.5/21.0/19.5 | 60.0/20.5/19.5 | 59.7/20.8/19.5 | 59.8/20.8/19.5 | 2.11-1.13 | $624 |
@@ -77,9 +77,9 @@ qg 0.398, qa 0.044, plays 0.95; xG 13.43, xA 1.27, 1519 min, 17/17 starts.
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
 | low | 45 | 69.8 | 25 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
-| low | 40 | 52.3 | 12 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 40 | 51.8 | 12 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 71.5 | 25 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
-| low | 45 | 54.7 | 10 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 54.2 | 9 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 31.0 | -35 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
 | low | 55 | 41.0 | -14 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 40 | - |  | - | Will Manchester City be relegated or expelled from the Premier League for 2027/28? | Fair price coming: not modelled yet. |
