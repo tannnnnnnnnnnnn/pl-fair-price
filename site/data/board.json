@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T01:14:38Z",
+ "generated_at": "2026-12-29T01:24:37Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -22,9 +22,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.7336,
-    "low": 0.6336,
-    "high": 0.8336,
+    "p": 0.7327,
+    "low": 0.6327,
+    "high": 0.8327,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Chance Isak has strictly more goals than Jo\u00e3o Pedro by 31 May (season totals). A tie counts as NO.",
@@ -482,8 +482,8 @@
    "is_ours": false,
    "xo_price": 0.46,
    "best_bid": 0.8,
-   "best_ask": null,
-   "liquidity_usd": 20.69,
+   "best_ask": 0.999,
+   "liquidity_usd": 5015.69,
    "volume_usd": 139.31,
    "expires_at": "2027-05-30T23:59:59.000Z",
    "group": "season",
@@ -523,18 +523,28 @@
        "size": 25.862066
       }
      ],
-     "asks": [],
-     "last": 0.8
+     "asks": [
+      {
+       "price": 0.999,
+       "size": 5000.0
+      }
+     ],
+     "last": 0.9
     },
     "no": {
-     "bids": [],
+     "bids": [
+      {
+       "price": 0.001,
+       "size": 5000.0
+      }
+     ],
      "asks": [
       {
        "price": 0.2,
        "size": 25.862066
       }
      ],
-     "last": 0.2
+     "last": 0.101
     }
    }
   },
@@ -613,7 +623,7 @@
    "xo_price": 0.4,
    "best_bid": 0.001,
    "best_ask": 0.999,
-   "liquidity_usd": 4999.7,
+   "liquidity_usd": 4999.97,
    "volume_usd": 0,
    "expires_at": "2027-06-30T22:59:00.000Z",
    "group": "season",
@@ -635,7 +645,7 @@
      "bids": [
       {
        "price": 0.001,
-       "size": 4701.1
+       "size": 4965.1
       }
      ],
      "asks": [
@@ -656,7 +666,7 @@
      "asks": [
       {
        "price": 0.999,
-       "size": 4701.1
+       "size": 4965.1
       }
      ],
      "last": 0.5
@@ -678,9 +688,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5187,
-    "low": 0.4187,
-    "high": 0.6187,
+    "p": 0.5228,
+    "low": 0.4228,
+    "high": 0.6228,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -692,7 +702,7 @@
      },
      {
       "label": "Will Manchester City be deducted 1-9 Premier League points?",
-      "value": "1.0%",
+      "value": "1.1%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -707,7 +717,7 @@
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "18.2%",
+      "value": "19.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -816,9 +826,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5433,
-    "low": 0.4433,
-    "high": 0.6433,
+    "p": 0.5472,
+    "low": 0.4472,
+    "high": 0.6472,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -830,7 +840,7 @@
      },
      {
       "label": "Will Manchester City be deducted 1-9 Premier League points?",
-      "value": "1.0%",
+      "value": "1.1%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -845,7 +855,7 @@
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "18.2%",
+      "value": "19.5%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -862,7 +872,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 9,
+   "gap_pts": 10,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
