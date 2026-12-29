@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-29T18:37:12Z)
+# VERIFY — PL Fair Price (2026-12-29T18:39:38Z)
 
 GW19 deadline 2027-01-01T18:30:00Z. 12 XO PL markets; 6 priced (high 1, medium 0, low 5).
 
@@ -6,9 +6,9 @@ GW19 deadline 2027-01-01T18:30:00Z. 12 XO PL markets; 6 priced (high 1, medium 0
 
 | Fixture | GW | Poly raw H/D/A | Poly H/D/A | Kalshi H/D/A | Blend H/D/A | Model H/D/A | λ | Volume |
 |---|---|---|---|---|---|---|---|---|
-| TOT-BHA | 18 | 27.5/28.5/44.5 | 27.4/28.4/44.3 | 27.4/28.4/44.3 | 27.4/28.4/44.3 | 27.4/28.4/44.3 | 0.98-1.32 | $457,210 |
-| HUL-LEE | 18 | 18.5/27.5/54.5 | 18.4/27.4/54.2 | 18.6/26.6/54.8 | 18.5/27.0/54.5 | 18.5/27.0/54.5 | 0.74-1.47 | $842,962 |
-| EVE-MCI | 18 | 16.5/22.5/61.5 | 16.4/22.4/61.2 | 16.5/22.0/61.5 | 16.5/22.2/61.3 | 16.5/22.2/61.3 | 0.87-1.90 | $919,355 |
+| TOT-BHA | 18 | 27.5/28.5/44.5 | 27.4/28.4/44.3 | 27.4/28.4/44.3 | 27.4/28.4/44.3 | 27.4/28.4/44.3 | 0.98-1.32 | $458,521 |
+| HUL-LEE | 18 | 18.5/27.5/54.5 | 18.4/27.4/54.2 | 18.6/26.6/54.8 | 18.5/27.0/54.5 | 18.5/27.0/54.5 | 0.74-1.47 | $846,200 |
+| EVE-MCI | 18 | 16.5/22.5/61.5 | 16.4/22.4/61.2 | 16.5/22.0/61.5 | 16.5/22.2/61.3 | 16.5/22.2/61.3 | 0.87-1.90 | $921,151 |
 | FUL-ARS | 18 | 13.5/21.5/65.5 | 13.4/21.4/65.2 | 13.4/21.4/65.2 | 13.4/21.4/65.2 | 13.4/21.4/65.2 | 0.74-1.93 | $47,110 |
 | CRY-BOU | 18 | 26.5/25.5/48.5 | 26.4/25.4/48.3 | 25.4/25.4/49.3 | 25.9/25.4/48.8 | 25.9/25.4/48.8 | 1.10-1.60 | $19,552 |
 | MUN-SUN | 18 | 62.5/21.5/16.5 | 62.2/21.4/16.4 | 61.8/21.6/16.6 | 62.0/21.5/16.5 | 62.0/21.5/16.5 | 1.98-0.92 | $40,274 |
@@ -27,14 +27,14 @@ GW19 deadline 2027-01-01T18:30:00Z. 12 XO PL markets; 6 priced (high 1, medium 0
 | CHE-NEW | 19 | 52.5/24.5/23.5 | 52.2/24.4/23.4 | 52.8/23.6/23.6 | 52.5/24.0/23.5 | 52.5/24.0/23.5 | 1.75-1.10 | $742 |
 | MCI-TOT | 19 | 59.5/21.0/19.5 | 59.5/21.0/19.5 | 59.8/20.6/19.6 | 59.6/20.8/19.5 | 59.6/20.8/19.5 | 2.13-1.14 | $700 |
 | NFO-HUL | 20 | 57.5/23.0/23.0 | 55.6/22.2/22.2 | 58.8/23.7/17.5 | 57.2/23.0/19.9 | 57.2/23.0/19.9 | 1.86-1.00 | $13 |
-| ARS-BRE | 20 | 61.5/23.0/16.5 | 60.9/22.8/16.3 | - | 60.9/22.8/16.3 | 60.9/22.8/16.3 | 1.84-0.83 | $58 |
+| ARS-BRE | 20 | 61.5/23.0/15.5 | 61.5/23.0/15.5 | - | 61.5/23.0/15.5 | 61.5/23.0/15.5 | 1.80-0.78 | $58 |
 | EVE-AVL | 20 | 36.5/27.0/41.0 | 34.9/25.8/39.2 | - | 34.9/25.8/39.2 | 34.9/25.8/39.2 | 1.34-1.44 | $0 |
-| BHA-BOU | 20 | 54.0/24.5/21.5 | 54.0/24.5/21.5 | - | 54.0/24.5/21.5 | 54.0/24.5/21.5 | 1.70-0.98 | $0 |
-| SUN-LIV | 20 | 22.5/26.5/55.0 | 21.6/25.5/52.9 | 22.8/25.4/51.8 | 22.2/25.5/52.3 | 22.2/25.5/52.3 | 0.95-1.60 | $292 |
+| BHA-BOU | 20 | 54.0/24.5/22.0 | 53.7/24.4/21.9 | - | 53.7/24.4/21.9 | 53.7/24.4/21.9 | 1.71-1.00 | $0 |
+| SUN-LIV | 20 | 22.5/25.5/55.0 | 21.8/24.8/53.4 | 22.8/25.4/51.8 | 22.3/25.1/52.6 | 22.3/25.1/52.6 | 0.98-1.64 | $292 |
 
 League average 2.79 goals per game from 170 finished matches; Dixon-Coles rho -0.02; mean fitted total 2.78.
 
-Team-ratings refit error on the priced matches: mean |Δlog λ| 0.189, max 0.569.
+Team-ratings refit error on the priced matches: mean |Δlog λ| 0.191, max 0.569.
 
 ## Current table (from finished FPL fixtures)
 
@@ -80,12 +80,12 @@ qg 0.398, qa 0.044, plays 0.95; xG 13.43, xA 1.27, 1519 min, 17/17 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 45 | 72.6 | 28 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
-| low | 40 | 49.2 | 9 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 73.1 | 28 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 40 | 48.9 | 9 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 71.5 | 25 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
-| low | 45 | 51.6 | 7 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 51.2 | 6 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 30.5 | -36 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
-| low | 55 | 39.0 | -16 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
+| low | 55 | 38.6 | -16 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 40 | - |  | - | Will Manchester City be relegated or expelled from the Premier League for 2027/28? | Fair price coming: not modelled yet. |
 | - | 22 | - |  | - | Will Manchester United finish the 2026/27 Premier League season in the relegation zone? | Fair price coming: not modelled yet. |
 | - | 24 | - |  | - | Will Manchester United receive 12+ red cards in 2026/27? | Fair price coming: not modelled yet. |
