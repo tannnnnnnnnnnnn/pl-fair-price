@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-30T05:52:54Z)
+# VERIFY — PL Fair Price (2026-12-30T06:02:50Z)
 
 GW19 deadline 2027-01-01T18:30:00Z. 12 XO PL markets; 6 priced (high 1, medium 0, low 5).
 
@@ -6,13 +6,13 @@ GW19 deadline 2027-01-01T18:30:00Z. 12 XO PL markets; 6 priced (high 1, medium 0
 
 | Fixture | GW | Poly raw H/D/A | Poly H/D/A | Kalshi H/D/A | Blend H/D/A | Model H/D/A | λ | Volume |
 |---|---|---|---|---|---|---|---|---|
-| FUL-ARS | 18 | 13.5/22.5/64.5 | 13.4/22.4/64.2 | 13.4/22.4/64.2 | 13.4/22.4/64.2 | 13.4/22.4/64.2 | 0.70-1.83 | $157,996 |
-| CRY-BOU | 18 | 25.5/25.5/49.5 | 25.4/25.4/49.3 | 25.4/25.4/49.3 | 25.4/25.4/49.3 | 25.4/25.4/49.3 | 1.08-1.60 | $46,041 |
-| MUN-SUN | 18 | 61.5/21.5/16.5 | 61.8/21.6/16.6 | 61.2/21.4/17.4 | 61.5/21.5/17.0 | 61.5/21.5/17.0 | 1.99-0.94 | $77,073 |
-| COV-BRE | 18 | 20.5/23.5/55.5 | 20.6/23.6/55.8 | 20.6/23.6/55.8 | 20.6/23.6/55.8 | 20.6/23.6/55.8 | 0.99-1.79 | $32,474 |
-| NEW-NFO | 18 | 46.5/27.5/27.5 | 45.8/27.1/27.1 | 45.3/27.4/27.4 | 45.5/27.2/27.2 | 45.5/27.2/27.2 | 1.42-1.03 | $58,652 |
-| AVL-LIV | 18 | 38.5/25.5/36.5 | 38.3/25.4/36.3 | 38.7/24.6/36.7 | 38.5/25.0/36.5 | 38.5/25.0/36.5 | 1.50-1.45 | $68,467 |
-| IPS-CHE | 18 | 18.5/22.5/58.5 | 18.6/22.6/58.8 | 18.4/23.4/58.2 | 18.5/23.0/58.5 | 18.5/23.0/58.5 | 0.93-1.84 | $44,264 |
+| FUL-ARS | 18 | 13.5/22.5/64.5 | 13.4/22.4/64.2 | 13.4/22.4/64.2 | 13.4/22.4/64.2 | 13.4/22.4/64.2 | 0.70-1.83 | $161,543 |
+| CRY-BOU | 18 | 25.5/25.5/49.5 | 25.4/25.4/49.3 | 25.4/25.4/49.3 | 25.4/25.4/49.3 | 25.4/25.4/49.3 | 1.08-1.60 | $46,238 |
+| MUN-SUN | 18 | 61.5/21.5/16.5 | 61.8/21.6/16.6 | 61.8/21.6/16.6 | 61.8/21.6/16.6 | 61.8/21.6/16.6 | 1.97-0.91 | $78,278 |
+| COV-BRE | 18 | 20.5/23.5/55.5 | 20.6/23.6/55.8 | 20.6/23.6/55.8 | 20.6/23.6/55.8 | 20.6/23.6/55.8 | 0.99-1.79 | $32,602 |
+| NEW-NFO | 18 | 46.5/27.5/26.5 | 46.3/27.4/26.4 | 46.3/27.4/26.4 | 46.3/27.4/26.4 | 46.3/27.4/26.4 | 1.41-1.00 | $64,127 |
+| AVL-LIV | 18 | 38.5/25.5/36.5 | 38.3/25.4/36.3 | 38.7/24.6/36.7 | 38.5/25.0/36.5 | 38.5/25.0/36.5 | 1.50-1.45 | $68,872 |
+| IPS-CHE | 18 | 18.5/22.5/58.5 | 18.6/22.6/58.8 | 18.4/23.4/58.2 | 18.5/23.0/58.5 | 18.5/23.0/58.5 | 0.93-1.84 | $45,505 |
 | LEE-EVE | 19 | 54.5/26.5/19.5 | 54.2/26.4/19.4 | 54.2/26.4/19.4 | 54.2/26.4/19.4 | 54.2/26.4/19.4 | 1.52-0.80 | $2,657 |
 | BHA-MUN | 19 | 56.5/22.5/20.5 | 56.8/22.6/20.6 | 57.8/21.6/20.6 | 57.3/22.1/20.6 | 57.3/22.1/20.6 | 1.96-1.10 | $4,738 |
 | NFO-FUL | 19 | 50.5/27.5/22.5 | 50.2/27.4/22.4 | 50.2/27.4/22.4 | 50.2/27.4/22.4 | 50.2/27.4/22.4 | 1.44-0.87 | $202 |
@@ -26,16 +26,16 @@ GW19 deadline 2027-01-01T18:30:00Z. 12 XO PL markets; 6 priced (high 1, medium 0
 | NFO-HUL | 20 | 56.5/23.0/21.5 | 55.9/22.8/21.3 | 58.4/23.9/17.7 | 57.2/23.3/19.5 | 57.2/23.3/19.5 | 1.81-0.96 | $37 |
 | ARS-BRE | 20 | 64.5/23.0/15.5 | 62.6/22.3/15.0 | - | 62.6/22.3/15.0 | 62.6/22.3/15.0 | 1.86-0.79 | $65 |
 | EVE-AVL | 20 | 36.0/27.0/40.5 | 34.8/26.1/39.1 | - | 34.8/26.1/39.1 | 34.8/26.1/39.1 | 1.32-1.41 | $0 |
-| BHA-BOU | 20 | 50.0/24.5/22.5 | 51.5/25.3/23.2 | - | 51.5/25.3/23.2 | 51.5/25.3/23.2 | 1.62-1.00 | $0 |
+| BHA-BOU | 20 | 50.0/25.0/21.5 | 51.8/25.9/22.3 | - | 51.8/25.9/22.3 | 51.8/25.9/22.3 | 1.56-0.93 | $0 |
 | SUN-LIV | 20 | 22.5/26.0/53.0 | 22.2/25.6/52.2 | 22.8/25.4/51.8 | 22.5/25.5/52.0 | 22.5/25.5/52.0 | 0.96-1.60 | $316 |
 | CRY-CHE | 20 | 32.5/25.0/44.0 | 32.0/24.6/43.3 | - | 32.0/24.6/43.3 | 32.0/24.6/43.3 | 1.36-1.62 | $0 |
 | FUL-TOT | 20 | 35.0/27.0/38.0 | 35.0/27.0/38.0 | - | 35.0/27.0/38.0 | 35.0/27.0/38.0 | 1.26-1.32 | $0 |
 | IPS-COV | 20 | 44.5/26.0/30.5 | 44.1/25.7/30.2 | - | 44.1/25.7/30.2 | 44.1/25.7/30.2 | 1.52-1.22 | $0 |
 | LEE-MCI | 20 | 30.0/25.0/44.0 | 30.3/25.3/44.4 | - | 30.3/25.3/44.4 | 30.3/25.3/44.4 | 1.26-1.57 | $0 |
 
-League average 2.79 goals per game from 173 finished matches; Dixon-Coles rho -0.02; mean fitted total 2.79.
+League average 2.79 goals per game from 173 finished matches; Dixon-Coles rho -0.02; mean fitted total 2.78.
 
-Team-ratings refit error on the priced matches: mean |Δlog λ| 0.180, max 0.556.
+Team-ratings refit error on the priced matches: mean |Δlog λ| 0.178, max 0.558.
 
 ## Current table (from finished FPL fixtures)
 
@@ -81,7 +81,7 @@ qg 0.403, qa 0.044, plays 0.95; xG 13.61, xA 1.27, 1609 min, 18/18 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 45 | 74.5 | 30 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 45 | 74.8 | 30 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
 | low | 40 | 48.7 | 9 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 73.5 | 27 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
 | low | 45 | 51.2 | 6 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
