@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2026-12-31T08:59:26Z)
+# VERIFY — PL Fair Price (2026-12-31T09:09:30Z)
 
 GW19 deadline 2027-01-01T18:30:00Z. 12 XO PL markets; 6 priced (high 1, medium 0, low 5).
 
@@ -6,30 +6,30 @@ GW19 deadline 2027-01-01T18:30:00Z. 12 XO PL markets; 6 priced (high 1, medium 0
 
 | Fixture | GW | Poly raw H/D/A | Poly H/D/A | Kalshi H/D/A | Blend H/D/A | Model H/D/A | λ | Volume |
 |---|---|---|---|---|---|---|---|---|
-| LEE-EVE | 19 | 53.5/26.5/19.5 | 53.8/26.6/19.6 | 53.7/26.4/19.9 | 53.8/26.5/19.7 | 53.8/26.5/19.7 | 1.51-0.81 | $26,062 |
-| BHA-MUN | 19 | 52.5/23.5/24.5 | 52.2/23.4/24.4 | 52.8/22.6/24.6 | 52.5/23.0/24.5 | 52.5/23.0/24.5 | 1.87-1.22 | $31,864 |
-| NFO-FUL | 19 | 51.5/27.5/21.5 | 51.2/27.4/21.4 | 51.5/27.0/21.5 | 51.4/27.2/21.4 | 51.4/27.2/21.4 | 1.46-0.84 | $2,107 |
-| SUN-HUL | 19 | 48.5/28.5/22.5 | 48.7/28.6/22.6 | 48.0/28.7/23.3 | 48.4/28.7/22.9 | 48.4/28.7/22.9 | 1.34-0.83 | $3,774 |
-| BRE-CRY | 19 | 60.5/22.5/17.5 | 60.2/22.4/17.4 | 60.2/21.9/17.9 | 60.2/22.1/17.7 | 60.2/22.1/17.7 | 1.92-0.94 | $1,357 |
-| LIV-COV | 19 | 78.5/13.5/8.5 | 78.1/13.4/8.5 | 78.1/13.4/8.5 | 78.1/13.4/8.5 | 78.1/13.4/8.5 | 2.89-0.88 | $19,875 |
-| ARS-IPS | 19 | 83.5/11.5/5.5 | 83.1/11.4/5.5 | 83.1/11.4/5.5 | 83.1/11.4/5.5 | 83.1/11.4/5.5 | 2.95-0.66 | $29,874 |
-| BOU-AVL | 19 | 41.5/26.5/32.5 | 41.3/26.4/32.3 | 41.8/25.9/32.3 | 41.5/26.1/32.3 | 41.5/26.1/32.3 | 1.45-1.25 | $7,881 |
-| CHE-NEW | 19 | 54.5/23.5/22.5 | 54.2/23.4/22.4 | 54.0/23.5/22.5 | 54.1/23.4/22.4 | 54.1/23.4/22.4 | 1.81-1.09 | $4,730 |
-| MCI-TOT | 19 | 57.5/22.5/20.5 | 57.2/22.4/20.4 | 57.5/22.0/20.5 | 57.4/22.2/20.4 | 57.4/22.2/20.4 | 1.95-1.08 | $6,018 |
-| NFO-HUL | 20 | 60.5/24.0/16.5 | 59.9/23.8/16.3 | 61.4/21.9/16.7 | 60.6/22.8/16.5 | 60.6/22.8/16.5 | 1.83-0.84 | $442 |
-| ARS-BRE | 20 | 63.0/21.0/15.5 | 63.3/21.1/15.6 | 64.0/20.2/15.8 | 63.7/20.7/15.7 | 63.7/20.7/15.7 | 2.07-0.92 | $602 |
-| EVE-AVL | 20 | 34.0/27.0/39.5 | 33.8/26.9/39.3 | - | 33.8/26.9/39.3 | 33.8/26.9/39.3 | 1.24-1.36 | $154 |
-| BHA-BOU | 20 | 56.5/23.5/21.5 | 55.7/23.2/21.2 | - | 55.7/23.2/21.2 | 55.7/23.2/21.2 | 1.84-1.05 | $38 |
-| SUN-LIV | 20 | 19.5/23.5/57.5 | 19.4/23.4/57.2 | 17.3/23.9/58.9 | 18.3/23.6/58.0 | 18.3/23.6/58.0 | 0.89-1.77 | $364 |
-| CRY-CHE | 20 | 22.0/24.5/53.5 | 22.0/24.5/53.5 | - | 22.0/24.5/53.5 | 22.0/24.5/53.5 | 1.00-1.70 | $116 |
-| FUL-TOT | 20 | 28.0/26.5/45.5 | 28.0/26.5/45.5 | - | 28.0/26.5/45.5 | 28.0/26.5/45.5 | 1.10-1.47 | $42 |
-| IPS-COV | 20 | 44.5/26.5/28.5 | 44.7/26.6/28.6 | - | 44.7/26.6/28.6 | 44.7/26.6/28.6 | 1.45-1.11 | $27 |
-| LEE-MCI | 20 | 29.5/26.0/44.5 | 29.5/26.0/44.5 | - | 29.5/26.0/44.5 | 29.5/26.0/44.5 | 1.18-1.50 | $293 |
-| MUN-NEW | 20 | 43.0/25.5/32.0 | 42.8/25.4/31.8 | 47.8/23.9/28.3 | 45.3/24.6/30.1 | 45.3/24.6/30.1 | 1.64-1.30 | $283 |
+| LEE-EVE | 19 | 53.5/26.5/19.5 | 53.8/26.6/19.6 | 53.7/26.4/19.9 | 53.8/26.5/19.7 | 53.8/26.5/19.7 | 1.53-0.82 | $26,090 |
+| BHA-MUN | 19 | 52.5/23.5/24.5 | 52.2/23.4/24.4 | 52.8/22.6/24.6 | 52.5/23.0/24.5 | 52.5/23.0/24.5 | 1.90-1.24 | $31,870 |
+| NFO-FUL | 19 | 51.5/27.5/21.5 | 51.2/27.4/21.4 | 51.5/27.0/21.5 | 51.4/27.2/21.4 | 51.4/27.2/21.4 | 1.48-0.86 | $2,107 |
+| SUN-HUL | 19 | 48.5/28.5/22.5 | 48.7/28.6/22.6 | 48.0/28.7/23.3 | 48.4/28.7/22.9 | 48.4/28.7/22.9 | 1.35-0.84 | $3,778 |
+| BRE-CRY | 19 | 60.5/22.5/17.5 | 60.2/22.4/17.4 | 60.2/21.9/17.9 | 60.2/22.1/17.7 | 60.2/22.1/17.7 | 1.95-0.96 | $1,357 |
+| LIV-COV | 19 | 78.5/13.5/8.5 | 78.1/13.4/8.5 | 78.1/13.4/8.5 | 78.1/13.4/8.5 | 78.1/13.4/8.5 | 2.92-0.90 | $19,875 |
+| ARS-IPS | 19 | 83.5/11.5/5.5 | 83.1/11.4/5.5 | 83.1/11.4/5.5 | 83.1/11.4/5.5 | 83.1/11.4/5.5 | 2.98-0.68 | $29,874 |
+| BOU-AVL | 19 | 41.5/26.5/32.5 | 41.3/26.4/32.3 | 41.8/25.9/32.3 | 41.5/26.1/32.3 | 41.5/26.1/32.3 | 1.48-1.27 | $7,881 |
+| CHE-NEW | 19 | 54.5/23.5/22.5 | 54.2/23.4/22.4 | 54.0/23.5/22.5 | 54.1/23.4/22.4 | 54.1/23.4/22.4 | 1.84-1.11 | $4,730 |
+| MCI-TOT | 19 | 57.5/22.5/20.5 | 57.2/22.4/20.4 | 57.5/22.0/20.5 | 57.4/22.2/20.4 | 57.4/22.2/20.4 | 1.98-1.10 | $6,018 |
+| NFO-HUL | 20 | 60.5/24.0/16.0 | 60.2/23.9/15.9 | 61.4/21.9/16.7 | 60.8/22.9/16.3 | 60.8/22.9/16.3 | 1.85-0.84 | $442 |
+| ARS-BRE | 20 | 63.0/21.0/15.5 | 63.3/21.1/15.6 | 64.0/20.2/15.8 | 63.7/20.7/15.7 | 63.7/20.7/15.7 | 2.10-0.94 | $602 |
+| EVE-AVL | 20 | 34.0/27.0/39.5 | 33.8/26.9/39.3 | - | 33.8/26.9/39.3 | 33.8/26.9/39.3 | 1.26-1.38 | $154 |
+| BHA-BOU | 20 | 56.5/23.5/21.5 | 55.7/23.2/21.2 | - | 55.7/23.2/21.2 | 55.7/23.2/21.2 | 1.87-1.07 | $38 |
+| SUN-LIV | 20 | 19.5/23.5/57.5 | 19.4/23.4/57.2 | 17.3/23.9/58.9 | 18.3/23.6/58.0 | 18.3/23.6/58.0 | 0.90-1.79 | $364 |
+| CRY-CHE | 20 | 22.0/24.5/53.5 | 22.0/24.5/53.5 | - | 22.0/24.5/53.5 | 22.0/24.5/53.5 | 1.02-1.72 | $116 |
+| FUL-TOT | 20 | 28.0/26.5/45.5 | 28.0/26.5/45.5 | - | 28.0/26.5/45.5 | 28.0/26.5/45.5 | 1.12-1.49 | $42 |
+| IPS-COV | 20 | 44.5/26.5/28.5 | 44.7/26.6/28.6 | - | 44.7/26.6/28.6 | 44.7/26.6/28.6 | 1.48-1.13 | $27 |
+| LEE-MCI | 20 | 29.5/26.0/44.5 | 29.5/26.0/44.5 | - | 29.5/26.0/44.5 | 29.5/26.0/44.5 | 1.20-1.53 | $293 |
+| MUN-NEW | 20 | 43.0/25.5/32.0 | 42.8/25.4/31.8 | 47.8/23.9/28.3 | 45.3/24.6/30.1 | 45.3/24.6/30.1 | 1.67-1.32 | $283 |
 
-League average 2.82 goals per game from 180 finished matches; Dixon-Coles rho -0.02; mean fitted total 2.80.
+League average 2.82 goals per game from 180 finished matches; Dixon-Coles rho -0.03; mean fitted total 2.84.
 
-Team-ratings refit error on the priced matches: mean |Δlog λ| 0.207, max 0.574.
+Team-ratings refit error on the priced matches: mean |Δlog λ| 0.213, max 0.585.
 
 ## Current table (from finished FPL fixtures)
 
@@ -75,10 +75,10 @@ qg 0.402, qa 0.044, plays 0.95; xG 13.61, xA 1.27, 1609 min, 18/18 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 45 | 63.2 | 19 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
-| low | 40 | 53.5 | 13 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 63.5 | 19 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 40 | 53.2 | 13 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 75.5 | 30 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
-| low | 45 | 55.9 | 11 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 55.6 | 11 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 31.0 | -35 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
 | low | 55 | 41.9 | -13 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 40 | - |  | - | Will Manchester City be relegated or expelled from the Premier League for 2027/28? | Fair price coming: not modelled yet. |
