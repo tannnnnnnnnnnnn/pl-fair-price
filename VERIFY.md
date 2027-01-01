@@ -1,4 +1,4 @@
-# VERIFY — PL Fair Price (2027-01-01T23:25:42Z)
+# VERIFY — PL Fair Price (2027-01-01T23:35:35Z)
 
 GW20 deadline 2027-01-05T18:00:00Z. 12 XO PL markets; 6 priced (high 1, medium 0, low 5).
 
@@ -6,15 +6,15 @@ GW20 deadline 2027-01-05T18:00:00Z. 12 XO PL markets; 6 priced (high 1, medium 0
 
 | Fixture | GW | Poly raw H/D/A | Poly H/D/A | Kalshi H/D/A | Blend H/D/A | Model H/D/A | λ | Volume |
 |---|---|---|---|---|---|---|---|---|
-| BHA-MUN | 19 | 54.5/23.5/23.5 | 53.7/23.2/23.2 | 54.2/22.4/23.4 | 54.0/22.8/23.3 | 54.0/22.8/23.3 | 1.92-1.20 | $139,413 |
-| NFO-FUL | 19 | 51.5/27.5/21.5 | 51.2/27.4/21.4 | 51.8/27.6/20.6 | 51.5/27.5/21.0 | 51.5/27.5/21.0 | 1.45-0.83 | $12,511 |
-| SUN-HUL | 19 | 47.5/29.5/22.5 | 47.7/29.6/22.6 | 48.7/29.6/21.6 | 48.2/29.6/22.1 | 48.2/29.6/22.1 | 1.29-0.78 | $70,998 |
-| BRE-CRY | 19 | 62.5/21.5/15.5 | 62.8/21.6/15.6 | 62.4/21.8/15.7 | 62.6/21.7/15.7 | 62.6/21.7/15.7 | 1.97-0.87 | $24,315 |
-| LIV-COV | 19 | 79.5/13.5/7.5 | 79.1/13.4/7.5 | 79.1/13.4/7.5 | 79.1/13.4/7.5 | 79.1/13.4/7.5 | 2.81-0.78 | $37,599 |
-| ARS-IPS | 19 | 85.5/10.5/4.2 | 85.3/10.5/4.2 | 85.1/10.4/4.5 | 85.2/10.5/4.4 | 85.2/10.5/4.4 | 3.02-0.59 | $117,654 |
-| BOU-AVL | 19 | 44.5/26.5/30.5 | 43.8/26.1/30.0 | 43.4/25.9/30.7 | 43.6/26.0/30.4 | 43.6/26.0/30.4 | 1.52-1.23 | $88,267 |
+| BHA-MUN | 19 | 54.5/23.5/23.5 | 53.7/23.2/23.2 | 54.2/22.4/23.4 | 54.0/22.8/23.3 | 54.0/22.8/23.3 | 1.92-1.20 | $138,929 |
+| NFO-FUL | 19 | 51.5/27.5/21.5 | 51.2/27.4/21.4 | 51.8/27.6/20.6 | 51.5/27.5/21.0 | 51.5/27.5/21.0 | 1.45-0.83 | $12,570 |
+| SUN-HUL | 19 | 47.5/29.5/21.5 | 48.2/29.9/21.8 | 48.7/29.6/21.6 | 48.5/29.8/21.7 | 48.5/29.8/21.7 | 1.28-0.76 | $71,041 |
+| BRE-CRY | 19 | 62.5/21.5/15.5 | 62.8/21.6/15.6 | 62.4/21.8/15.7 | 62.6/21.7/15.7 | 62.6/21.7/15.7 | 1.97-0.87 | $24,432 |
+| LIV-COV | 19 | 79.5/13.5/7.5 | 79.1/13.4/7.5 | 79.1/13.4/7.5 | 79.1/13.4/7.5 | 79.1/13.4/7.5 | 2.81-0.78 | $37,713 |
+| ARS-IPS | 19 | 85.5/10.5/4.2 | 85.3/10.5/4.2 | 85.1/10.4/4.5 | 85.2/10.5/4.4 | 85.2/10.5/4.4 | 3.02-0.59 | $117,706 |
+| BOU-AVL | 19 | 44.5/26.5/30.5 | 43.8/26.1/30.0 | 43.4/25.9/30.7 | 43.6/26.0/30.4 | 43.6/26.0/30.4 | 1.52-1.23 | $88,297 |
 | CHE-NEW | 19 | 54.5/23.5/22.5 | 54.2/23.4/22.4 | 54.2/23.4/22.4 | 54.2/23.4/22.4 | 54.2/23.4/22.4 | 1.85-1.11 | $9,990 |
-| MCI-TOT | 19 | 57.5/22.5/19.5 | 57.8/22.6/19.6 | 57.8/22.6/19.6 | 57.8/22.6/19.6 | 57.8/22.6/19.6 | 1.92-1.03 | $14,787 |
+| MCI-TOT | 19 | 57.5/22.5/19.5 | 57.8/22.6/19.6 | 57.8/22.6/19.6 | 57.8/22.6/19.6 | 57.8/22.6/19.6 | 1.92-1.03 | $14,806 |
 | NFO-HUL | 20 | 61.5/23.5/15.5 | 61.2/23.4/15.4 | 60.6/23.2/16.3 | 60.9/23.3/15.8 | 60.9/23.3/15.8 | 1.80-0.80 | $668 |
 | ARS-BRE | 20 | 62.5/21.5/15.5 | 62.8/21.6/15.6 | 63.5/21.0/15.5 | 63.2/21.3/15.5 | 63.2/21.3/15.5 | 2.01-0.89 | $1,231 |
 | EVE-AVL | 20 | 31.0/26.5/43.0 | 30.8/26.4/42.8 | 30.7/26.6/42.7 | 30.7/26.5/42.7 | 30.7/26.5/42.7 | 1.20-1.46 | $1,335 |
@@ -74,10 +74,10 @@ qg 0.402, qa 0.044, plays 0.95; xG 13.61, xA 1.27, 1609 min, 18/18 starts.
 
 | Conf | XO | Fair | Gap | Method | Title | Note |
 |---|---|---|---|---|---|---|
-| low | 45 | 62.8 | 18 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
-| low | 40 | 52.5 | 13 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 62.3 | 18 | player_model | Alexander Isak vs João Pedro: Most Premier League Goals (2026/27) | Chance Isak has strictly more goals than João Pedro by 31 May (season totals). A tie counts as NO. |
+| low | 40 | 52.2 | 12 | polymarket | Manchester City over 20 points docked in 2026/27 season? | Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | high | 46 | 74.5 | 28 | polymarket | Will Arsenal win the 2026/27 Premier League? | Taken straight from Polymarket's matching market: "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?" |
-| low | 45 | 54.9 | 10 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
+| low | 45 | 54.6 | 10 | polymarket | Will Manchester City have 10 or more points deducted in the 2026/27 Premier League season? | Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't s |
 | low | 66 | 27.0 | -39 | polymarket | Will any Man City Premier League title be stripped? | Taken straight from Polymarket's matching market: "Will Manchester City be stripped of a Premier League title by June 30, 2027?" Polymarket  |
 | low | 55 | 44.8 | -10 | polymarket | Will both Ipswich Town and Coventry City be relegated from the Premier League in the 2026/27 season? | Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a |
 | - | 40 | - |  | - | Will Manchester City be relegated or expelled from the Premier League for 2027/28? | Fair price coming: not modelled yet. |
