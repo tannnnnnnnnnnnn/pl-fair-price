@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T05:43:17Z",
+ "generated_at": "2027-01-01T06:38:41Z",
  "source": {
   "name": "elevenify",
   "url": "https://www.elevenify.com"
@@ -44,7 +44,7 @@
   {
    "id": "MmYOs",
    "title": "Fast Fantasy Model ⏰",
-   "updated": "2026-12-31T03:00:44Z",
+   "updated": "2027-01-01T02:18:21Z",
    "kind": "fantasy_model"
   }
  ],
@@ -1187,6 +1187,13 @@
     "name": "Trafford",
     "team": "LEE",
     "pos": "GK",
+    "importance": 66.0,
+    "captain": false
+   },
+   {
+    "name": "Kelleher",
+    "team": "BRE",
+    "pos": "GK",
     "importance": 65.0,
     "captain": false
    },
@@ -1194,26 +1201,33 @@
     "name": "Kinsky",
     "team": "TOT",
     "pos": "GK",
-    "importance": 64.0,
-    "captain": false
-   },
-   {
-    "name": "Kelleher",
-    "team": "BRE",
-    "pos": "GK",
-    "importance": 64.0,
+    "importance": 65.0,
     "captain": false
    },
    {
     "name": "A.Becker",
     "team": "LIV",
     "pos": "GK",
-    "importance": 62.0,
+    "importance": 63.0,
     "captain": false
    },
    {
     "name": "Martinez",
     "team": "CHE",
+    "pos": "GK",
+    "importance": 63.0,
+    "captain": false
+   },
+   {
+    "name": "Petrović",
+    "team": "BOU",
+    "pos": "GK",
+    "importance": 62.0,
+    "captain": false
+   },
+   {
+    "name": "Verbruggen",
+    "team": "BHA",
     "pos": "GK",
     "importance": 62.0,
     "captain": false
@@ -1222,21 +1236,7 @@
     "name": "Suzuki",
     "team": "AVL",
     "pos": "GK",
-    "importance": 61.0,
-    "captain": false
-   },
-   {
-    "name": "Petrović",
-    "team": "BOU",
-    "pos": "GK",
-    "importance": 61.0,
-    "captain": false
-   },
-   {
-    "name": "Verbruggen",
-    "team": "BHA",
-    "pos": "GK",
-    "importance": 61.0,
+    "importance": 62.0,
     "captain": false
    },
    {
@@ -1247,36 +1247,43 @@
     "captain": false
    },
    {
-    "name": "De Cuyper",
-    "team": "BHA",
-    "pos": "DEF",
-    "importance": 74.0,
-    "captain": false
-   },
-   {
     "name": "Gabriel",
     "team": "ARS",
     "pos": "DEF",
-    "importance": 71.0,
+    "importance": 72.0,
     "captain": true
    },
    {
-    "name": "Van Hecke",
-    "team": "TOT",
+    "name": "De Cuyper",
+    "team": "BHA",
     "pos": "DEF",
-    "importance": 68.0,
+    "importance": 71.0,
     "captain": false
    },
    {
     "name": "Elvedi",
     "team": "LEE",
     "pos": "DEF",
-    "importance": 68.0,
+    "importance": 70.0,
+    "captain": false
+   },
+   {
+    "name": "Van Hecke",
+    "team": "TOT",
+    "pos": "DEF",
+    "importance": 69.0,
     "captain": false
    },
    {
     "name": "Silva",
     "team": "BOU",
+    "pos": "DEF",
+    "importance": 69.0,
+    "captain": false
+   },
+   {
+    "name": "Muharemović",
+    "team": "LEE",
     "pos": "DEF",
     "importance": 68.0,
     "captain": false
@@ -1285,7 +1292,7 @@
     "name": "Jacquet",
     "team": "LIV",
     "pos": "DEF",
-    "importance": 67.0,
+    "importance": 68.0,
     "captain": false
    },
    {
@@ -1296,15 +1303,8 @@
     "captain": false
    },
    {
-    "name": "Muharemović",
-    "team": "LEE",
-    "pos": "DEF",
-    "importance": 66.0,
-    "captain": false
-   },
-   {
-    "name": "Mukiele",
-    "team": "SUN",
+    "name": "Tarkowski",
+    "team": "EVE",
     "pos": "DEF",
     "importance": 64.0,
     "captain": false
@@ -1317,29 +1317,43 @@
     "captain": false
    },
    {
-    "name": "Tarkowski",
-    "team": "EVE",
-    "pos": "DEF",
-    "importance": 63.0,
-    "captain": false
-   },
-   {
     "name": "Branthwaite",
     "team": "EVE",
     "pos": "DEF",
-    "importance": 63.0,
+    "importance": 64.0,
+    "captain": false
+   },
+   {
+    "name": "Mukiele",
+    "team": "SUN",
+    "pos": "DEF",
+    "importance": 64.0,
     "captain": false
    },
    {
     "name": "Bogle",
     "team": "LEE",
     "pos": "DEF",
-    "importance": 62.0,
+    "importance": 63.0,
     "captain": false
    },
    {
     "name": "Murillo",
     "team": "NFO",
+    "pos": "DEF",
+    "importance": 62.0,
+    "captain": false
+   },
+   {
+    "name": "Araujo",
+    "team": "LIV",
+    "pos": "DEF",
+    "importance": 61.0,
+    "captain": false
+   },
+   {
+    "name": "Van den Berg",
+    "team": "BRE",
     "pos": "DEF",
     "importance": 61.0,
     "captain": false
@@ -1348,47 +1362,26 @@
     "name": "Truffert",
     "team": "BOU",
     "pos": "DEF",
-    "importance": 60.0,
-    "captain": false
-   },
-   {
-    "name": "Van den Berg",
-    "team": "BRE",
-    "pos": "DEF",
-    "importance": 59.0,
+    "importance": 61.0,
     "captain": false
    },
    {
     "name": "Pedro Porro",
     "team": "TOT",
     "pos": "DEF",
-    "importance": 59.0,
-    "captain": false
-   },
-   {
-    "name": "Affengruber",
-    "team": "FUL",
-    "pos": "DEF",
-    "importance": 59.0,
-    "captain": false
-   },
-   {
-    "name": "Araujo",
-    "team": "LIV",
-    "pos": "DEF",
-    "importance": 58.0,
+    "importance": 60.0,
     "captain": false
    },
    {
     "name": "Justin",
     "team": "LEE",
     "pos": "DEF",
-    "importance": 58.0,
+    "importance": 59.0,
     "captain": false
    },
    {
-    "name": "Hume",
-    "team": "SUN",
+    "name": "Gudmundsson",
+    "team": "LEE",
     "pos": "DEF",
     "importance": 58.0,
     "captain": false
@@ -1401,22 +1394,29 @@
     "captain": false
    },
    {
-    "name": "Gudmundsson",
-    "team": "LEE",
+    "name": "Van de Ven",
+    "team": "TOT",
     "pos": "DEF",
-    "importance": 57.0,
+    "importance": 58.0,
+    "captain": false
+   },
+   {
+    "name": "Affengruber",
+    "team": "FUL",
+    "pos": "DEF",
+    "importance": 58.0,
+    "captain": false
+   },
+   {
+    "name": "Hume",
+    "team": "SUN",
+    "pos": "DEF",
+    "importance": 58.0,
     "captain": false
    },
    {
     "name": "O'Shea",
     "team": "IPS",
-    "pos": "DEF",
-    "importance": 57.0,
-    "captain": false
-   },
-   {
-    "name": "Van de Ven",
-    "team": "TOT",
     "pos": "DEF",
     "importance": 57.0,
     "captain": false
@@ -1443,22 +1443,43 @@
     "captain": false
    },
    {
-    "name": "Richards",
-    "team": "CRY",
+    "name": "Gvardiol",
+    "team": "MCI",
     "pos": "DEF",
-    "importance": 54.0,
+    "importance": 55.0,
     "captain": false
    },
    {
     "name": "F.Kadıoğlu",
     "team": "BHA",
     "pos": "DEF",
+    "importance": 55.0,
+    "captain": false
+   },
+   {
+    "name": "Diop",
+    "team": "IPS",
+    "pos": "DEF",
+    "importance": 55.0,
+    "captain": false
+   },
+   {
+    "name": "Jair Cunha",
+    "team": "NFO",
+    "pos": "DEF",
+    "importance": 55.0,
+    "captain": false
+   },
+   {
+    "name": "O'Nien",
+    "team": "SUN",
+    "pos": "DEF",
     "importance": 54.0,
     "captain": false
    },
    {
-    "name": "Muñoz",
-    "team": "NFO",
+    "name": "Richards",
+    "team": "CRY",
     "pos": "DEF",
     "importance": 54.0,
     "captain": false
@@ -1471,20 +1492,6 @@
     "captain": false
    },
    {
-    "name": "Diop",
-    "team": "IPS",
-    "pos": "DEF",
-    "importance": 54.0,
-    "captain": false
-   },
-   {
-    "name": "Pinnock",
-    "team": "COV",
-    "pos": "DEF",
-    "importance": 54.0,
-    "captain": false
-   },
-   {
     "name": "Thomas",
     "team": "COV",
     "pos": "DEF",
@@ -1492,59 +1499,52 @@
     "captain": false
    },
    {
-    "name": "Reinildo",
-    "team": "SUN",
-    "pos": "DEF",
-    "importance": 53.0,
-    "captain": false
-   },
-   {
-    "name": "Wirtz",
-    "team": "LIV",
-    "pos": "MID",
-    "importance": 86.0,
-    "captain": true
-   },
-   {
     "name": "B.Fernandes",
     "team": "MUN",
     "pos": "MID",
-    "importance": 85.0,
+    "importance": 88.0,
     "captain": false
    },
    {
     "name": "Gibbs-White",
     "team": "NFO",
     "pos": "MID",
-    "importance": 84.0,
+    "importance": 85.0,
     "captain": true
    },
    {
-    "name": "Palmer",
-    "team": "CHE",
+    "name": "Wirtz",
+    "team": "LIV",
     "pos": "MID",
-    "importance": 78.0,
+    "importance": 84.0,
     "captain": true
    },
    {
     "name": "Groß",
     "team": "BHA",
     "pos": "MID",
-    "importance": 75.0,
-    "captain": false
+    "importance": 79.0,
+    "captain": true
    },
    {
     "name": "Szoboszlai",
     "team": "LIV",
     "pos": "MID",
-    "importance": 74.0,
+    "importance": 76.0,
+    "captain": true
+   },
+   {
+    "name": "Palmer",
+    "team": "CHE",
+    "pos": "MID",
+    "importance": 75.0,
     "captain": true
    },
    {
     "name": "Rogers",
     "team": "CHE",
     "pos": "MID",
-    "importance": 73.0,
+    "importance": 74.0,
     "captain": true
    },
    {
@@ -1558,26 +1558,33 @@
     "name": "Barnes",
     "team": "NEW",
     "pos": "MID",
-    "importance": 67.0,
-    "captain": false
-   },
-   {
-    "name": "Tavernier",
-    "team": "BOU",
-    "pos": "MID",
-    "importance": 66.0,
+    "importance": 71.0,
     "captain": false
    },
    {
     "name": "Dewsbury-Hall",
     "team": "EVE",
     "pos": "MID",
-    "importance": 66.0,
+    "importance": 67.0,
     "captain": false
    },
    {
     "name": "Garner",
     "team": "EVE",
+    "pos": "MID",
+    "importance": 66.0,
+    "captain": false
+   },
+   {
+    "name": "McGinn",
+    "team": "AVL",
+    "pos": "MID",
+    "importance": 65.0,
+    "captain": false
+   },
+   {
+    "name": "Ødegaard",
+    "team": "ARS",
     "pos": "MID",
     "importance": 65.0,
     "captain": false
@@ -1586,126 +1593,154 @@
     "name": "Anthony",
     "team": "BRE",
     "pos": "MID",
-    "importance": 65.0,
+    "importance": 64.0,
     "captain": false
    },
    {
     "name": "Mbeumo",
     "team": "MUN",
     "pos": "MID",
-    "importance": 63.0,
+    "importance": 64.0,
     "captain": false
    },
    {
     "name": "Rice",
     "team": "ARS",
     "pos": "MID",
-    "importance": 63.0,
+    "importance": 64.0,
     "captain": false
    },
    {
-    "name": "McGinn",
-    "team": "AVL",
-    "pos": "MID",
-    "importance": 63.0,
-    "captain": false
-   },
-   {
-    "name": "Rayan",
+    "name": "Tavernier",
     "team": "BOU",
     "pos": "MID",
-    "importance": 61.0,
-    "captain": false
-   },
-   {
-    "name": "Ødegaard",
-    "team": "ARS",
-    "pos": "MID",
-    "importance": 61.0,
-    "captain": false
-   },
-   {
-    "name": "Scott",
-    "team": "BOU",
-    "pos": "MID",
-    "importance": 61.0,
-    "captain": false
-   },
-   {
-    "name": "Manzambi",
-    "team": "AVL",
-    "pos": "MID",
-    "importance": 61.0,
-    "captain": false
-   },
-   {
-    "name": "O.Dango",
-    "team": "BRE",
-    "pos": "MID",
-    "importance": 60.0,
-    "captain": false
-   },
-   {
-    "name": "Neto",
-    "team": "CHE",
-    "pos": "MID",
-    "importance": 60.0,
-    "captain": false
-   },
-   {
-    "name": "Anderson",
-    "team": "MCI",
-    "pos": "MID",
-    "importance": 59.0,
-    "captain": false
-   },
-   {
-    "name": "Damsgaard",
-    "team": "BRE",
-    "pos": "MID",
-    "importance": 58.0,
-    "captain": false
-   },
-   {
-    "name": "Enzo",
-    "team": "MCI",
-    "pos": "MID",
-    "importance": 57.0,
+    "importance": 63.0,
     "captain": false
    },
    {
     "name": "McAtee",
     "team": "NFO",
     "pos": "MID",
-    "importance": 57.0,
-    "captain": false
-   },
-   {
-    "name": "Mac Allister",
-    "team": "LIV",
-    "pos": "MID",
-    "importance": 57.0,
-    "captain": false
-   },
-   {
-    "name": "Tzolis",
-    "team": "ARS",
-    "pos": "MID",
-    "importance": 56.0,
+    "importance": 63.0,
     "captain": false
    },
    {
     "name": "Gakpo",
     "team": "LIV",
     "pos": "MID",
-    "importance": 56.0,
+    "importance": 63.0,
+    "captain": false
+   },
+   {
+    "name": "Neto",
+    "team": "CHE",
+    "pos": "MID",
+    "importance": 62.0,
+    "captain": false
+   },
+   {
+    "name": "Scott",
+    "team": "BOU",
+    "pos": "MID",
+    "importance": 62.0,
+    "captain": false
+   },
+   {
+    "name": "Manzambi",
+    "team": "AVL",
+    "pos": "MID",
+    "importance": 62.0,
+    "captain": false
+   },
+   {
+    "name": "Anderson",
+    "team": "MCI",
+    "pos": "MID",
+    "importance": 60.0,
+    "captain": false
+   },
+   {
+    "name": "Rashford",
+    "team": "MUN",
+    "pos": "MID",
+    "importance": 60.0,
+    "captain": false
+   },
+   {
+    "name": "Tzolis",
+    "team": "ARS",
+    "pos": "MID",
+    "importance": 60.0,
+    "captain": false
+   },
+   {
+    "name": "Damsgaard",
+    "team": "BRE",
+    "pos": "MID",
+    "importance": 59.0,
+    "captain": false
+   },
+   {
+    "name": "Rayan",
+    "team": "BOU",
+    "pos": "MID",
+    "importance": 59.0,
+    "captain": false
+   },
+   {
+    "name": "O.Dango",
+    "team": "BRE",
+    "pos": "MID",
+    "importance": 59.0,
+    "captain": false
+   },
+   {
+    "name": "Enzo",
+    "team": "MCI",
+    "pos": "MID",
+    "importance": 59.0,
+    "captain": false
+   },
+   {
+    "name": "Mac Allister",
+    "team": "LIV",
+    "pos": "MID",
+    "importance": 59.0,
+    "captain": false
+   },
+   {
+    "name": "Kluivert",
+    "team": "BOU",
+    "pos": "MID",
+    "importance": 58.0,
     "captain": false
    },
    {
     "name": "Yeremy",
     "team": "CRY",
     "pos": "MID",
+    "importance": 57.0,
+    "captain": false
+   },
+   {
+    "name": "Barcola",
+    "team": "LIV",
+    "pos": "MID",
     "importance": 56.0,
+    "captain": false
+   },
+   {
+    "name": "Rudoni",
+    "team": "COV",
+    "pos": "MID",
+    "importance": 55.0,
+    "captain": false
+   },
+   {
+    "name": "Ampadu",
+    "team": "LEE",
+    "pos": "MID",
+    "importance": 55.0,
     "captain": false
    },
    {
@@ -1716,52 +1751,17 @@
     "captain": false
    },
    {
-    "name": "Rashford",
-    "team": "MUN",
+    "name": "Iwobi",
+    "team": "FUL",
     "pos": "MID",
-    "importance": 54.0,
-    "captain": false
-   },
-   {
-    "name": "Ampadu",
-    "team": "LEE",
-    "pos": "MID",
-    "importance": 54.0,
-    "captain": false
-   },
-   {
-    "name": "Semenyo",
-    "team": "MCI",
-    "pos": "MID",
-    "importance": 54.0,
-    "captain": false
-   },
-   {
-    "name": "Rudoni",
-    "team": "COV",
-    "pos": "MID",
-    "importance": 54.0,
+    "importance": 55.0,
     "captain": false
    },
    {
     "name": "Maddison",
     "team": "TOT",
     "pos": "MID",
-    "importance": 54.0,
-    "captain": false
-   },
-   {
-    "name": "Kroupi.Jr",
-    "team": "BOU",
-    "pos": "MID",
-    "importance": 54.0,
-    "captain": false
-   },
-   {
-    "name": "Iwobi",
-    "team": "FUL",
-    "pos": "MID",
-    "importance": 54.0,
+    "importance": 55.0,
     "captain": false
    },
    {
@@ -1775,14 +1775,14 @@
     "name": "Isak",
     "team": "LIV",
     "pos": "FWD",
-    "importance": 84.0,
+    "importance": 83.0,
     "captain": true
    },
    {
     "name": "N.Jackson",
     "team": "AVL",
     "pos": "FWD",
-    "importance": 76.0,
+    "importance": 77.0,
     "captain": false
    },
    {
@@ -1796,26 +1796,33 @@
     "name": "Thiago",
     "team": "BRE",
     "pos": "FWD",
-    "importance": 70.0,
+    "importance": 72.0,
     "captain": true
    },
    {
     "name": "João Pedro",
     "team": "CHE",
     "pos": "FWD",
-    "importance": 68.0,
+    "importance": 71.0,
+    "captain": false
+   },
+   {
+    "name": "Solanke",
+    "team": "TOT",
+    "pos": "FWD",
+    "importance": 66.0,
     "captain": false
    },
    {
     "name": "Barry",
     "team": "EVE",
     "pos": "FWD",
-    "importance": 64.0,
+    "importance": 65.0,
     "captain": false
    },
    {
-    "name": "Solanke",
-    "team": "TOT",
+    "name": "Fernandez-Pardo",
+    "team": "NEW",
     "pos": "FWD",
     "importance": 64.0,
     "captain": false
@@ -1831,6 +1838,13 @@
     "name": "Delap",
     "team": "NFO",
     "pos": "FWD",
+    "importance": 62.0,
+    "captain": false
+   },
+   {
+    "name": "Evanilson",
+    "team": "BOU",
+    "pos": "FWD",
     "importance": 61.0,
     "captain": false
    },
@@ -1842,20 +1856,6 @@
     "captain": false
    },
    {
-    "name": "Fernandez-Pardo",
-    "team": "NEW",
-    "pos": "FWD",
-    "importance": 57.0,
-    "captain": false
-   },
-   {
-    "name": "Evanilson",
-    "team": "BOU",
-    "pos": "FWD",
-    "importance": 57.0,
-    "captain": false
-   },
-   {
     "name": "Isidor",
     "team": "SUN",
     "pos": "FWD",
@@ -1863,10 +1863,10 @@
     "captain": false
    },
    {
-    "name": "Strand Larsen",
-    "team": "CRY",
+    "name": "Igor Jesus",
+    "team": "NFO",
     "pos": "FWD",
-    "importance": 49.0,
+    "importance": 52.0,
     "captain": false
    }
   ]
