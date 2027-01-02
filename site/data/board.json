@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T16:33:21Z",
+ "generated_at": "2027-01-02T19:46:24Z",
  "name": "PL Fair Price",
  "tagline": "Our fair price beside every Premier League market on XO, from blended market odds and FPL data.",
  "gw": {
@@ -22,16 +22,16 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5482,
-    "low": 0.4482,
-    "high": 0.6482,
+    "p": 0.4607,
+    "low": 0.3608,
+    "high": 0.5607,
     "confidence": "low",
     "method": "player_model",
     "method_text": "Chance Isak has strictly more goals than Jo\u00e3o Pedro by 31 May (season totals). A tie counts as NO.",
     "inputs": [
      {
-      "label": "Isak: xG 10.33, xA 1.03 in 1469 min, 18/18 starts",
-      "value": "27% of team goals, plays 95% next match",
+      "label": "Isak: xG 10.33, xA 1.03 in 1469 min, 18/19 starts",
+      "value": "26% of team goals, plays 95% next match",
       "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/"
      },
      {
@@ -43,7 +43,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 10,
+   "gap_pts": 1,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -427,7 +427,7 @@
    "xo_price": 0.0485,
    "best_bid": 0.043,
    "best_ask": 0.054,
-   "liquidity_usd": 0.8,
+   "liquidity_usd": 0.97,
    "volume_usd": 30055.39,
    "expires_at": "2027-05-30T23:59:59.000Z",
    "group": "season",
@@ -453,7 +453,7 @@
       },
       {
        "price": 0.042,
-       "size": 0.899
+       "size": 5.0
       }
      ],
      "asks": [
@@ -486,7 +486,7 @@
       },
       {
        "price": 0.958,
-       "size": 0.899
+       "size": 5.0
       }
      ],
      "last": 0.952
@@ -508,23 +508,23 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.745,
-    "low": 0.715,
-    "high": 0.775,
+    "p": 0.755,
+    "low": 0.725,
+    "high": 0.785,
     "confidence": "high",
     "method": "polymarket",
     "method_text": "Taken straight from Polymarket's matching market: \"Will Arsenal win the 2026-27 English Premier League (EPL) Championship?\"",
     "inputs": [
      {
       "label": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
-      "value": "74.5% (spread 1c, $1,641,962 traded on this market)",
+      "value": "75.5% (spread 1c, $1,645,246 traded on this market)",
       "source_url": "https://polymarket.com/event/epl-2027-champion-20260701200428749"
      }
     ]
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": 28,
+   "gap_pts": 30,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -648,9 +648,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5319,
-    "low": 0.4319,
-    "high": 0.6319,
+    "p": 0.5307,
+    "low": 0.4307,
+    "high": 0.6307,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 21+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -662,7 +662,7 @@
      },
      {
       "label": "Will Manchester City be deducted 1-9 Premier League points?",
-      "value": "1.1%",
+      "value": "1.0%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -672,12 +672,12 @@
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "7.8%",
+      "value": "8.0%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "25.1%",
+      "value": "24.6%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -786,9 +786,9 @@
    "group": "season",
    "fixture": null,
    "fair": {
-    "p": 0.5561,
-    "low": 0.4561,
-    "high": 0.6561,
+    "p": 0.555,
+    "low": 0.455,
+    "high": 0.655,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Sum of Polymarket's deduction buckets at 10+ points, normalised to 100%. Expulsion is not counted as points docked, and Polymarket doesn't say which season a deduction would apply to.",
@@ -800,7 +800,7 @@
      },
      {
       "label": "Will Manchester City be deducted 1-9 Premier League points?",
-      "value": "1.1%",
+      "value": "1.0%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -810,12 +810,12 @@
      },
      {
       "label": "Will Manchester City be deducted 20-29 Premier League points?",
-      "value": "7.8%",
+      "value": "8.0%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
       "label": "Will Manchester City be deducted 30-49 Premier League points?",
-      "value": "25.1%",
+      "value": "24.6%",
       "source_url": "https://polymarket.com/event/how-many-premier-league-points-will-manchester-city-be-deducted"
      },
      {
@@ -876,16 +876,16 @@
     "kickoff_utc": "2027-01-06T19:30:00Z"
    },
    "fair": {
-    "p": 0.4189,
-    "low": 0.3189,
-    "high": 0.5189,
+    "p": 0.4373,
+    "low": 0.3373,
+    "high": 0.5373,
     "confidence": "low",
     "method": "polymarket",
     "method_text": "Polymarket's relegation prices for each club multiplied together. With only three relegation places the two compete, so the true chance is a few points lower (about 21% under a correlated model).",
     "inputs": [
      {
       "label": "Will Coventry City be relegated from the 2026-27 Premier League?",
-      "value": "57.0%",
+      "value": "59.5%",
       "source_url": "https://polymarket.com/event/premier-league-teams-relegated-2026-27"
      },
      {
@@ -897,7 +897,7 @@
    },
    "fair_reason": null,
    "lock_at": "2027-05-30T15:00:00Z",
-   "gap_pts": -13,
+   "gap_pts": -11,
    "status": "ACTIVE",
    "horizon": "long",
    "taker_fee_bps": 400,
@@ -2300,23 +2300,17 @@
   {
    "slug": "will-arsenal-win-the-202627-premier-league-9148",
    "title": "Will Arsenal win the 2026/27 Premier League?",
-   "fair": 0.745,
+   "fair": 0.755,
    "confidence": "high",
    "side": "NO",
-   "ev": 1.2569,
-   "ev_low": 0.481,
-   "ev_high": 2.0328,
-   "roi": 0.2355,
+   "ev": 0.9983,
+   "ev_low": 0.2224,
+   "ev_high": 1.7741,
+   "roi": 0.187,
    "buy_price": 0.2,
    "fillable": 5.3379,
    "shares": 25.8621
   }
  ],
- "live": [
-  "ARS-IPS",
-  "BRE-CRY",
-  "LIV-COV",
-  "NFO-FUL",
-  "SUN-HUL"
- ]
+ "live": []
 }
